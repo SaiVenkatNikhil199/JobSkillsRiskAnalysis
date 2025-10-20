@@ -93,4 +93,4 @@ def step_impl(context):
     context.helper.clickElement((By.XPATH, "(//a[@title='Store Locator'])[1]"))
 
     sleep(5)
-    Screenshot.capture_screenshot(context.driver, "store_locator")
+    Screenshot.capture_screenshot(context.driver)
