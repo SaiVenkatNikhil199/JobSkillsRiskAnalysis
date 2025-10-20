@@ -88,9 +88,4 @@ def step_impl(context):
     context.helper.js_scroll((By.XPATH, "//a[text()='Loyalty Terms & Conditions']"))
     context.helper.clickElement((By.XPATH, "//a[text()='Loyalty Terms & Conditions']"))
 
-    # context.driver.back()
-    context.helper.js_scroll((By.XPATH, "(//a[@title='Store Locator'])[1]"))
-    sleep(5)
-    context.helper.clickElement((By.XPATH, "(//a[@title='Store Locator'])[1]"))
-
     Screenshot.capture_screenshot(context.driver)
