@@ -39,6 +39,17 @@ class WebDriverHelper:
             traceback.print_exc()
             raise Exception("Error in " + str(e))
 
+    def clearSendKeys(self, locator, text):
+        try:
+            element = WebDriverWait(self.driver, 10).until(
+                EC.visibility_of_element_located(locator))
+            element.clear()
+            element.send_keys(text)
+
+        except WebDriverException as e:
+            traceback.print_exc()
+            raise Exception("Error in " + str(e))
+
     def hoverOneElement(self, locator):
         try:
             element = WebDriverWait(self.driver, 10).until(
