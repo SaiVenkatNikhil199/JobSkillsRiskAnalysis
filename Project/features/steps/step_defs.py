@@ -54,7 +54,7 @@ def step_impl(context):
         if watch.text == '2,21,000':
             context.driver.execute_script("arguments[0].click();", watch)
             context.helper.switch_to_new_window()
-            Screenshot.capture_screenshot(context.driver, "selected_product")
+            # Screenshot.capture_screenshot(context.driver, "selected_product")
             sleep(5)
             break
 
