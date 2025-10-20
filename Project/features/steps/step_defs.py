@@ -21,6 +21,7 @@ def step_impl(context):
     # --- Begin setup (formerly setUp method) ---
     url = "https://www.thecollective.in/"
     context.driver.get(url)
+    sleep(10)
     context.wait = WebDriverWait(context.driver, 20)
     context.helper = WebDriverHelper(context.driver)
     context.logger = configure_logger()
