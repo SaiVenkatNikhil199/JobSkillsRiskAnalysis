@@ -1,0 +1,3 @@
+Feature: The collective 
+
+    Scenario: 
