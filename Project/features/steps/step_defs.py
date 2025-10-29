@@ -455,7 +455,8 @@ def step_impl(context):
         sleep(2)
 
         url_text = context.driver.current_url
-        context.assertIn("/gift-cards",url_text)
+        # context.assertIn("/gift-cards",url_text)
+        assert '/gift-cards' in url_text
         sleep(2)
 
         Screenshot.capture_screenshot(context.driver)
