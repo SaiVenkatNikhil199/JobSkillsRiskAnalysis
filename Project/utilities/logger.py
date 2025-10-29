@@ -31,3 +31,5 @@ def configure_logger():
 
     logger.addHandler(console_handler)
     logger.addHandler(file_handler)
+
+    return logger

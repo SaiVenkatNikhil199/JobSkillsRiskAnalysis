@@ -335,3 +335,172 @@ from time import sleep
 #         # add_to_cart.click()
 #         sleep(2)
 
+@given(u'I Open browser')
+def step_impl(context):
+    url = "https://www.azafashions.com/"
+    context.driver.get(url)
+    sleep(10)
+    context.wait = WebDriverWait(context.driver, 20)
+    context.helper = WebDriverHelper(context.driver)
+    context.logger = configure_logger()
+    context.driver.refresh()
+    context.actions = ActionChains(context.driver)
+
+
+@given(u'I as a user automate the page1')
+def step_impl(context):
+    #         # weddings
+        weddings = context.driver.find_element(By.XPATH,"//span[text()='Wedding']")
+        actions = ActionChains(context.driver)
+        actions.move_to_element(weddings).perform()
+        sleep(2)
+
+        context.driver.refresh()
+
+        roka = context.driver.find_element(By.XPATH,"(//span[text()='Roka'])[1]")
+        roka.click()
+        context.logger.info("clicked on roka occasion")
+        sleep(2)
+        context.driver.refresh()
+
+        men_category = context.driver.find_element(By.XPATH,"(//label[text()='Men'])[1]")
+        men_category.click()
+        sleep(2)
+
+        all_men_label = context.driver.find_element(By.XPATH,"//label[text()='All Men']")
+        all_men_label.click()
+        sleep(2)
+
+        # click on the three options in designers under categories
+
+        amit_arora = context.driver.find_element(By.XPATH,"//label[text()='Amit Arora']")
+        actions.move_to_element(amit_arora).perform()
+        amit_arora.click()
+        sleep(2)
+
+        sanvir_singh = context.driver.find_element(By.XPATH,"//label[text()='Sanvir Singh']")
+        actions.move_to_element(sanvir_singh).perform()
+        sanvir_singh.click()
+        sleep(2)
+
+        sanvir_singh = context.driver.find_element(By.XPATH,"//label[text()='SHASHA GABA']")
+        actions.move_to_element(sanvir_singh).perform()
+        sanvir_singh.click()
+        sleep(2)
+
+        second_reuslt_product = context.driver.find_element(By.XPATH,"(//div[@data-test-id='plpCard'])[2]/a")
+        second_reuslt_product.click()
+        sleep(2)
+
+        l_size = context.driver.find_element(By.XPATH,"//div[text()='L']")
+        l_size.click()
+        sleep(2)
+
+        add_to_cart = context.driver.find_element(By.XPATH,"//span[text()='Add To Cart']")
+        add_to_cart.click()
+        sleep(2)
+    
+
+@given(u'I as a second user automate the page2')
+def step_impl(context):
+        editorials = context.driver.find_element(By.XPATH,"//a[text()='Aza Editorials']")
+        editorials.click()
+        sleep(2)
+
+        context.helper.switch_to_new_window()
+        sleep(2)
+        wait = WebDriverWait(context.driver,15)
+
+        name_field = wait.until(EC.element_to_be_clickable((By.XPATH, "//input[@id='hugeit_preview_textbox_35']")))
+        context.driver.execute_script("arguments[0].scrollIntoView(true);", name_field)
+        context.driver.execute_script("arguments[0].click();", name_field)
+        # name_field.click()
+        name_field.send_keys("john")
+        sleep(1)
+
+        # --- Email Field ---
+        email_field = wait.until(EC.element_to_be_clickable((By.XPATH, "//input[@id='hugeit_preview_textbox_34']")))
+        context.driver.execute_script("arguments[0].scrollIntoView(true);", email_field)
+        context.driver.execute_script("arguments[0].click();", email_field)
+        # email_field.click()
+        email_field.send_keys("john@email.com")
+        sleep(1)
+
+        # --- Message Field ---
+        message_field = wait.until(EC.element_to_be_clickable((By.XPATH, "//textarea[@id='hugeit_preview_textbox_36']")))
+        context.driver.execute_script("arguments[0].scrollIntoView(true);", message_field)
+        # message_field.click()
+        context.driver.execute_script("arguments[0].click();", message_field)
+        message_field.send_keys("This is a sample feedback")
+        sleep(2)
+
+        submit_btn = wait.until(EC.element_to_be_clickable((By.XPATH, "//button[@id='hugeit_preview_button__submit_37']")))
+        # submit_btn = self.driver.find_element(By.XPATH,"//button[@id='hugeit_preview_button__submit_37']")
+        context.driver.execute_script("arguments[0].click();", submit_btn)
+        # submit_btn.click()
+        sleep(3)
+
+        # success_msg_text = self.driver.find_element(By.XPATH,"//span[@class='huge_it_success_msg']/child::span")
+        # success_msg_text = wait.until(EC.visibility_of_element_located((By.XPATH, "//span[@class='huge_it_success_msg']/child::span")))
+        # success_msg_text_final = success_msg_text.text.lower()
+        # self.assertIn("message is sent",success_msg_text_final)
+
+        gift_card = wait.until(EC.element_to_be_clickable((By.XPATH, "//a[text()='gift card']")))
+        context.driver.execute_script("arguments[0].scrollIntoView()",gift_card)
+        # gift_card.click()
+        context.driver.execute_script("arguments[0].click()",gift_card)
+        sleep(2)
+
+        context.helper.switch_to_new_window()
+        sleep(2)
+
+        url_text = context.driver.current_url
+        context.assertIn("/gift-cards",url_text)
+        sleep(2)
+
+        Screenshot.capture_screenshot(context.driver,"switched to gift card page")
+
+    
+
+
+@given(u'I as a third user automate the page3')
+def step_impl(context):
+        wait = WebDriverWait(context.driver,15)
+
+
+
+        search_bar_before_input = wait.until(EC.element_to_be_clickable((By.XPATH,"(//input[@type='search'])")))
+        search_bar_before_input.click()
+
+
+
+        searchbar = wait.until(EC.element_to_be_clickable((By.XPATH,"(//input[@type='text'])[1]")))
+        # self.driver.execute_script("arguments[0].click()",searchbar)
+        searchbar.click()
+        sleep(2)
+        searchbar.send_keys("mens shirt")
+        sleep(2)
+        
+        eight_product = wait.until(EC.element_to_be_clickable((By.XPATH,"(//div[@data-index='8']/descendant::a)[2]")))
+        context.driver.execute_script("arguments[0].scrollIntoView();",eight_product)
+
+
+
+        sleep(2)
+        # self.driver.execute_script("arguments[0].click()",eight_product)
+        eight_product.click()
+        sleep(2)
+
+
+
+        l_size = wait.until(EC.element_to_be_clickable((By.XPATH,"//div[text()='L']")))
+        context.driver.execute_script("arguments[0].click()",l_size)
+        # l_size.click()
+        sleep(2)
+
+
+
+        add_to_cart = context.driver.find_element(By.XPATH,"(//span[text()='Add To Cart'])[1]")
+        context.driver.execute_script("arguments[0].click()",add_to_cart)
+        # add_to_cart.click()
+        sleep(2)
