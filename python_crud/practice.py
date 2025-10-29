@@ -32,13 +32,22 @@ def practice():
 
     del dict_
 
+
     # print(dict_)
 
     set_ = set({})
 
-    set_.add()
+    set_.add(2)
 
     print(set_)
+
+    set_.update([2,12])
+    # set_.update([2,12])
+
+    print(set_)
+
+    
+
 
 
 
