@@ -30,6 +30,16 @@ def practice():
 
     print(dict_)
 
+    del dict_
+
+    # print(dict_)
+
+    set_ = set({})
+
+    set_.add()
+
+    print(set_)
+
 
 
     
