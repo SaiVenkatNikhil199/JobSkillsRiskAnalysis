@@ -50,9 +50,12 @@ def practice():
 
     print(type(tuple_))
 
-    tuple_[0] = 21
-
-    
+    # tuple_[0] = 21
+    x = 3
+    val = lambda x : x * 2
+    # val(x)
+    print(x)
+    print(val(x))
 
 
 
