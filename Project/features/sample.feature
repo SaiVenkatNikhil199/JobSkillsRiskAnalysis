@@ -2,6 +2,7 @@ Feature: Sample
 
     Background: sample background
         Given I Open browser
+        
     Scenario: Sample scenario
         Given  I as a user automate the page1
 

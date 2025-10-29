@@ -458,7 +458,7 @@ def step_impl(context):
         context.assertIn("/gift-cards",url_text)
         sleep(2)
 
-        Screenshot.capture_screenshot(context.driver,"switched to gift card page")
+        Screenshot.capture_screenshot(context.driver)
 
     
 
@@ -467,12 +467,8 @@ def step_impl(context):
 def step_impl(context):
         wait = WebDriverWait(context.driver,15)
 
-
-
         search_bar_before_input = wait.until(EC.element_to_be_clickable((By.XPATH,"(//input[@type='search'])")))
         search_bar_before_input.click()
-
-
 
         searchbar = wait.until(EC.element_to_be_clickable((By.XPATH,"(//input[@type='text'])[1]")))
         # self.driver.execute_script("arguments[0].click()",searchbar)
@@ -484,21 +480,15 @@ def step_impl(context):
         eight_product = wait.until(EC.element_to_be_clickable((By.XPATH,"(//div[@data-index='8']/descendant::a)[2]")))
         context.driver.execute_script("arguments[0].scrollIntoView();",eight_product)
 
-
-
         sleep(2)
         # self.driver.execute_script("arguments[0].click()",eight_product)
         eight_product.click()
         sleep(2)
 
-
-
         l_size = wait.until(EC.element_to_be_clickable((By.XPATH,"//div[text()='L']")))
         context.driver.execute_script("arguments[0].click()",l_size)
         # l_size.click()
         sleep(2)
-
-
 
         add_to_cart = context.driver.find_element(By.XPATH,"(//span[text()='Add To Cart'])[1]")
         context.driver.execute_script("arguments[0].click()",add_to_cart)
