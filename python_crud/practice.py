@@ -46,7 +46,14 @@ def practice():
 
     print(set_)
 
+    tuple_ = 1,2,3 
+
+    print(type(tuple_))
+
+    tuple_[0] = 21
+
     
+
 
 
 
