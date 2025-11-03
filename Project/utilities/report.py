@@ -48,9 +48,9 @@ class AllureReporter:
 
         # load_dotenv()
         config = configparser.ConfigParser()
-        config.read('config.ini')
+        config.read('config/config.ini')
         # password_ = os.getenv('allure_report_sender_password')
-        password = config.get('credentials','allure_report_sender_password')
+        password_ = config.get('credentials','allure_report_sender_password')
         print(password_)
         try:
             print("Sending report via yagmail...")
