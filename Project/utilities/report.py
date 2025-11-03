@@ -2,10 +2,8 @@ import os
 import datetime
 import subprocess
 import shutil
-import smtplib
-from email.mime.base import MIMEBase
-from email import encoders
-from email.message import EmailMessage
+import yagmail
+
 
 class AllureReporter:
     def __init__(self, report_directory, behave_features_directory):
@@ -20,10 +18,10 @@ class AllureReporter:
         src_path = "Project/Report"
         try:
             shutil.make_archive(folder, "zip", src_path)
-            print(f"Created ZIP: {folder}.zip")
-            self.send_repot_to_email(folder)
+            print(f"✅ Created ZIP: {folder}.zip")
+            self.send_report_to_email(folder)
         except Exception as e:
-            print(f"Compression error: {e}")
+            print(f"❌ Compression error: {e}")
 
     def generate_report(self):
         timestamp = datetime.datetime.now().strftime("%Y%m%d%H%M%S")
@@ -32,49 +30,38 @@ class AllureReporter:
         os.system(allure_command)
         self.compress_to_zip()
 
-    def send_repot_to_email(self, folder):
+    def send_report_to_email(self, folder):
+        """Send the generated ZIP report using yagmail."""
         filename = f"{folder}.zip"
 
         if not os.path.exists(filename):
-            print(f"File not found: {filename}")
+            print(f"❌ File not found: {filename}")
             return
 
-        # --- Email Setup ---
         sender = "worldpower890@gmail.com"
-        password = "MasalaDosa@30"  # use app password if Gmail
         receiver = "worldpower890@gmail.com"
+        subject = "Allure Test Report"
+        body = "Attached is the latest Allure test report."
 
-        msg = EmailMessage()
-        msg["Subject"] = "Allure Test Report"
-        msg["From"] = sender
-        msg["To"] = receiver
-        msg.set_content("Attached is the latest Allure test report.")
-
-        # --- Attach the ZIP file ---
-        with open(filename, "rb") as file:
-            part = MIMEBase("application", "octet-stream")
-            part.set_payload(file.read())
-        encoders.encode_base64(part)
-        part.add_header("Content-Disposition", f"attachment; filename={os.path.basename(filename)}")
-        msg.attach(part)
-
-        # --- Send the email via SMTP ---
         try:
-            # with smtplib.SMTP("smtp.gmail.com", 465) as server:  # Gmail’s SMTP and port
-            #     server.starttls()
-            #     server.login(sender, password)
-            #     server.send_message(msg)
-            with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
-                server.login(sender, password)
-                server.send_message(msg)
-            print(f"Email sent successfully to {receiver}")
+            print("📤 Sending report via yagmail...")
+            yag = yagmail.SMTP(sender)  # will prompt OAuth on first use
+            yag.send(
+                to=receiver,
+                subject=subject,
+                contents=body,
+                attachments=filename
+            )
+            print(f"✅ Email sent successfully to {receiver}")
         except Exception as e:
-            print(f"Failed to send email: {e}")
+            print(f"❌ Failed to send email: {e}")
+
 
 def run_tests_and_generate_report(report_directory, behave_features_directory):
     allure_reporter = AllureReporter(report_directory, behave_features_directory)
     allure_reporter.run_behave_tests()
     allure_reporter.generate_report()
+
 
 if __name__ == "__main__":
     report_directory = "/home/coder/project/workspace/Project/Report/AllureReports"
