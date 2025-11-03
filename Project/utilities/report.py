@@ -44,6 +44,8 @@ class AllureReporter:
         subject = "Allure Test Report"
         body = "Attached is the latest Allure test report."
 
+
+
         try:
             print("📤 Sending report via yagmail...")
             yag = yagmail.SMTP(sender)  # will prompt OAuth on first use
@@ -51,7 +53,7 @@ class AllureReporter:
                 to=receiver,
                 subject=subject,
                 contents=body,
-                attachments=filename
+                attachments=filename,
             )
             print(f"✅ Email sent successfully to {receiver}")
         except Exception as e:
