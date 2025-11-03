@@ -60,8 +60,11 @@ class AllureReporter:
 
         # --- Send the email via SMTP ---
         try:
-            with smtplib.SMTP("smtp.gmail.com", 587) as server:  # Gmail’s SMTP and port
-                server.starttls()
+            # with smtplib.SMTP("smtp.gmail.com", 465) as server:  # Gmail’s SMTP and port
+            #     server.starttls()
+            #     server.login(sender, password)
+            #     server.send_message(msg)
+            with smtplib.SMTP_SSL("smtp.gmail.com", 465) as server:
                 server.login(sender, password)
                 server.send_message(msg)
             print(f"Email sent successfully to {receiver}")
