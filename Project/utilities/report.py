@@ -3,7 +3,8 @@ import datetime
 import subprocess
 import shutil
 import yagmail
-from dotenv import load_dotenv
+# from dotenv import load_dotenv
+import configparser
 
 
 class AllureReporter:
@@ -47,6 +48,7 @@ class AllureReporter:
 
         load_dotenv()
         password_ = os.getenv('allure_report_sender_password')
+        print(password_)
         try:
             print("Sending report via yagmail...")
             yag = yagmail.SMTP(user=sender,password=password_)  # will prompt OAuth on first use
@@ -54,7 +56,7 @@ class AllureReporter:
                 to=receiver,
                 subject=subject,
                 contents=body,
-                attachments=filename,
+                attachments=filename
             )
             print(f"Email sent successfully to {receiver}")
         except Exception as e:
