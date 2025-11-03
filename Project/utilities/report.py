@@ -37,7 +37,7 @@ class AllureReporter:
         filename = f"{folder}.zip"
 
         if not os.path.exists(filename):
-            print(f"❌ File not found: {filename}")
+            print(f"File not found: {filename}")
             return
 
         sender = "worldpower890@gmail.com"
