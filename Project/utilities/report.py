@@ -36,7 +36,7 @@ class AllureReporter:
         filename = f"{folder}.zip"
 
         if not os.path.exists(filename):
-            print(f"❌ File not found: {filename}")
+            print(f"File not found: {filename}")
             return
 
         # --- Email Setup ---
@@ -64,9 +64,9 @@ class AllureReporter:
                 server.starttls()
                 server.login(sender, password)
                 server.send_message(msg)
-            print(f"📧 Email sent successfully to {receiver}")
+            print(f"Email sent successfully to {receiver}")
         except Exception as e:
-            print(f"❌ Failed to send email: {e}")
+            print(f"Failed to send email: {e}")
 
 def run_tests_and_generate_report(report_directory, behave_features_directory):
     allure_reporter = AllureReporter(report_directory, behave_features_directory)
