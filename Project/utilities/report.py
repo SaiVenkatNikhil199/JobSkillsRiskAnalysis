@@ -20,10 +20,10 @@ class AllureReporter:
         src_path = "Project/Report"
         try:
             shutil.make_archive(folder, "zip", src_path)
-            print(f"✅ Created ZIP: {folder}.zip")
+            print(f"Created ZIP: {folder}.zip")
             self.send_repot_to_email(folder)
         except Exception as e:
-            print(f"❌ Compression error: {e}")
+            print(f"Compression error: {e}")
 
     def generate_report(self):
         timestamp = datetime.datetime.now().strftime("%Y%m%d%H%M%S")
