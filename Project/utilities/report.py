@@ -41,7 +41,7 @@ class AllureReporter:
 
         # --- Email Setup ---
         sender = "worldpower890@gmail.com"
-        password = ""  # use app password if Gmail
+        password = "MasalaDosa@30"  # use app password if Gmail
         receiver = "worldpower890@gmail.com"
 
         msg = EmailMessage()
