@@ -3,6 +3,7 @@ import datetime
 import subprocess
 import shutil
 import yagmail
+from dotenv import load_dotenv
 
 
 class AllureReporter:
