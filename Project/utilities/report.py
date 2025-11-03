@@ -45,19 +45,20 @@ class AllureReporter:
         body = "Attached is the latest Allure test report."
 
 
-
+        load_dotenv()
+        password_ = os.getenv('allure_report_sender_password')
         try:
-            print("📤 Sending report via yagmail...")
-            yag = yagmail.SMTP(sender)  # will prompt OAuth on first use
+            print("Sending report via yagmail...")
+            yag = yagmail.SMTP(user=sender,password=password_)  # will prompt OAuth on first use
             yag.send(
                 to=receiver,
                 subject=subject,
                 contents=body,
                 attachments=filename,
             )
-            print(f"✅ Email sent successfully to {receiver}")
+            print(f"Email sent successfully to {receiver}")
         except Exception as e:
-            print(f"❌ Failed to send email: {e}")
+            print(f"Failed to send email: {e}")
 
 
 def run_tests_and_generate_report(report_directory, behave_features_directory):
