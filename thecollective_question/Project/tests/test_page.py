@@ -1,9 +1,13 @@
 import pytest
-from base import BaseTest
+from selenium.webdriver.common.by import By
+
+from thecollective_question.Project.base import BaseTest
+# from '../../Project/base.py' import BaseTest 
+# from '../../Project/base' import BaseTest
 
 class Test_Page(BaseTest):
     def setUp(self):
-        url = ''
+        url = 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
         self.driver = self.setUpDriver()
         self.driver.get(url)
         self.driver.maximize_window()
@@ -14,4 +18,17 @@ class Test_Page(BaseTest):
     @pytest.mark.smoke
     def test_method_name(self):
         # //Write your methods here
-        pass
+        try:
+            username = self.driver.find_element(By.XPATH,"//input[@name='username']")
+            username.click()
+            username.send_keys("Admin")
+
+            password = self.driver.find_element(By.XPATH,"//input[@name='password']")
+            password.click()
+            password.send_keys("admin123")
+
+            
+
+
+        except Exception as e:
+            print(e)
