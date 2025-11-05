@@ -11,13 +11,14 @@ import os
 
 sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), 'utilities')))
 from base import BaseTest
-
+from time import sleep
 
 class Test_Page(BaseTest):
     def setUp(self):
         url = 'https://opensource-demo.orangehrmlive.com/web/index.php/auth/login'
         self.driver = self.setUpDriver()
         self.driver.get(url)
+        sleep(7)
         self.driver.maximize_window()
 
     def tearDown(self):

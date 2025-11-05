@@ -1,0 +1,24 @@
+Message: no such element: Unable to locate element: {"method":"xpath","selector":"//input[@name='username']"}
+  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+#0 0x5750d622b7da <unknown>
+#1 0x5750d5cd02e0 <unknown>
+#2 0x5750d5d21e00 <unknown>
+#3 0x5750d5d21ff1 <unknown>
+#4 0x5750d5d70324 <unknown>
+#5 0x5750d5d478dd <unknown>
+#6 0x5750d5d6d71c <unknown>
+#7 0x5750d5d47683 <unknown>
+#8 0x5750d5d13b5b <unknown>
+#9 0x5750d5d14f31 <unknown>
+#10 0x5750d61f072b <unknown>
+#11 0x5750d61f4534 <unknown>
+#12 0x5750d61d7229 <unknown>
+#13 0x5750d61f50d8 <unknown>
+#14 0x5750d61bb61f <unknown>
+#15 0x5750d6218dd8 <unknown>
+#16 0x5750d6218fb6 <unknown>
+#17 0x5750d622aaf6 <unknown>
+#18 0x7c7417999aa4 <unknown>
+#19 0x7c7417a26c3c <unknown>
+
