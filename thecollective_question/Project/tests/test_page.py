@@ -3,7 +3,7 @@ from base import BaseTest
 
 class Test_Page(BaseTest):
     def setUp(self):
-        url = 
+        url = ''
         self.driver = self.setUpDriver()
         self.driver.get(url)
         self.driver.maximize_window()
@@ -13,4 +13,5 @@ class Test_Page(BaseTest):
 
     @pytest.mark.smoke
     def test_method_name(self):
-        //Write your methods here
+        # //Write your methods here
+        pass
