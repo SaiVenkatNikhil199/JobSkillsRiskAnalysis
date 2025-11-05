@@ -27,8 +27,8 @@ class Test_Page(BaseTest):
             password.click()
             password.send_keys("admin123")
 
-            
-
+            button = self.driver.find_element(By.XPATH,"//button[text()=' Login ']")
+            button.click()
 
         except Exception as e:
             print(e)
