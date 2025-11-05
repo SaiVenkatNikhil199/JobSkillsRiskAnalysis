@@ -1,11 +1,6 @@
 import pytest
 from selenium.webdriver.common.by import By
 
-# from thecollective_question.Project.base import BaseTest
-
-# from thecollective_question.Project.base import BaseTest
-# from '../../Project/base.py' import BaseTest 
-# from '../../Project/base' import BaseTest
 import sys
 import os
 
