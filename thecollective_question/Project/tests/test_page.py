@@ -1,9 +1,17 @@
 import pytest
 from selenium.webdriver.common.by import By
 
-from thecollective_question.Project.base import BaseTest
+# from thecollective_question.Project.base import BaseTest
+
+# from thecollective_question.Project.base import BaseTest
 # from '../../Project/base.py' import BaseTest 
 # from '../../Project/base' import BaseTest
+import sys
+import os
+
+sys.path.append(os.path.abspath(os.path.join(os.path.dirname(__file__), 'utilities')))
+from base import BaseTest
+
 
 class Test_Page(BaseTest):
     def setUp(self):
