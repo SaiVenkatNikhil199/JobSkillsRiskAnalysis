@@ -337,7 +337,7 @@ from time import sleep
 
 @given(u'I Open browser')
 def step_impl(context):
-    url = "https://www.azafashions.com/"
+    url = "https://www.swarovski.com/en-IN/"
     context.driver.get(url)
     sleep(10)
     context.wait = WebDriverWait(context.driver, 20)
@@ -349,7 +349,9 @@ def step_impl(context):
 
 @given(u'I as a user automate the page1')
 def step_impl(context):
-    #         # weddings
+        watches = context.driver.find_element(By.XPATH,"") 
+        context.actions.move_to_element()
+        # weddings
         # weddings = context.driver.find_element(By.XPATH,"//span[text()='Wedding']")
         # actions = ActionChains(context.driver)
         # actions.move_to_element(weddings).perform()
@@ -404,63 +406,64 @@ def step_impl(context):
 
 @given(u'I as a second user automate the page2')
 def step_impl(context):
-        editorials = context.driver.find_element(By.XPATH,"//a[text()='Aza Editorials']")
-        editorials.click()
-        sleep(2)
+        # editorials = context.driver.find_element(By.XPATH,"//a[text()='Aza Editorials']")
+        # editorials.click()
+        # sleep(2)
 
-        context.helper.switch_to_new_window()
-        sleep(2)
-        wait = WebDriverWait(context.driver,15)
+        # context.helper.switch_to_new_window()
+        # sleep(2)
+        # wait = WebDriverWait(context.driver,15)
 
-        name_field = wait.until(EC.element_to_be_clickable((By.XPATH, "//input[@id='hugeit_preview_textbox_35']")))
-        context.driver.execute_script("arguments[0].scrollIntoView(true);", name_field)
-        context.driver.execute_script("arguments[0].click();", name_field)
-        # name_field.click()
-        name_field.send_keys("john")
-        sleep(1)
+        # name_field = wait.until(EC.element_to_be_clickable((By.XPATH, "//input[@id='hugeit_preview_textbox_35']")))
+        # context.driver.execute_script("arguments[0].scrollIntoView(true);", name_field)
+        # context.driver.execute_script("arguments[0].click();", name_field)
+        # # name_field.click()
+        # name_field.send_keys("john")
+        # sleep(1)
 
         # --- Email Field ---
-        email_field = wait.until(EC.element_to_be_clickable((By.XPATH, "//input[@id='hugeit_preview_textbox_34']")))
-        context.driver.execute_script("arguments[0].scrollIntoView(true);", email_field)
-        context.driver.execute_script("arguments[0].click();", email_field)
-        # email_field.click()
-        email_field.send_keys("john@email.com")
-        sleep(1)
+        # email_field = wait.until(EC.element_to_be_clickable((By.XPATH, "//input[@id='hugeit_preview_textbox_34']")))
+        # context.driver.execute_script("arguments[0].scrollIntoView(true);", email_field)
+        # context.driver.execute_script("arguments[0].click();", email_field)
+        # # email_field.click()
+        # email_field.send_keys("john@email.com")
+        # sleep(1)
 
         # --- Message Field ---
-        message_field = wait.until(EC.element_to_be_clickable((By.XPATH, "//textarea[@id='hugeit_preview_textbox_36']")))
-        context.driver.execute_script("arguments[0].scrollIntoView(true);", message_field)
-        # message_field.click()
-        context.driver.execute_script("arguments[0].click();", message_field)
-        message_field.send_keys("This is a sample feedback")
-        sleep(2)
+        # message_field = wait.until(EC.element_to_be_clickable((By.XPATH, "//textarea[@id='hugeit_preview_textbox_36']")))
+        # context.driver.execute_script("arguments[0].scrollIntoView(true);", message_field)
+        # # message_field.click()
+        # context.driver.execute_script("arguments[0].click();", message_field)
+        # message_field.send_keys("This is a sample feedback")
+        # sleep(2)
 
-        submit_btn = wait.until(EC.element_to_be_clickable((By.XPATH, "//button[@id='hugeit_preview_button__submit_37']")))
+        # submit_btn = wait.until(EC.element_to_be_clickable((By.XPATH, "//button[@id='hugeit_preview_button__submit_37']")))
         # submit_btn = self.driver.find_element(By.XPATH,"//button[@id='hugeit_preview_button__submit_37']")
-        context.driver.execute_script("arguments[0].click();", submit_btn)
+        # context.driver.execute_script("arguments[0].click();", submit_btn)
         # submit_btn.click()
-        sleep(3)
+        # sleep(3)
 
         # success_msg_text = self.driver.find_element(By.XPATH,"//span[@class='huge_it_success_msg']/child::span")
         # success_msg_text = wait.until(EC.visibility_of_element_located((By.XPATH, "//span[@class='huge_it_success_msg']/child::span")))
         # success_msg_text_final = success_msg_text.text.lower()
         # self.assertIn("message is sent",success_msg_text_final)
 
-        gift_card = wait.until(EC.element_to_be_clickable((By.XPATH, "//a[text()='gift card']")))
-        context.driver.execute_script("arguments[0].scrollIntoView()",gift_card)
-        # gift_card.click()
-        context.driver.execute_script("arguments[0].click()",gift_card)
-        sleep(2)
+        # gift_card = wait.until(EC.element_to_be_clickable((By.XPATH, "//a[text()='gift card']")))
+        # context.driver.execute_script("arguments[0].scrollIntoView()",gift_card)
+        # # gift_card.click()
+        # context.driver.execute_script("arguments[0].click()",gift_card)
+        # sleep(2)
 
-        context.helper.switch_to_new_window()
-        sleep(2)
+        # context.helper.switch_to_new_window()
+        # sleep(2)
 
-        url_text = context.driver.current_url
-        # context.assertIn("/gift-cards",url_text)
-        assert '/gift-cards' in url_text
-        sleep(2)
+        # url_text = context.driver.current_url
+        # # context.assertIn("/gift-cards",url_text)
+        # assert '/gift-cards' in url_text
+        # sleep(2)
 
-        Screenshot.capture_screenshot(context.driver)
+        # Screenshot.capture_screenshot(context.driver)
+        pass
 
     
 
