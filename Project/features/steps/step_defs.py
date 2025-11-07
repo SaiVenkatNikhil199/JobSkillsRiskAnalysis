@@ -408,11 +408,11 @@ def step_impl(context):
         # add_to_cart = context.driver.find_element(By.XPATH,"//span[text()='Add To Cart']")
         # add_to_cart.click()
         # sleep(2)
-        pass
+        # pass
     
 
-@given(u'I as a second user automate the page2')
-def step_impl(context):
+# @given(u'I as a second user automate the page2')
+# def step_impl(context):
         # editorials = context.driver.find_element(By.XPATH,"//a[text()='Aza Editorials']")
         # editorials.click()
         # sleep(2)
@@ -470,13 +470,13 @@ def step_impl(context):
         # sleep(2)
 
         # Screenshot.capture_screenshot(context.driver)
-        pass
+        # pass
 
     
 
 
-@given(u'I as a third user automate the page3')
-def step_impl(context):
+# @given(u'I as a third user automate the page3')
+# def step_impl(context):
         # wait = WebDriverWait(context.driver,15)
 
         # search_bar_before_input = wait.until(EC.element_to_be_clickable((By.XPATH,"(//input[@type='search'])")))
@@ -506,4 +506,4 @@ def step_impl(context):
         # context.driver.execute_script("arguments[0].click()",add_to_cart)
         # # add_to_cart.click()
         # sleep(2)
-        pass
+        # pass
