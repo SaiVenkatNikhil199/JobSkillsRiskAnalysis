@@ -349,8 +349,12 @@ def step_impl(context):
 
 @given(u'I as a user automate the page1')
 def step_impl(context):
-        watches = context.driver.find_element(By.XPATH,"") 
-        context.actions.move_to_element()
+        watches = context.driver.find_element(By.XPATH,"(//span[text()='Watches'])[2]") 
+        context.actions.move_to_element(watches).perform()
+        sleep(2)
+        option = context.driver.find_element(By.XAPTH,"//span[text()='Champagne gold-tone watches']")
+        option.click()
+        sleep(2)
         # weddings
         # weddings = context.driver.find_element(By.XPATH,"//span[text()='Wedding']")
         # actions = ActionChains(context.driver)
