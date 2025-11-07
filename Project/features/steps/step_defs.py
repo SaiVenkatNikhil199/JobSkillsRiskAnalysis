@@ -339,11 +339,12 @@ from time import sleep
 def step_impl(context):
     url = "https://www.swarovski.com/en-IN/"
     context.driver.get(url)
-    sleep(10)
+    sleep(1)
     context.wait = WebDriverWait(context.driver, 20)
     context.helper = WebDriverHelper(context.driver)
     context.logger = configure_logger()
-    context.driver.refresh()
+#     context.driver.refresh()
+#     sleep(5)
     context.actions = ActionChains(context.driver)
 
 
@@ -351,12 +352,12 @@ def step_impl(context):
 def step_impl(context):
         watches = context.driver.find_element(By.XPATH,"(//span[text()='Watches'])[2]") 
         context.actions.move_to_element(watches).perform()
-        sleep(2)
-        option = context.driver.find_element(By.XAPTH,"//span[text()='Champagne gold-tone watches']")
-        option.click()
-        sleep(2)
+        sleep(10)
+        # option = context.driver.find_element(By.XAPTH,"")
+        context.helper.js_clickElement(By.XPATH,"//span[text()='Champagne gold-tone watches']")
+        sleep(1)
 
-        
+
         # weddings
         # weddings = context.driver.find_element(By.XPATH,"//span[text()='Wedding']")
         # actions = ActionChains(context.driver)
