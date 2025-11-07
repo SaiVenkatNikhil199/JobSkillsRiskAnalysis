@@ -352,10 +352,10 @@ def step_impl(context):
 def step_impl(context):
         watches = context.driver.find_element(By.XPATH,"(//span[text()='Jewelry'])[2]") 
         context.actions.move_to_element(watches).perform()
-        sleep(5)
+        sleep(2)
         # option = context.driver.find_element(By.XAPTH,"")
         context.helper.clickElement((By.XPATH,"(//span[text()='Necklaces'])[1]"))
-        sleep(10)
+        sleep(5)
 
 
         # weddings

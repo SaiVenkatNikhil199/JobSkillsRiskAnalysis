@@ -8,6 +8,7 @@ def before_all(context):
     options = webdriver.ChromeOptions()
     print("Instance created")
     options.add_argument("--start-maximized")
+    options.add_argument("--window-size=1920,1080")
     remote_url = "http://localhost:4444"
     base_driver = webdriver.Remote(command_executor=remote_url, options=options)
     context.driver = EventFiringWebDriver(base_driver, event_handler)
