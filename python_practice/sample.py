@@ -18,12 +18,16 @@
 
 # print(obj1 < obj2)
 
-is_teaching = input()
+# is_teaching = input()
+# print(is_teaching.isdigit())
+# if bool(is_teaching):
+#     print('Yes we are teaching')
+#     sub = input()
+#     if sub == 'python':
+#         print('Python is being taught')
+# else:
+#     print('No we are teaching')
 
-if bool(is_teaching):
-    print('Yes we are teaching')
-    sub = input()
-    if sub == 'python':
-        print('Python is being taught')
-else:
-    print('No we are teaching')
+
+# for i in range(1,6,2):
+#     print(i)
