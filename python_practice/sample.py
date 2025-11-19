@@ -31,3 +31,8 @@
 
 # for i in range(1,6,2):
 #     print(i)
+# import pandas as pd 
+
+# series = pd.Series([10,20,30,40],index=None) 
+
+# print(series)
