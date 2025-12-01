@@ -22,9 +22,23 @@ def display():
     except Exception  as e:
         print(e)
 
-def update_emp(old_id,new_id):
+def update_emp(old_id,new_name):
     try:
-        
+        for key,value in emps.items():
+            if(old_id == key):
+                value['name'] = new_name 
+                return 
+    except Exception as e:
+        print(e)
+
+def delete_emp(old_id):
+    try:
+        for emp in emps.keys():
+            if(emp == old_id):
+                
+    except Exception as e:
+        print(e)
+
 
 if __name__ == '__main__':
 
