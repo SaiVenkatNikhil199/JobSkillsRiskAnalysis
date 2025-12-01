@@ -33,9 +33,11 @@ def update_emp(old_id,new_name):
 
 def delete_emp(old_id):
     try:
-        for emp in emps.keys():
-            if(emp == old_id):
-                
+        removed = emps.pop(old_id, None)
+        if removed is not None:
+            print(f"Employee deleted successfully")
+        else:
+            print(f"Employee with the Id : '{old_id}' does not exist")
     except Exception as e:
         print(e)
 
