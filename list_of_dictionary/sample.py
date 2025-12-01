@@ -46,9 +46,6 @@ def delet_emp(ep_id):
     except Exception as e:
         print(e)
 
-
-
-
 if __name__ == '__main__':
 
 
