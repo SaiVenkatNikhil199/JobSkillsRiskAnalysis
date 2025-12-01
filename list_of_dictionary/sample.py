@@ -39,7 +39,12 @@ def update_emp(old_id,new_id):
 
 def delet_emp(ep_id):
     try:
-        
+        for emp in emps:
+            if(emp.id == ep_id):
+                emps.remove(emp)
+                return
+    except Exception as e:
+        print(e)
 
 
 
@@ -56,6 +61,14 @@ if __name__ == '__main__':
             add_emp(emp_id,emp_name,emp_salary)
         elif option == 2:
             display_emps()
+        elif option == 3:
+            old_id = int(input())
+            new_id = int(input())
+            update_emp(old_id,new_id)
+        elif option == 4:
+            id = int(input())
+            delet_emp(id)
+
         else:
             break
 
