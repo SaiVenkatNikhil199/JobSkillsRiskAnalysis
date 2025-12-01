@@ -24,12 +24,39 @@ def display_emps():
     except Exception as e:
         print(e)
 
-if __name__ == '__main__':
-    emp_id = int(input())
-    emp_name = input()
-    emp_salary = float(input())
+def update_emp(old_id,new_id):
+    try:
+        for emp in emps:
+            if (old_id != emp.id):
+                # emp.id = new_id
+                print(f"Employee with the Id '{old_id}'' ")
+                return 
+            else:
+                emp.id = new_id 
+                return
+    except Exception as e:
+        print(e)
 
-    add_emp(emp_id,emp_name,emp_salary)
-    display_emps()
+def delet_emp(ep_id):
+    try:
+        
+
+
+
+
+if __name__ == '__main__':
+
+
+    while(True):
+        option = int(input())
+        if option == 1:
+            emp_id = int(input())
+            emp_name = input()
+            emp_salary = float(input())
+            add_emp(emp_id,emp_name,emp_salary)
+        elif option == 2:
+            display_emps()
+        else:
+            break
 
 
