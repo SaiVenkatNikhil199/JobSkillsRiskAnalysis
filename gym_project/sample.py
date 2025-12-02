@@ -23,12 +23,17 @@ def main():
     while(True):
         data = input() # 1 123 sai premium --> ['1','123','sai','premium']
         option = data.split(' ')[0]
-        rest = data.split('')[1:]
-        print(rest[1])
+        rest = data.split(' ')[1:]
+
+        # print(option)
+        # print(rest)
+        # print(rest[1])
         if option == '1':
-            id = int(rest[1])
-            name = rest[2]
-            plan = rest[3]
+            # print('add operation')
+            id = int(rest[0])
+            # print(id)
+            name = rest[1]
+            plan = rest[2]
             add(id,name,plan)
         elif option == 'exit':
             break
