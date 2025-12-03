@@ -30,6 +30,8 @@ def update_emp(old_id,new_name):
                 return 
     except Exception as e:
         print(e)
+    
+
 
 def delete_emp(old_id):
     try:
