@@ -31,9 +31,22 @@ def update_emp(old_id,new_name):
     except Exception as e:
         print(e)
     
-def update_emp(new_id,new_name,new_salary):
+def update_emp(old_id,new_id,new_name,new_salary):
     try:
-        
+        if old_id not in emps:
+            print('Employye wuth the id does not exist')
+            return 
+        if old_id == new_id and new_id in emps:
+            print('Cannot update')
+            return
+
+
+        existing_data = emps.pop(old_id)
+
+        existing_data['name'] = new_name 
+        existing_data['salary'] = new_salary 
+
+        emps[new_id] = existing_data
     except Exception as e:
         print(e)
 
