@@ -31,6 +31,12 @@ def update_emp(old_id,new_name):
     except Exception as e:
         print(e)
     
+def update_emp(new_id,new_name,new_salary):
+    try:
+        
+    except Exception as e:
+        print(e)
+
 
 
 def delete_emp(old_id):
