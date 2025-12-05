@@ -21,9 +21,12 @@ def add_memeber(id,name,plan):
 
 def show_members():
     try:
+        if(len(members) == 0):
+            print('No members found')
+            return 
         print('Members List:')
         for member in members:
-            print()
+            print(f"\"{member['name']}\" (ID: {member['id']}, Plan: {member['plan']})")
     except Exception as e:
         print(e)
 
@@ -34,6 +37,8 @@ def gym_management():
         name = input()
         plan = input()
         add_memeber(id,name,plan)
+    elif option == '2':
+        show_members() 
     
 
 
