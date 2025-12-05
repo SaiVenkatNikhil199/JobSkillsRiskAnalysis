@@ -32,8 +32,9 @@ def show_members():
 
 def update_member(id,new_plan):
     try:
-        if not ( new_plan[0] != '"' and new_plan[-1] != '"') :
+        if not ( new_plan[0] == '"' and new_plan[-1] == '"') :
             print('Error: Invalid input format. Invalid input format for Plan.')
+            return
         for member in members:
             if member['id'] == id:
                 member['plan'] = new_plan[1:-1]
@@ -48,7 +49,7 @@ def delete_member(id):
     try:
         for member in members:
             if member['id'] == id:
-                del member['id']
+                members.remove(member)
                 print(f"Deleted member with ID: {id}")
                 return 
         print(f"Error: Member with ID '{id}' not found.")
