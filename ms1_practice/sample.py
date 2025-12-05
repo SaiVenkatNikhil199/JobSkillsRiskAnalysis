@@ -19,6 +19,13 @@ def add_memeber(id,name,plan):
     except Exception as e:
         print(e)
 
+def show_members():
+    try:
+        print('Members List:')
+        for member in members:
+            print()
+    except Exception as e:
+        print(e)
 
 def gym_management():
     option = input()
