@@ -32,7 +32,7 @@ def show_members():
 
 def update_member(id,new_plan):
     try:
-        if( new_plan[0] != '"' and new_plan[-1] != '"') :
+        if not ( new_plan[0] != '"' and new_plan[-1] != '"') :
             print('Error: Invalid input format. Invalid input format for Plan.')
         for member in members:
             if member['id'] == id:
