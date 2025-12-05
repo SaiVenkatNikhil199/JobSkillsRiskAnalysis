@@ -6,7 +6,7 @@ def add_memeber(id,name,plan):
             if i['id'] == id:
                 print(f"Error: Member with ID {id} already exists.")
                 return 
-        if (name[0] == '"' and name[len(name)-1] == '"') and (plan[0] == '"' and plan[len(plan) - 1] == '"'):
+        if not ((name[0] == '"' and name[len(name)-1] == '"') and (plan[0] == '"' and plan[len(plan) - 1] == '"')):
             print('Error: Invalid input format. Invalid input format for Name/Plan.')
             return 
         member = {
@@ -15,14 +15,14 @@ def add_memeber(id,name,plan):
             'plan' : plan 
         }
         members.append(member)
-        print(f"Added member: '{name}' (ID: {id}, Plan: {plan})")
+        print(f'Added member: "{name}"" (ID: {id}, Plan: {plan})')
     except Exception as e:
         print(e)
 
 def show_members():
     try:
         if(len(members) == 0):
-            print('No members found')
+            print('No members found.')
             return 
         print('Members List:')
         for member in members:
@@ -31,16 +31,17 @@ def show_members():
         print(e)
 
 def gym_management():
-    option = input()
-    if option == '1':
-        id = int(input())
-        name = input()
-        plan = input()
-        add_memeber(id,name,plan)
-    elif option == '2':
-        show_members() 
+    while(True):
+        option = input()
+        if option == '1':
+            id = int(input())
+            name = input()
+            plan = input()
+            add_memeber(id,name,plan)
+        elif option == '2':
+            show_members() 
+        else:
+            break
     
-
-
 if __name__ == '__main__':
     gym_management()
