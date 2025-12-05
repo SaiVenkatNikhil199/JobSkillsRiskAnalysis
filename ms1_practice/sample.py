@@ -15,7 +15,7 @@ def add_memeber(id,name,plan):
             'plan' : plan 
         }
         members.append(member)
-        print(f'Added member: "{name}"" (ID: {id}, Plan: {plan})')
+        print(f'Added member: {name} (ID: {id}, Plan: {plan})')
     except Exception as e:
         print(e)
 
@@ -26,7 +26,7 @@ def show_members():
             return 
         print('Members List:')
         for member in members:
-            print(f"\"{member['name']}\" (ID: {member['id']}, Plan: {member['plan'][1:-1]})")
+            print(f"{member['name']} (ID: {member['id']}, Plan: {member['plan'][1:-1]})")
     except Exception as e:
         print(e)
 
@@ -47,7 +47,12 @@ def update_member(id,new_plan):
 def delete_member(id):
     try:
         for member in members:
-            if member
+            if member['id'] == id:
+                del member['id']
+                print(f"Deleted member with ID: {id}")
+                return 
+        print(f"Error: Member with ID '{id}' not found.")
+
     except Exception as e:
         print(e)
 
