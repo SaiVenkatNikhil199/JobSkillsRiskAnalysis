@@ -30,6 +30,12 @@ def show_members():
     except Exception as e:
         print(e)
 
+def update_member(id,new_plan):
+    try:
+        if( new_plan[0] != '"' and ne)
+    except Exception as e:
+        print(e)
+
 def gym_management():
     while(True):
         option = input()
