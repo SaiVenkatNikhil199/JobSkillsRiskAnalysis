@@ -6,7 +6,7 @@ def add_memeber(id,name,plan):
             if i['id'] == id:
                 print(f"Error: Member with ID {id} already exists.")
                 return 
-        if :
+        if (name[0] == '"' and name[len(name)-1] == '"') and (plan[0] == '"' and plan[len(plan) - 1] == '"'):
             print('Error: Invalid input format. Invalid input format for Name/Plan.')
             return 
         member = {
@@ -26,7 +26,6 @@ def gym_management():
         id = int(input())
         name = input()
         plan = input()
-
         add_memeber(id,name,plan)
     
 
