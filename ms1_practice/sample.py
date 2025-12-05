@@ -26,13 +26,28 @@ def show_members():
             return 
         print('Members List:')
         for member in members:
-            print(f"\"{member['name']}\" (ID: {member['id']}, Plan: {member['plan']})")
+            print(f"\"{member['name']}\" (ID: {member['id']}, Plan: {member['plan'][1:-1]})")
     except Exception as e:
         print(e)
 
 def update_member(id,new_plan):
     try:
-        if( new_plan[0] != '"' and ne)
+        if( new_plan[0] != '"' and new_plan[-1] != '"') :
+            print('Error: Invalid input format. Invalid input format for Plan.')
+        for member in members:
+            if member['id'] == id:
+                member['plan'] = new_plan[1:-1]
+                print(f"updated plan for member  ID {id} to {new_plan}")
+                return 
+
+        print(f"Error: Member with ID '{id}' not found.")
+    except Exception as e:
+        print(e)
+
+def delete_member(id):
+    try:
+        for member in members:
+            if member
     except Exception as e:
         print(e)
 
