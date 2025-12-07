@@ -1,25 +1,25 @@
 {
-  "uid" : "7f5afb43ab12bcd",
+  "uid" : "e249b21052d84a4c",
   "name" : "test_method_name",
   "fullName" : "tests.test_page.Test_Page#test_method_name",
   "historyId" : "92e36ecde2df6c767ac3d94de5694a63",
   "time" : {
-    "start" : 1762321241858,
-    "stop" : 1762321243682,
-    "duration" : 1824
+    "start" : 1765117925552,
+    "stop" : 1765117935911,
+    "duration" : 10359
   },
   "status" : "passed",
   "flaky" : false,
   "newFailed" : false,
   "newBroken" : false,
   "newPassed" : false,
-  "retriesCount" : 0,
+  "retriesCount" : 5,
   "retriesStatusChange" : false,
   "beforeStages" : [ {
     "name" : "_unittest_setUpClass_fixture_Test_Page",
     "time" : {
-      "start" : 1762321241858,
-      "stop" : 1762321241858,
+      "start" : 1765117925552,
+      "stop" : 1765117925552,
       "duration" : 0
     },
     "status" : "passed",
@@ -31,27 +31,11 @@
     "shouldDisplayMessage" : false,
     "hasContent" : false
   } ],
-  "testStage" : {
-    "status" : "passed",
-    "steps" : [ ],
-    "attachments" : [ {
-      "uid" : "80cedd9c4d219e6f",
-      "name" : "stdout",
-      "source" : "80cedd9c4d219e6f.txt",
-      "type" : "text/plain",
-      "size" : 876
-    } ],
-    "parameters" : [ ],
-    "stepsCount" : 0,
-    "attachmentsCount" : 1,
-    "shouldDisplayMessage" : false,
-    "hasContent" : true
-  },
   "afterStages" : [ {
     "name" : "_unittest_setUpClass_fixture_Test_Page::0",
     "time" : {
-      "start" : 1762321243683,
-      "stop" : 1762321243683,
+      "start" : 1765117935911,
+      "stop" : 1765117935911,
       "duration" : 0
     },
     "status" : "passed",
@@ -80,7 +64,7 @@
     "value" : "abcdaacdabbaf336422109cbdccbdedebthree-0"
   }, {
     "name" : "thread",
-    "value" : "12558-MainThread"
+    "value" : "7990-MainThread"
   }, {
     "name" : "framework",
     "value" : "pytest"
@@ -96,12 +80,54 @@
   } ],
   "parameters" : [ ],
   "links" : [ ],
-  "hidden" : true,
-  "retry" : true,
+  "hidden" : false,
+  "retry" : false,
   "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "254b2af446eea79d",
+      "status" : "passed",
+      "time" : {
+        "start" : 1765111371346,
+        "stop" : 1765111380437,
+        "duration" : 9091
+      }
+    }, {
+      "uid" : "e65a3f8fdac869be",
+      "status" : "passed",
+      "time" : {
+        "start" : 1762321265217,
+        "stop" : 1762321271624,
+        "duration" : 6407
+      }
+    }, {
+      "uid" : "1b0faf83a0040727",
+      "status" : "passed",
+      "time" : {
+        "start" : 1762321241858,
+        "stop" : 1762321243682,
+        "duration" : 1824
+      }
+    }, {
+      "uid" : "1b9845e80396f36b",
+      "status" : "passed",
+      "time" : {
+        "start" : 1762321202867,
+        "stop" : 1762321204723,
+        "duration" : 1856
+      }
+    }, {
+      "uid" : "799abc47cfdc5ff9",
+      "status" : "passed",
+      "time" : {
+        "start" : 1762321148514,
+        "stop" : 1762321150828,
+        "duration" : 2314
+      }
+    } ],
     "categories" : [ ],
     "tags" : [ "smoke" ]
   },
-  "source" : "7f5afb43ab12bcd.json",
+  "source" : "e249b21052d84a4c.json",
   "parameterValues" : [ ]
 }

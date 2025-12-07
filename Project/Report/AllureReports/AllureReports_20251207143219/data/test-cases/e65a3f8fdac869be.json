@@ -1,12 +1,12 @@
 {
-  "uid" : "a5fec66ad50c45ea",
+  "uid" : "e65a3f8fdac869be",
   "name" : "test_method_name",
   "fullName" : "tests.test_page.Test_Page#test_method_name",
   "historyId" : "92e36ecde2df6c767ac3d94de5694a63",
   "time" : {
-    "start" : 1762321148514,
-    "stop" : 1762321150828,
-    "duration" : 2314
+    "start" : 1762321265217,
+    "stop" : 1762321271624,
+    "duration" : 6407
   },
   "status" : "passed",
   "flaky" : false,
@@ -18,8 +18,8 @@
   "beforeStages" : [ {
     "name" : "_unittest_setUpClass_fixture_Test_Page",
     "time" : {
-      "start" : 1762321148513,
-      "stop" : 1762321148513,
+      "start" : 1762321265217,
+      "stop" : 1762321265217,
       "duration" : 0
     },
     "status" : "passed",
@@ -31,27 +31,11 @@
     "shouldDisplayMessage" : false,
     "hasContent" : false
   } ],
-  "testStage" : {
-    "status" : "passed",
-    "steps" : [ ],
-    "attachments" : [ {
-      "uid" : "83820b6f28a3c34",
-      "name" : "stdout",
-      "source" : "83820b6f28a3c34.txt",
-      "type" : "text/plain",
-      "size" : 876
-    } ],
-    "parameters" : [ ],
-    "stepsCount" : 0,
-    "attachmentsCount" : 1,
-    "shouldDisplayMessage" : false,
-    "hasContent" : true
-  },
   "afterStages" : [ {
     "name" : "_unittest_setUpClass_fixture_Test_Page::0",
     "time" : {
-      "start" : 1762321150828,
-      "stop" : 1762321150828,
+      "start" : 1762321271625,
+      "stop" : 1762321271625,
       "duration" : 0
     },
     "status" : "passed",
@@ -80,7 +64,7 @@
     "value" : "abcdaacdabbaf336422109cbdccbdedebthree-0"
   }, {
     "name" : "thread",
-    "value" : "12004-MainThread"
+    "value" : "12710-MainThread"
   }, {
     "name" : "framework",
     "value" : "pytest"
@@ -102,6 +86,6 @@
     "categories" : [ ],
     "tags" : [ "smoke" ]
   },
-  "source" : "a5fec66ad50c45ea.json",
+  "source" : "e65a3f8fdac869be.json",
   "parameterValues" : [ ]
 }

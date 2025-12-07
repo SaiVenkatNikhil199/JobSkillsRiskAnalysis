@@ -9,19 +9,19 @@
         "name" : "Test_Page",
         "children" : [ {
           "name" : "test_method_name",
-          "uid" : "77d9843961056f24",
+          "uid" : "e249b21052d84a4c",
           "parentUid" : "8401279abec502aa5fd6872bff7d1491",
           "status" : "passed",
           "time" : {
-            "start" : 1765111371346,
-            "stop" : 1765111380437,
-            "duration" : 9091
+            "start" : 1765117925552,
+            "stop" : 1765117935911,
+            "duration" : 10359
           },
           "flaky" : false,
           "newFailed" : false,
           "newPassed" : false,
           "newBroken" : false,
-          "retriesCount" : 4,
+          "retriesCount" : 5,
           "retriesStatusChange" : false,
           "parameters" : [ ]
         } ],
