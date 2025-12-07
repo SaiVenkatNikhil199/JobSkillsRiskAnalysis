@@ -1,0 +1,114 @@
+{
+  "uid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+  "name" : "timeline",
+  "children" : [ {
+    "name" : "abcdaacdabbaf336422109cbdccbdedebthree-0",
+    "children" : [ {
+      "name" : "12004-MainThread",
+      "children" : [ {
+        "name" : "test_method_name",
+        "uid" : "a5fec66ad50c45ea",
+        "parentUid" : "573591897de100e39cf91c749eb4af34",
+        "status" : "passed",
+        "time" : {
+          "start" : 1762321148514,
+          "stop" : 1762321150828,
+          "duration" : 2314
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "573591897de100e39cf91c749eb4af34"
+    }, {
+      "name" : "12710-MainThread",
+      "children" : [ {
+        "name" : "test_method_name",
+        "uid" : "da98c2dca7fbb2b4",
+        "parentUid" : "15d8c5ff8a0b49f22a02dae89e09498c",
+        "status" : "passed",
+        "time" : {
+          "start" : 1762321265217,
+          "stop" : 1762321271624,
+          "duration" : 6407
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "15d8c5ff8a0b49f22a02dae89e09498c"
+    }, {
+      "name" : "12339-MainThread",
+      "children" : [ {
+        "name" : "test_method_name",
+        "uid" : "86b1ce1da1fc4e7",
+        "parentUid" : "25da49987654bd431eb3a6dd7b94c7a3",
+        "status" : "passed",
+        "time" : {
+          "start" : 1762321202867,
+          "stop" : 1762321204723,
+          "duration" : 1856
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "25da49987654bd431eb3a6dd7b94c7a3"
+    }, {
+      "name" : "6806-MainThread",
+      "children" : [ {
+        "name" : "test_method_name",
+        "uid" : "77d9843961056f24",
+        "parentUid" : "41e5a14ba342de0811c4cd4472152165",
+        "status" : "passed",
+        "time" : {
+          "start" : 1765111371346,
+          "stop" : 1765111380437,
+          "duration" : 9091
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 4,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "41e5a14ba342de0811c4cd4472152165"
+    }, {
+      "name" : "12558-MainThread",
+      "children" : [ {
+        "name" : "test_method_name",
+        "uid" : "7f5afb43ab12bcd",
+        "parentUid" : "884b4b823783c13fd34b0bc5cf93cf85",
+        "status" : "passed",
+        "time" : {
+          "start" : 1762321241858,
+          "stop" : 1762321243682,
+          "duration" : 1824
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "884b4b823783c13fd34b0bc5cf93cf85"
+    } ],
+    "uid" : "0f6b5363d1f06e11c6cc457f16ab62d2"
+  } ]
+}

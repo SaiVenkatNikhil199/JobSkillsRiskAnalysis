@@ -1,16 +1,14 @@
 import configparser
 
+
 class ConfigReader:
     def __init__(self):
         self.config = configparser.ConfigParser()
-        self.config.read('/home/coder/project/workspace/Project/config/config.properties')
+        self.config.read(
+            '/home/coder/project/workspace/Project/config/config.properties')
 
     def get_url(self):
         return self.config['DEFAULT']['url']
 
     def get_browser_name(self):
         return self.config['DEFAULT']['browserName']
-    
-    def get_url2(self):
-        return self.config['DEFAULT']['url2']
-

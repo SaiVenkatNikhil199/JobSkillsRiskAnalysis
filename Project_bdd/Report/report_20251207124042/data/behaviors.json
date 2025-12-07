@@ -1,0 +1,26 @@
+{
+  "uid" : "b1a8273437954620fa374b796ffaacdd",
+  "name" : "behaviors",
+  "children" : [ {
+    "name" : "Sample",
+    "children" : [ {
+      "name" : "Sample scenario",
+      "uid" : "6d8dfb9883971fe1",
+      "parentUid" : "3a3c28b47568a3ed7e725c1552fc53db",
+      "status" : "broken",
+      "time" : {
+        "start" : 1765111225953,
+        "stop" : 1765111242698,
+        "duration" : 16745
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 0,
+      "retriesStatusChange" : false,
+      "parameters" : [ ]
+    } ],
+    "uid" : "3a3c28b47568a3ed7e725c1552fc53db"
+  } ]
+}

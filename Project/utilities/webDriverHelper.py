@@ -39,17 +39,6 @@ class WebDriverHelper:
             traceback.print_exc()
             raise Exception("Error in " + str(e))
 
-    def clearSendKeys(self, locator, text):
-        try:
-            element = WebDriverWait(self.driver, 10).until(
-                EC.visibility_of_element_located(locator))
-            element.clear()
-            element.send_keys(text)
-
-        except WebDriverException as e:
-            traceback.print_exc()
-            raise Exception("Error in " + str(e))
-
     def hoverOneElement(self, locator):
         try:
             element = WebDriverWait(self.driver, 10).until(
@@ -80,10 +69,10 @@ class WebDriverHelper:
     def js_scroll(self, locator):
         try:
             element = WebDriverWait(self.driver, 10).until(
-                EC.visibility_of_element_located(locator))
+                EC.presence_of_element_located(locator))
 
             self.driver.execute_script(
-                "arguments[0].scrollIntoView();", element)
+                "arguments[0].scrollIntoView({block:'center'});", element)
 
         except Exception as e:
             print(f'An Error occured: {e}')
@@ -126,6 +115,7 @@ class WebDriverHelper:
 
         except Exception as e:
             print(f'An Error ocured: {e}')
+
 
     def hoverOneElement_click(self, firstLocator, secondLocator):
         try:

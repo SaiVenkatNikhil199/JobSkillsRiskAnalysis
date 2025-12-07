@@ -1,7 +1,7 @@
 selenium
 webdriver-manager
 pandas
+pytest
 openpyxl
-allure-behave
-behave
-
+allure-pytest
+configparser
