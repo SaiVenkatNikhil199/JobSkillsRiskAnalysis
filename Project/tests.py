@@ -1,75 +1,179 @@
-# test_main.py
 import pytest
 import main
 
+
 def setup_function():
-    """Reset the students list before each test"""
-    main.students.clear()
+    """Reset the items list before every test"""
+    main.items.clear()
 
-# 1. Add Student successfully
-def test_add_student_success():
-    msg = main.add_student(101, "Alice Johnson", "10th", 450)
-    assert msg == "Added student: Alice Johnson 10th 450 (ID: 101)"
 
-# 2. Add Student duplicate ID
-def test_add_student_duplicate():
-    main.add_student(101, "Alice Johnson", "10th", 450)
-    msg = main.add_student(101, "Bob Smith", "12th", 480)
-    assert msg == "Error: Student with ID '101' already exists."
+# 1. Dynamic ADD item
+@pytest.mark.parametrize("value", [10, 100, "abc", 3.14])
+def test_add_item_dynamic(value, capsys):
+    main.add_item(value)
+    captured = capsys.readouterr().out.strip()
+    assert captured == f"Item added: {value}"
 
-# 3. Show students when empty
-def test_show_students_empty():
-    result = main.show_students()
-    assert result == "No students in system"
 
-# 4. Show students when non-empty
-def test_show_students_nonempty():
-    main.add_student(101, "Alice Johnson", "10th", 450)
-    main.add_student(102, "Bob Smith", "12th", 480)
-    result = main.show_students()
-    assert "101 Alice Johnson 10th 450" in result
-    assert "102 Bob Smith 12th 480" in result
+# 2. Dynamic INSERT item
+@pytest.mark.parametrize("initial, index, value", [
+    ([1, 2], 1, 50),
+    (["a", "b"], 0, "z"),
+    ([100], 1, 999),
+])
+def test_insert_item_dynamic(initial, index, value, capsys):
+    main.items.extend(initial)
+    capsys.readouterr()
 
-# 5. Update grade successfully
-def test_update_grade_success():
-    main.add_student(102, "Bob Smith", "12th", 480)
-    msg = main.update_grade(102, "11th")
-    assert msg == "Updated grade for student ID 102 to 11th"
+    main.insert_item(index, value)
+    captured = capsys.readouterr().out.strip()
+    assert captured == f"Item inserted at {index}: {value}"
 
-# 6. Update grade with non-existent ID
-def test_update_grade_not_found():
-    msg = main.update_grade(999, "11th")
-    assert msg == "Error: Student with ID '999' not found."
 
-# 7. Update marks successfully
-def test_update_marks_success():
-    main.add_student(101, "Alice Johnson", "10th", 450)
-    msg = main.update_marks(101, 470)
-    assert msg == "Updated marks for student ID 101 to 470"
+# 3. Insert invalid index
+@pytest.mark.parametrize("index", [-1, 999])
+def test_insert_invalid(index, capsys):
+    main.insert_item(index, "X")
+    captured = capsys.readouterr().out.strip()
+    assert captured == "Invalid index."
 
-# 8. Update marks with non-existent ID
-def test_update_marks_not_found():
-    msg = main.update_marks(999, 500)
-    assert msg == "Error: Student with ID '999' not found."
 
-# 9. Delete student successfully
-def test_delete_student_success():
-    main.add_student(101, "Alice Johnson", "10th", 450)
-    msg = main.delete_student(101)
-    assert msg == "Deleted student with ID: 101"
+# 4. Print items dynamic
+@pytest.mark.parametrize("values", [
+    [],
+    [1, 2, 3],
+    ["x", "y"],
+])
+def test_print_items_dynamic(values, capsys):
+    main.items.extend(values)
+    main.print_items()
+    captured = capsys.readouterr().out.strip()
+    assert captured == f"Current List: {values}"
 
-# 10. Delete student not found
-def test_delete_student_not_found():
-    msg = main.delete_student(101)
-    assert msg == "Error: Student with ID '101' not found."
 
-# 11. Search student found
-def test_search_student_found():
-    main.add_student(101, "Alice Johnson", "10th", 450)
-    msg = main.search_student("Alice Johnson")
-    assert msg == "101 Alice Johnson 10th 450"
+# 5. Traverse dynamic
+@pytest.mark.parametrize("values", [
+    [1, 2],
+    ["a", "b", "c"],
+])
+def test_traverse_items_dynamic(values, capsys):
+    main.items.extend(values)
+    main.traverse_items()
+    captured = capsys.readouterr().out.strip().split("\n")
 
-# 12. Search student not found
-def test_search_student_not_found():
-    msg = main.search_student("Bob Smith")
-    assert msg == "No student found with name Bob Smith"
+    assert captured[0] == "Traversal:"
+    assert captured[1:] == [str(v) for v in values]
+
+
+# 6. Size dynamic
+@pytest.mark.parametrize("values", [
+    [],
+    [10],
+    [1, 2, 3, 4],
+])
+def test_size_dynamic(values, capsys):
+    main.items.extend(values)
+    main.size()
+    captured = capsys.readouterr().out.strip()
+    assert captured == f"Size of list: {len(values)}"
+
+
+# 7. Update dynamic
+@pytest.mark.parametrize("values, index, new_val", [
+    ([10, 20], 0, 999),
+    (["x", "y"], 1, "updated"),
+])
+def test_update_item_dynamic(values, index, new_val, capsys):
+    main.items.extend(values)
+    capsys.readouterr()
+
+    main.update_item(index, new_val)
+    captured = capsys.readouterr().out.strip()
+    assert captured == f"Updated index {index} to: {new_val}"
+
+
+# 8. Update invalid index
+@pytest.mark.parametrize("index", [-1, 999])
+def test_update_invalid(index, capsys):
+    main.update_item(index, "anything")
+    captured = capsys.readouterr().out.strip()
+    assert captured == "Invalid index."
+
+
+# 9. Delete dynamic
+@pytest.mark.parametrize("values, target", [
+    ([10, 20, 30], 20),
+    (["x", "y"], "x"),
+])
+def test_delete_item_dynamic(values, target, capsys):
+    main.items.extend(values)
+    capsys.readouterr()
+
+    main.delete_item(target)
+    captured = capsys.readouterr().out.strip()
+    assert captured == f"Item removed: {target}"
+
+
+# 10. Delete non-existent
+def test_delete_not_found(capsys):
+    main.delete_item("unknown")
+    captured = capsys.readouterr().out.strip()
+    assert captured == "Value not found."
+
+
+# 11. Delete at dynamic
+@pytest.mark.parametrize("values, index", [
+    ([10, 20, 30], 1),
+    (["a", "b", "c"], 0),
+])
+def test_delete_at_dynamic(values, index, capsys):
+    main.items.extend(values)
+    capsys.readouterr()
+
+    main.delete_at(index)
+    captured = capsys.readouterr().out.strip()
+    assert captured == f"Removed item at index {index}: {values[index]}"
+
+
+# 12. Delete at invalid index
+@pytest.mark.parametrize("index", [-10, 100])
+def test_delete_at_invalid(index, capsys):
+    main.delete_at(index)
+    captured = capsys.readouterr().out.strip()
+    assert captured == "Invalid index."
+
+
+# 13. Search dynamic (found)
+@pytest.mark.parametrize("values, target", [
+    ([10, 20, 30], 20),
+    (["x", "y"], "y"),
+])
+def test_search_found(values, target, capsys):
+    main.items.extend(values)
+    capsys.readouterr()
+
+    main.search_item(target)
+    captured = capsys.readouterr().out.strip()
+    assert captured == f"Value {target} found at index: {values.index(target)}"
+
+
+# 14. Search not found
+def test_search_not_found(capsys):
+    main.search_item("something")
+    captured = capsys.readouterr().out.strip()
+    assert captured == "Value not found."
+
+
+# 15. Sort dynamic
+@pytest.mark.parametrize("values", [
+    [3, 1, 2],
+    ["c", "a", "b"],
+])
+def test_sort_items_dynamic(values, capsys):
+    expected = sorted(values)
+    main.items.extend(values)
+    capsys.readouterr()
+
+    main.sort_items()
+    captured = capsys.readouterr().out.strip()
+    assert captured == f"List sorted: {expected}"
