@@ -70,41 +70,6 @@ def sort_items():
     items.sort()
     print("List sorted:", items)
 
-
-# REVERSE
-def reverse_items():
-    items.reverse()
-    print("List reversed:", items)
-
-
-# CLEAR
-def clear_items():
-    items.clear()
-    print("List cleared.")
-
-
-# EXTRA
-def sum_items():
-    try:
-        print("Sum:", sum(items))
-    except TypeError:
-        print("Cannot sum non-numeric values.")
-
-
-def max_item():
-    if items:
-        print("Max:", max(items))
-    else:
-        print("List empty.")
-
-
-def min_item():
-    if items:
-        print("Min:", min(items))
-    else:
-        print("List empty.")
-
-
 # ----------------------------------------
 # Example usage:
 # ----------------------------------------
@@ -114,7 +79,7 @@ if __name__ == "__main__":
         if option == 1:
             item = int(input())
             add_item(item)
-            print(items)
+            # print(items)
         elif option == 2:
             index = int(input())
             elem = int(input())
@@ -124,27 +89,16 @@ if __name__ == "__main__":
         elif option == 4:
             traverse_items()
         elif option == 5:
-            
-
-    update_item(0, 5)
-    print_items()
-
-    delete_item(20)
-    print_items()
-
-    search_item(15)
-
-    sort_items()
-    reverse_items()
-
-    size()
-    
-    sum_items()
-    
-    max_item()
-    
-    min_item()
-
-    clear_items()
-    
-    print_items()
+            index = int(input())
+            new_value = int(input())
+            update_item(index,new_value)
+        elif option == 6:
+            value = int(input())
+            delete_item(value)
+        elif option == 7:
+            value = int(input())
+            search_item(value)
+        elif option == 8:
+            size()
+        elif option == 9:
+            sort_items()
