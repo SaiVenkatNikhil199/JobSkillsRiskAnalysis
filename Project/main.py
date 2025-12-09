@@ -109,14 +109,22 @@ def min_item():
 # Example usage:
 # ----------------------------------------
 if __name__ == "__main__":
-    
-    add_item(10)
-    add_item(20)
-    
-    insert_item(1, 15)
-    print_items()
-    
-    traverse_items()
+    while(True):
+        option = int(input())
+        if option == 1:
+            item = int(input())
+            add_item(item)
+            print(items)
+        elif option == 2:
+            index = int(input())
+            elem = int(input())
+            insert_item(index, elem)
+        elif option == 3:
+            print_items()
+        elif option == 4:
+            traverse_items()
+        elif option == 5:
+            
 
     update_item(0, 5)
     print_items()
