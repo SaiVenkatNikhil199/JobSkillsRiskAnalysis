@@ -61,7 +61,7 @@ def test_traverse_items_dynamic(values, capsys):
     main.traverse_items()
     captured = capsys.readouterr().out.strip().split("\n")
 
-    assert captured[0] == "Traversal:"
+    assert captured[0] == "Items in the list:"
     assert captured[1:] == [str(v) for v in values]
 
 

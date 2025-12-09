@@ -22,7 +22,7 @@ def print_items():
 
 
 def traverse_items():
-    print("Items in the :")
+    print("Items in the list:")
     for x in items:
         print(x)
 
