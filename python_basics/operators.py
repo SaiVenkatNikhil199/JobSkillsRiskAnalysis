@@ -115,3 +115,7 @@ name2 = 'sai'
 print(name is not name2)
 print(not name is name2)
 
+print(8&12)
+
+
+print(8^12)
