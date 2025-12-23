@@ -37,3 +37,16 @@ print(salary)
 
 print(type(salary))
 
+name = "sai"
+# name[0] = 'z'
+print(name)
+print(type(name))
+
+is_employyed = False 
+print(is_employyed)
+print(type(is_employyed))
+
+count = None 
+# food_items = {}
+# print(bool(count))
+print(count)
