@@ -21,12 +21,30 @@ print(12 % 11)
 
 # Assignment operator
 
-# Num1 = 30 
+Num1 = 30 
+
+Num1 += 10 # Num1 = Num1 + 10
+
+print(Num1)
+
+Num1 -= 30 # Num1 = Num1 - 30
+
+print(Num1)
+
+Num1 *= 1
+
+Num1 /=1
+
+Num1 //=1
+
+Num1 %=1
 
 # Relational operators
 
-Num1 = 100
-Num2 = 101
+
+
+# Num1 = 100
+# Num2 = 101
 
 # print(Num1 > Num2) 
 # print(Num1 < Num2) 
@@ -40,5 +58,5 @@ Num2 = 101
 
 # print(Num1 is Num2)
 
-print(Num1 != Num2)
+# print(Num1 != Num2)
 
