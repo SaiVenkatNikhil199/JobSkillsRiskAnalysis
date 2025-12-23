@@ -115,7 +115,19 @@ name2 = 'sai'
 print(name is not name2)
 print(not name is name2)
 
-print(8&12)
+# print(8&12)
 
 
-print(8^12)
+# print(8^12)
+
+# shift operators
+
+# right shift -- >> 
+
+# left shift -- <<
+
+# num >> k
+print(8 >> 2) # 8 // 2**k
+
+print(8 << 2) # 8 * 2**k
+
