@@ -47,10 +47,10 @@ Num1 = 100
 Num2 = 101
 Num3 = Num1 
 
-print('The number is : ',Num1)
-print('The number is ',Num3)
-print('The address is at : ',id(Num1))
-print('The address is at : ',id(Num3))
+# print('The number is : ',Num1)
+# print('The number is ',Num3)
+# print('The address is at : ',id(Num1))
+# print('The address is at : ',id(Num3))
 
 Num3 = 121
 
@@ -109,4 +109,9 @@ marks = 80
 
 # membership operators 
 
-print(1 in 1)
+# print('a' not in 'abc')
+name = 'sai'
+name2 = 'sai'
+print(name is not name2)
+print(not name is name2)
+
