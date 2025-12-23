@@ -127,7 +127,10 @@ print(not name is name2)
 # left shift -- <<
 
 # num >> k
-print(8 >> 2) # 8 // 2**k
+# print(8 >> 2) # 8 // 2**k
 
-print(8 << 2) # 8 * 2**k
+# print(8 << 2) # 8 * 2**k
 
+# "A" if True else False
+
+print(-8 >> 2)
