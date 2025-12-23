@@ -47,6 +47,25 @@ Num1 = 100
 Num2 = 101
 Num3 = Num1 
 
+print('The number is : ',Num1)
+print('The number is ',Num3)
+print('The address is at : ',id(Num1))
+print('The address is at : ',id(Num3))
+
+Num3 = 121
+
+
+print(Num3)
+
+
+
+# list_ = [1,2,3]
+
+# list_2 = list_
+
+# list_2[2] = 566  
+# print(list_)
+
 
 # print(Num1 > Num2) 
 # print(Num1 < Num2) 
@@ -63,3 +82,25 @@ Num3 = Num1
 # print(Num1 != Num2)
 
 
+# logical operators
+
+# and 
+
+# print(1 < 2 and 3 > 4)
+
+# # or 
+
+# print(1 > 2 or 3 > 4)
+
+
+# result = 80 and 0 # True and True 
+
+# result2 = 80 or 0
+
+# print(result2)
+
+marks = 80 
+
+result3 = marks == 80 or marks % 2 == 0
+
+print(result3)
