@@ -43,8 +43,10 @@ Num1 %=1
 
 
 
-# Num1 = 100
-# Num2 = 101
+Num1 = 100
+Num2 = 101
+Num3 = Num1 
+
 
 # print(Num1 > Num2) 
 # print(Num1 < Num2) 
@@ -59,4 +61,5 @@ Num1 %=1
 # print(Num1 is Num2)
 
 # print(Num1 != Num2)
+
 
