@@ -101,6 +101,12 @@ print(Num3)
 
 marks = 80 
 
-result3 = marks == 80 or marks % 2 == 0
+# result3 = 80 and 0 and ''
 
-print(result3)
+# result = marks and 0
+
+# print(not (0 == 0 or 100 > 50))
+
+# membership operators 
+
+print(1 in 1)
