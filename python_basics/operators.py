@@ -133,4 +133,4 @@ print(not name is name2)
 
 # "A" if True else False
 
-print(-8 >> 2)
+print(-8 << 2)
