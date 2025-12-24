@@ -57,5 +57,29 @@ print(np_zero)
 print(np_identity)
 # print(student_grades_numpy.)
 
-np_row = numpy.array[1,2,3,4,5]
+np_row = numpy.array([1,2,3,4,5])
+np_col = numpy.array([
+    [1],
+    [2],
+    [3],
+    [4],
+    [5]
+])
+print(np_row.shape)
+print(np_col.shape)
+
+final_numpu_mat = np_row + np_col 
+
+print(final_numpu_mat)
+
+print(final_numpu_mat.shape)
+
+new_row_array = numpy.append(np_row,123)
+new_row_array.sum()
+new_row_array.mean()
+print(new_row_array.shape)
+new_row_array.resize((1,6))
+print(new_row_array.shape)
+print(new_row_array)
+
 
