@@ -80,6 +80,24 @@ new_row_array.mean()
 print(new_row_array.shape)
 new_row_array.resize((1,6))
 print(new_row_array.shape)
-print(new_row_array)
+print(new_row_array[0])
+
+print(final_numpu_mat[0][0])
+
+print(final_numpu_mat[1,:])
+dummy_arr = numpy.array([])
+
+# a = int(input())
+# b = int(input())
+# for i in range(a):
+#     for j in range(b):
+#         dummy_arr[i,j] = int(input())
+
+# numpy.arange(a,b)
+
+final_resized_mat = numpy.arange(15,21).reshape(2,3)
+# 15 16 17 18 19 20
+
+print(final_resized_mat)
 
 
