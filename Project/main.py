@@ -104,8 +104,3 @@
 #             sort_items()
 
 
-import os
-
-os.getcwd()
-
-os.
