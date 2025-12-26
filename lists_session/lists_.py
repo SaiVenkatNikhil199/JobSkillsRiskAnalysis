@@ -43,16 +43,48 @@
 # tuples 
 
 
-my_tuple = (1,2,2,2,2,3,4)
-my_set = set(my_tuple)
-print(my_set)
-my_tuple[-1][0] = 121
-my_tuple_1 = (9)
+# my_tuple = (1,2,2,2,2,3,4,[1,2,3])
+# my_set = set(my_tuple)
+# print(my_set)
+# my_tuple[-1][0] = 121
+# my_tuple_1 = (9,)
+# print(type(my_tuple_1))
+# for i in my_tuple:
+#     print(i)
+# len_tuple = my_tuple.index(3)
+# print(len_tuple)
 
-for i in my_tuple:
-    print(i)
-len_tuple = my_tuple.index(3)
-print(len_tuple)
+# print(len(my_tuple))
 
-print(len(my_tuple))
+# del my_tuple
+
+# print(my_tuple)
+
+tuple1 = (1,2,3)
+tuple2 = (4,5,6)
+print(tuple1)
+print(tuple2)
+print(tuple1 + tuple2)
+p
+list1 = [55,55,56,90,55]
+
+my_indexes = []
+for i in range(len(list1)):
+    if list1[i] == 55:
+        my_indexes.append(i)
+
+print(list1)
+list1.pop(
+    my_indexes[-1]
+)
+print(list1)
+# list1.remove(list1[count-1])
+
+# count = list1.count(55)
+# list1.remove(list1[count-1])
+
+# print(list1.index(55))
+# print(list1.index(55))
+
+# list1.
 
