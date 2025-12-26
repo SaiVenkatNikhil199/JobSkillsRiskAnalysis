@@ -65,26 +65,25 @@ tuple2 = (4,5,6)
 print(tuple1)
 print(tuple2)
 print(tuple1 + tuple2)
-p
-list1 = [55,55,56,90,55]
+print(tuple1[0:])
+# list1 = [55,55,56,90,55]
 
-my_indexes = []
-for i in range(len(list1)):
-    if list1[i] == 55:
-        my_indexes.append(i)
+# my_indexes = []
+# for i in range(len(list1)):
+#     if list1[i] == 55:
+#         my_indexes.append(i)
 
-print(list1)
-list1.pop(
-    my_indexes[-1]
-)
-print(list1)
-# list1.remove(list1[count-1])
+# print(list1)
+# list1.pop(
+#     my_indexes[-1]
+# )
+# print(list1)
+# # list1.remove(list1[count-1])
 
-# count = list1.count(55)
-# list1.remove(list1[count-1])
+# # count = list1.count(55)
+# # list1.remove(list1[count-1])
 
-# print(list1.index(55))
-# print(list1.index(55))
+# # print(list1.index(55))
+# # print(list1.index(55))
 
-# list1.
-
+# # list1.
