@@ -60,12 +60,34 @@
 
 # print(my_tuple)
 
-tuple1 = (1,2,3)
-tuple2 = (4,5,6)
-print(tuple1)
-print(tuple2)
-print(tuple1 + tuple2)
-print(tuple1[0:])
+# tuple1 = (1,2,3,4,5)
+
+# a,b,c = tuple1 
+
+
+# a,b,*c =  tuple1
+
+
+# print(a)
+# print(b)
+# print(c)
+# list1 = [1,2,3,4,5]
+
+# a,b,c,d,e = list1 
+
+# print(a)
+# print(b)
+# print(c)
+# print(d)
+# print(e)
+
+
+
+# tuple2 = (4,5,6)
+# print(tuple1)
+# print(tuple2)
+# print(tuple1 + tuple2)
+# print(tuple1[0:])
 # list1 = [55,55,56,90,55]
 
 # my_indexes = []
@@ -87,3 +109,22 @@ print(tuple1[0:])
 # # print(list1.index(55))
 
 # # list1.
+
+# def add(a,b):
+#     return a,b,a+b  
+
+# add_result = add(1,2)
+# print(type(add_result))
+
+# num1,num2,result_val = add_result
+# print(num1)
+# print(num2)
+# print(result_val)
+
+my_list = [2,5]
+
+my_copied_list = my_list
+my_copied_list[-1] = 500
+
+print(my_list)
+print(my_copied_list)
