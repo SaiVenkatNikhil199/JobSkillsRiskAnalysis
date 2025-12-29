@@ -27,20 +27,33 @@
 # lines = file5.readline()
 # print(len(lines))
 # file5.close()
-import gzip
-import json 
-with gzip.open('data.txt.gz','r') as f:
-    f.read()
+# import gzip
+# import json 
+# with gzip.open('data.txt.gz','r') as f:
+#     f.read()
 
 with open('data.txt','r') as file6:
     data = file6.read()
 
 print(data)
 
-with open('my_file.json','r') as f:
-    json.dumps() 
+with open('data.txt','w') as file7:
+    file7.write('')
+
+with open('data.txt','a') as file7:
+    file7.write('')
+
+with open('data.txt','r') as file8, open('data2.txt','w') as file9:
+    file8.read()
+    file9.write()
+
+with open('data.txt','w') as f:
+    for i in range(10):
+        input_data = input()
+        f.write(input_data+'\n')
 
 
-
+# with open('my_file.json','r') as f:
+#     json.dumps() 
 
 
