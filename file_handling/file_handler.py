@@ -8,8 +8,11 @@
 
 
 # file handling append operation
+
 # file2 = open('data.txt','a')  
+
 # file2.write("This is CSS\n")
+
 # file2.close()
 
 # # file handling read operation
