@@ -1,5 +1,6 @@
 import pytest
 import main
+import runpy
 
 
 # 1. Create student and add marks
@@ -9,7 +10,6 @@ def test_student_add_marks():
     s.add_mark(90)
 
     assert s.marks == [80, 90]
-
 
 # 2. Calculate average normally
 def test_calculate_average_normal():
@@ -24,12 +24,7 @@ def test_calculate_average_empty():
     s = main.Student("Empty")
     assert s.calculate_average() == 0
 
-
 # 4. Program output — valid input
-import pytest
-import runpy
-import main
-
 
 def test_program_valid_input(monkeypatch, capsys):
     inputs = iter(["3", "Ravi", "80", "90", "100"])
@@ -42,8 +37,6 @@ def test_program_valid_input(monkeypatch, capsys):
     assert output[0] == "Student Name: Ravi"
     assert output[1] == "Marks: [80, 90, 100]"
     assert output[2] == "Average Marks: 90.00"
-
-
 
 # 5. Program with zero subjects
 def test_program_zero_subjects(monkeypatch, capsys):
@@ -68,6 +61,7 @@ def test_invalid_mark(monkeypatch, capsys):
     runpy.run_module("main", run_name="__main__")
 
     output = capsys.readouterr().out.strip()
+    
     assert output == "Invalid input! Please enter numeric values for marks and subject count."
 
 
