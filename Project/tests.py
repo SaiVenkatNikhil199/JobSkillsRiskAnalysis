@@ -50,8 +50,7 @@ def test_program_zero_subjects(monkeypatch, capsys):
     inputs = iter(["0", "John"])
     monkeypatch.setattr("builtins.input", lambda: next(inputs))
 
-    import importlib
-    importlib.reload(main)
+    runpy.run_module("main", run_name="__main__")
 
     output = capsys.readouterr().out.strip().split("\n")
 
@@ -60,16 +59,17 @@ def test_program_zero_subjects(monkeypatch, capsys):
     assert output[2] == "Average Marks: 0.00"
 
 
+
 # 6. Program invalid marks input
 def test_invalid_mark(monkeypatch, capsys):
     inputs = iter(["2", "Maya", "abc", "50"])
     monkeypatch.setattr("builtins.input", lambda: next(inputs))
 
-    import importlib
-    importlib.reload(main)
+    runpy.run_module("main", run_name="__main__")
 
     output = capsys.readouterr().out.strip()
     assert output == "Invalid input! Please enter numeric values for marks and subject count."
+
 
 
 # 7. Program invalid subject count
@@ -77,11 +77,11 @@ def test_invalid_subject_count(monkeypatch, capsys):
     inputs = iter(["abc"])
     monkeypatch.setattr("builtins.input", lambda: next(inputs))
 
-    import importlib
-    importlib.reload(main)
+    runpy.run_module("main", run_name="__main__")
 
     output = capsys.readouterr().out.strip()
     assert output == "Invalid input! Please enter numeric values for marks and subject count."
+
 
 
 # 8. Large marks values
