@@ -3,6 +3,7 @@ import main
 import runpy
 
 
+
 # 1. Create student and add marks
 def test_student_add_marks():
     s = main.Student("Nikhil")
@@ -61,7 +62,7 @@ def test_invalid_mark(monkeypatch, capsys):
     runpy.run_module("main", run_name="__main__")
 
     output = capsys.readouterr().out.strip()
-    
+
     assert output == "Invalid input! Please enter numeric values for marks and subject count."
 
 
