@@ -2,8 +2,6 @@ import pytest
 import main
 import runpy
 
-
-
 # 1. Create student and add marks
 def test_student_add_marks():
     s = main.Student("Nikhil")
