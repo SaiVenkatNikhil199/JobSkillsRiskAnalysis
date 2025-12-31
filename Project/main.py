@@ -104,3 +104,40 @@
 #             sort_items()
 
 
+class Student:
+    def __init__(self, name):
+        self.name = name
+        self.marks = []
+
+    def add_mark(self, mark):
+        self.marks.append(mark)
+
+    def calculate_average(self):
+        if not self.marks:
+            return 0
+        return sum(self.marks) / len(self.marks)
+
+def main():
+
+    try:
+        n = int(input())
+        name = input()
+
+        student = Student(name)
+
+        for _ in range(n):
+            mark = int(input())
+            student.add_mark(mark)
+
+        average = student.calculate_average()
+
+        print(f"Student Name: {student.name}")
+        print(f"Marks: {student.marks}")
+        print(f"Average Marks: {average:.2f}")
+
+    except ValueError:
+        print("Invalid input! Please enter numeric values for marks and subject count.")
+
+if __name__ == '__main__':
+    main()
+
