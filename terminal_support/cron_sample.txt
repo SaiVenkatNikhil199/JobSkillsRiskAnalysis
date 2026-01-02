@@ -1,2 +1,0 @@
-* * * * * echo "Hello" >> /home/coder/project/workspace/terminal_support/cron_sample.txt
-
