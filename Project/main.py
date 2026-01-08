@@ -1,143 +1,88 @@
-# # Global list
-# items = []
+inventory = {}
+
+class ProductNotFoundException(Exception):
+    pass
+
+def add_product(product_id,name,category,price,quantity,discount):
+    try:
+        if product_id in inventory:
+            raise ProductNotFoundException(f"Cannot add: Product ID {product_id} already exists.")
+        inventory[product_id] = {
+            'name' : name,
+            'category' : category,
+            'price' : price,
+            'quantity' : quantity,
+            'discount' : discount
+        }
+        print(f"Inventory updated: {product_id} | {name} | {category} | {price} | {quantity} units | {discount}% discount")
+    except ProductNotFoundException as e:
+        print(e)
 
 
-# # CREATE
-# def add_item(value):
-#     items.append(value)
-#     print("Item added:", value)
+def view_inventory():
+    try :
+        if not inventory:
+            raise ProductNotFoundException("Inventory is empty.")
+        print("Current Inventory")
+        totalInventory = 0
+        for id,details in inventory.items():
+            print(f"{id} | {details['name']} | {details['category']} | {details['price']} | {details['quantity']} units | {details['discount']}% discount | Total: {round(details['price']*details['quantity']*(1-(details['discount']/100)),2)}")
+            totalInventory += round(details['price']*details['quantity']*(1-(details['discount']/100)),2)
+        print(f"Total Inventory Value: {totalInventory}")
+    except ProductNotFoundException as e:
+        print(e)
 
+def update_product(product_id,name,category,price,quantity,discount):
+    try :
+        if product_id not in inventory:
+            # return f"Error: Product ID '{product_id}' does not exist."
+            raise ProductNotFoundException(f"Error: Product ID '{product_id}' does not exist.")
+        inventory[product_id]['name'] = name
+        inventory[product_id]['category'] = category
+        inventory[product_id]['price'] = price
+        inventory[product_id]['quantity'] = quantity
+        inventory[product_id]['discount'] = discount
+        print(f"Updated: {product_id} -> {name} | {category} | {price} | {quantity} units | {discount}% discount")
+    except ProductNotFoundException as e :
+        print(e)
 
-# def insert_item(index, value):
-#     if index < 0 or index > len(items):
-#         print("Invalid index.")
-#         return
-#     items.insert(index, value)
-#     print(f"Item inserted at {index}:", value)
-
-
-# # READ
-# def print_items():
-#     print("Current List:", items)
-
-
-# def traverse_items():
-#     print("Items in the list:")
-#     for x in items:
-#         print(x)
-
-
-# def size():
-#     print("Size of list:", len(items))
-
-
-# # UPDATE
-# def update_item(index, new_value):
-#     if index < 0 or index >= len(items):
-#         print("Invalid index.")
-#         return
-#     items[index] = new_value
-#     print(f"Updated index {index} to:", new_value)
-
-
-# # DELETE
-# def delete_item(value):
-#     if value in items:
-#         items.remove(value)
-#         print("Item removed:", value)
-#     else:
-#         print("Value not found.")
-
-
-# def delete_at(index):
-#     if index < 0 or index >= len(items):
-#         print("Invalid index.")
-#         return
-#     removed = items.pop(index)
-#     print(f"Removed item at index {index}:", removed)
-
-
-# # SEARCH
-# def search_item(value):
-#     if value in items:
-#         print(f"Value {value} found at index:", items.index(value))
-#     else:
-#         print("Value not found.")
-
-
-# # SORT
-# def sort_items():
-#     items.sort()
-#     print("List sorted:", items)
-
-# # ----------------------------------------
-# # Example usage:
-# # ----------------------------------------
-# if __name__ == "__main__":
-#     while(True):
-#         option = int(input())
-#         if option == 1:
-#             item = int(input())
-#             add_item(item)
-#             # print(items)
-#         elif option == 2:
-#             index = int(input())
-#             elem = int(input())
-#             insert_item(index, elem)
-#         elif option == 3:
-#             print_items()
-#         elif option == 4:
-#             traverse_items()
-#         elif option == 5:
-#             index = int(input())
-#             new_value = int(input())
-#             update_item(index,new_value)
-#         elif option == 6:
-#             value = int(input())
-#             delete_item(value)
-#         elif option == 7:
-#             value = int(input())
-#             search_item(value)
-#         elif option == 8:
-#             size()
-#         elif option == 9:
-#             sort_items()
-
-
-class Student:
-    def __init__(self, name):
-        self.name = name
-        self.marks = []
-
-    def add_mark(self, mark):
-        self.marks.append(mark)
-
-    def calculate_average(self):
-        if not self.marks:
-            return 0
-        return sum(self.marks) / len(self.marks)
+def delete_product(product_id):
+    try :
+        if product_id not in inventory:
+            # return f"Error: Product ID '{product_id}' does not exist."
+            raise ProductNotFoundException(f"Error: Product ID '{product_id}' not found.")
+        del inventory[product_id]
+        print(f"Removed product: {product_id}")
+    except ProductNotFoundException as e:
+        print(e)
 
 def main():
+        while True:
+            item = input().split()
+            if item[0] == '1':
+                id = str(item[1])
+                name = str(item[2])
+                cat = str(item[3])
+                price = float(item[4])
+                quantity = int(item[5])
+                discount = int(item[6])
+                add_product(id,name,cat,price,quantity,discount)
+            elif item[0] == '2':
+                view_inventory()
+            elif item[0] == '3':
+                id = str(item[1])
+                name = str(item[2])
+                cat = str(item[3])
+                price = float(item[4])
+                quantity = int(item[5])
+                discount = int(item[6])
+                print(update_product(id,name,cat,price,quantity,discount))
+            elif item[0] == '4':
+                id = str(item[1])
+                print(delete_product(id))
+            elif item[0] == 'exit':
+                print("Inventory Management Closed")
+                break
 
-    try:
-        n = int(input())
-        name = input()
-
-        student = Student(name)
-
-        for _ in range(n):
-            mark = int(input())
-            student.add_mark(mark)
-
-        average = student.calculate_average()
-
-        print(f"Student Name: {student.name}")
-        print(f"Marks: {student.marks}")
-        print(f"Average Marks: {average:.2f}")
-
-    except ValueError:
-        print("Invalid input! Please enter numeric values for marks and subject count.")
-
-if __name__ == '__main__':
+if __name__ == "__main__":
     main()
-

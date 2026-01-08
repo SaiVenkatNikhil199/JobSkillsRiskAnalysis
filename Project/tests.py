@@ -1,103 +1,59 @@
-import pytest
-import main
-import runpy
+import unittest
 
-# 1. Create student and add marks
-def test_student_add_marks():
-    s = main.Student("Nikhil")
-    s.add_mark(80)
-    s.add_mark(90)
+from main import add_product, view_inventory, update_product, delete_product, inventory, ProductNotFoundException
+ 
+class TestInventorySystem(unittest.TestCase):
+ 
+    def setUp(self):
 
-    assert s.marks == [80, 90]
+        inventory.clear()
+ 
+    def test_add_product(self):
 
-# 2. Calculate average normally
-def test_calculate_average_normal():
-    s = main.Student("Sai")
-    s.marks = [50, 60, 70]
+        add_product("101", "Bag", "Utility", 2.99, 4, 10)
 
-    assert s.calculate_average() == 60
+        self.assertIn("101", inventory)
 
+        self.assertEqual(inventory["101"]["name"], "Bag")
+ 
+    def test_add_existing_product(self):
 
-# 3. Average when no marks
-def test_calculate_average_empty():
-    s = main.Student("Empty")
-    assert s.calculate_average() == 0
+        add_product("101", "Bag", "Utility", 2.99, 4, 10)
 
-# 4. Program output — valid input
+        add_product("101", "DuplicateBag", "Utility", 3.99, 2, 5)
 
-def test_program_valid_input(monkeypatch, capsys):
-    inputs = iter(["3", "Ravi", "80", "90", "100"])
-    monkeypatch.setattr("builtins.input", lambda: next(inputs))
+        self.assertEqual(inventory["101"]["name"], "Bag")  # Should not update
+ 
+    def test_update_product(self):
 
-    runpy.run_module("main", run_name="__main__")
+        add_product("101", "Bag", "Utility", 2.99, 4, 10)
 
-    output = capsys.readouterr().out.strip().split("\n")
+        update_product("101", "TravelBag", "Utility", 5.50, 3, 5)
 
-    assert output[0] == "Student Name: Ravi"
-    assert output[1] == "Marks: [80, 90, 100]"
-    assert output[2] == "Average Marks: 90.00"
+        self.assertEqual(inventory["101"]["name"], "TravelBag")
 
-# 5. Program with zero subjects
-def test_program_zero_subjects(monkeypatch, capsys):
-    inputs = iter(["0", "John"])
-    monkeypatch.setattr("builtins.input", lambda: next(inputs))
+        self.assertEqual(inventory["101"]["price"], 5.50)
+ 
+    def test_update_nonexistent_product(self):
 
-    runpy.run_module("main", run_name="__main__")
+        with self.assertRaises(ProductNotFoundException):
 
-    output = capsys.readouterr().out.strip().split("\n")
+            update_product("999", "Ghost", "Utility", 10, 1, 0)
+ 
+    def test_delete_product(self):
 
-    assert output[0] == "Student Name: John"
-    assert output[1] == "Marks: []"
-    assert output[2] == "Average Marks: 0.00"
+        add_product("101", "Bag", "Utility", 2.99, 4, 10)
 
+        delete_product("101")
 
+        self.assertNotIn("101", inventory)
+ 
+    def test_delete_nonexistent_product(self):
 
-# 6. Program invalid marks input
-def test_invalid_mark(monkeypatch, capsys):
-    inputs = iter(["2", "Maya", "abc", "50"])
-    monkeypatch.setattr("builtins.input", lambda: next(inputs))
+        with self.assertRaises(ProductNotFoundException):
 
-    runpy.run_module("main", run_name="__main__")
+            delete_product("999")
+ 
+if __name__ == "__main__":
 
-    output = capsys.readouterr().out.strip()
-
-    assert output == "Invalid input! Please enter numeric values for marks and subject count."
-
-
-
-# 7. Program invalid subject count
-def test_invalid_subject_count(monkeypatch, capsys):
-    inputs = iter(["abc"])
-    monkeypatch.setattr("builtins.input", lambda: next(inputs))
-
-    runpy.run_module("main", run_name="__main__")
-
-    output = capsys.readouterr().out.strip()
-    assert output == "Invalid input! Please enter numeric values for marks and subject count."
-
-
-
-# 8. Large marks values
-def test_large_marks_average():
-    s = main.Student("Big")
-    s.marks = [1000, 2000, 3000]
-
-    assert s.calculate_average() == 2000
-
-
-# 9. Negative marks (allowed)
-def test_negative_marks():
-    s = main.Student("Test")
-    s.marks = [-10, 20]
-
-    assert s.calculate_average() == 5
-
-
-# 10. Adding multiple marks ensures order preserved
-def test_marks_order():
-    s = main.Student("Order")
-    s.add_mark(10)
-    s.add_mark(30)
-    s.add_mark(20)
-
-    assert s.marks == [10, 30, 20]
+    unittest.main()
