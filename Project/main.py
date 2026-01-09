@@ -89,7 +89,31 @@
 
 
 def main():
-    while True:
+    # while True:
+
+    #     val = input()
+
+    #     if val == '1':
+    #         print('1')
+
+    #     elif val == '2':
+    #         print('2')
+
+    #     elif val == 'exit':
+    #         break
+
+    for i in range(100000000):
         val = input()
 
-        if val == ''
+        if val == '1':
+            print('1')
+
+        elif val == '2':
+            print('2')
+
+        elif val == 'exit':
+            break
+
+
+if __name__ == '__main__':
+    main()
