@@ -38,10 +38,17 @@ def setUpDriver():
     print(type(days))
 
     for each_checkbox in days:
-
         if each_checkbox.get_attribute('value') == 'sunday':
-            
             each_checkbox.click()
+
+    
+
+    
+
+
+    
+    
+
 
     sleep(2)
 
