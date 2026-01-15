@@ -2,7 +2,7 @@ import selenium
 from selenium.webdriver import ChromeOptions, Remote
 from selenium.webdriver.common.by import By 
 from time import sleep
-
+from selenium.webdriver.support.select import Select
 def setUpDriver():
     driver = Remote(command_executor="http://localhost:4444",options=ChromeOptions())
     driver.maximize_window()
@@ -41,7 +41,21 @@ def setUpDriver():
         if each_checkbox.get_attribute('value') == 'sunday':
             each_checkbox.click()
 
+    dropdown = driver.find_element(By.XPATH,"//select[@id='country']")
+
+    drop_down_elem = Select(dropdown)
+
+    sleep(1)
+
+    drop_down_elem.select_by_index(4)
+
+    sleep(1)
+
+    drop_down_elem.select_by_value('japan')
     
+    sleep(1)
+
+    drop_down_elem.select_by_visible_text("Brazil")
 
     
 
