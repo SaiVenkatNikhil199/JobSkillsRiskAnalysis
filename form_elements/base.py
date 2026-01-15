@@ -14,6 +14,7 @@ def setUpDriver():
     name.send_keys("sai")
 
     sleep(1)
+
     radio_button = driver.find_element(By.XPATH,"//label[text()='Male']")
 
     driver.execute_script("arguments[0].scrollIntoView(true)",radio_button)
@@ -21,17 +22,27 @@ def setUpDriver():
     radio_button.click()
 
     print(radio_button.text)
-    
-    radio_button.get_attribute('')
 
-    driver.execute_script("window.scrollTo(0,500)")
+    # driver.execute_script("window.scrollTo(0,500)")
 
     sleep(1)
 
-    driver.execute_script("window.scrollBy(0,700)")
+    # driver.execute_script("window.scrollBy(0,700)")
 
-    sleep(1)
+    # sleep(1)
 
     print(type(name))
+
+    days = driver.find_elements(By.XPATH,"//input[@type='checkbox' and @class='form-check-input']")
+
+    print(type(days))
+
+    for each_checkbox in days:
+
+        if each_checkbox.get_attribute('value') == 'sunday':
+            
+            each_checkbox.click()
+
+    sleep(2)
 
 setUpDriver()
