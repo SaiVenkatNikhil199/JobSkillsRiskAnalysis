@@ -3,6 +3,7 @@ from utilities.screenshots import Screenshot
 from utilities.webDriverHelper import WebDriverHelper
 from tests.uistore.register_pharmacy_page_locators import RegisterPharmacyPageLocators
 from time import sleep
+
 class RegisterPharmacyPage:
  
     def __init__(self,driver,logger):
