@@ -1,0 +1,119 @@
+{
+  "uid" : "956ff77b20ca2d0e",
+  "name" : "test_method",
+  "fullName" : "tests.test_page.Test_Page#test_method",
+  "historyId" : "2cb44b8f396b561d8a4f797b1f05f7f1",
+  "time" : {
+    "start" : 1766981115933,
+    "stop" : 1766981148926,
+    "duration" : 32993
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page",
+    "time" : {
+      "start" : 1766981115933,
+      "stop" : 1766981115933,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "6632c3ddcccb949e",
+      "name" : "log",
+      "source" : "6632c3ddcccb949e.txt",
+      "type" : "text/plain",
+      "size" : 465
+    }, {
+      "uid" : "6cae9cc8bdc5fc7",
+      "name" : "stdout",
+      "source" : "6cae9cc8bdc5fc7.txt",
+      "type" : "text/plain",
+      "size" : 121
+    }, {
+      "uid" : "f1fa8a099c09caa8",
+      "name" : "stderr",
+      "source" : "f1fa8a099c09caa8.txt",
+      "type" : "text/plain",
+      "size" : 10742
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 3,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page::0",
+    "time" : {
+      "start" : 1766981148927,
+      "stop" : 1766981148927,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "4208-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "956ff77b20ca2d0e.json",
+  "parameterValues" : [ ]
+}

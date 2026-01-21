@@ -1,0 +1,6 @@
+[1m[31mERROR   [0m root:eventHandler.py:20 Error in before_navigate_to: not all arguments converted during string formatting
+[1m[31mERROR   [0m root:eventHandler.py:34 Error in after_navigate_to: not all arguments converted during string formatting
+[32mINFO    [0m root:supplement_page.py:33 click on supplement
+[32mINFO    [0m root:supplement_page.py:48 click on digestive probiotic
+[32mINFO    [0m root:supplement_page.py:64 click on fish oil
+[32mINFO    [0m root:first_product_fish_oil_page.py:31 click on first product

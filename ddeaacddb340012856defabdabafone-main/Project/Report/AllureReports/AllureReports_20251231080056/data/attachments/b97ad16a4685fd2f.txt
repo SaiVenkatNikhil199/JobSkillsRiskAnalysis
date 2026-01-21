@@ -1,0 +1,10 @@
+[31m[1mERROR   [0m root:eventHandler.py:20 Error in before_navigate_to: not all arguments converted during string formatting
+[31m[1mERROR   [0m root:eventHandler.py:34 Error in after_navigate_to: not all arguments converted during string formatting
+[31m[1mERROR   [0m root:home_page.py:46 Error in clicking on Careers
+[32mINFO    [0m root:career_page.py:38 Clicked on Hello User, Accounts & Orders
+[32mINFO    [0m root:career_page.py:58 Clicked and sent data on  Phone Number field
+[32mINFO    [0m root:career_page.py:76 Clicked Referral code input box
+[32mINFO    [0m root:career_page.py:95 Send data to Referral code input box
+[32mINFO    [0m root:career_page.py:114 Clicked on send button.
+[32mINFO    [0m root:career_page.py:135 Clicked on Terms & Conditions.
+[32mINFO    [0m root:termsandconditions_page.py:35 Clicked on Blogs.

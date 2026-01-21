@@ -1,0 +1,117 @@
+{
+  "uid" : "35ef37fd3a5f7b5c",
+  "name" : "test_method3",
+  "fullName" : "tests.test_page.Test_Page#test_method3",
+  "historyId" : "7f5f65feb7d58f59faaaf585b0555df4",
+  "time" : {
+    "start" : 1767034694441,
+    "stop" : 1767034720630,
+    "duration" : 26189
+  },
+  "status" : "broken",
+  "statusMessage" : "Exception: Error'Worksheet Sheet1 does not exist.'",
+  "statusTrace" : "self = <utilities.excel_reader.ExcelReader object at 0x7df8d90e6790>, sheetname = 'Sheet1'\nrow = 2, col = 2\n\n    def get_cell(self, sheetname, row, col):\n        '''\n        Method Name : get_cell\n        Author Name : Vivek Kasala\n        Description : Retrieves the value of a cell from the specified sheet, row, and column.\n        Parameters  : sheetname (str), row (int), col (int)\n        Return Type : str/int/float/None - Value of the cell\n        '''\n        try:\n            # Ensure workbook is loaded before accessing sheets\n    \n    \n            # Access the sheet by name\n>           sheet = self.workbook[sheetname]\n                    ^^^^^^^^^^^^^^^^^^^^^^^^\n\nutilities/excel_reader.py:43: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <openpyxl.workbook.workbook.Workbook object at 0x7df8d8ce3010>, key = 'Sheet1'\n\n    def __getitem__(self, key):\n        \"\"\"Returns a worksheet by its name.\n    \n        :param name: the name of the worksheet to look for\n        :type name: string\n    \n        \"\"\"\n        for sheet in self.worksheets + self.chartsheets:\n            if sheet.title == key:\n                return sheet\n>       raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE       KeyError: 'Worksheet Sheet1 does not exist.'\n\n/usr/local/lib/python3.11/dist-packages/openpyxl/workbook/workbook.py:287: KeyError\n\nDuring handling of the above exception, another exception occurred:\n\nself = <test_page.Test_Page testMethod=test_method3>\n\n    @pytest.mark.smoke\n    def test_method3(self):\n        regpharmacy = RegisterPharmacyPage(self.driver,self.logger)\n        regpharmacy.test_case_register_pharmacy()\n    \n        register = RegisterationPage(self.driver,self.logger)\n>       register.test_case_registration()\n\ntests/test_page.py:214: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \ntests/pages/registeration_page.py:156: in test_case_registration\n    self.send_data_in_mob_no()\ntests/pages/registeration_page.py:104: in send_data_in_mob_no\n    raise e\ntests/pages/registeration_page.py:98: in send_data_in_mob_no\n    value = self.excel_reader.get_cell(\"Sheet1\",2,2)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <utilities.excel_reader.ExcelReader object at 0x7df8d90e6790>, sheetname = 'Sheet1'\nrow = 2, col = 2\n\n    def get_cell(self, sheetname, row, col):\n        '''\n        Method Name : get_cell\n        Author Name : Vivek Kasala\n        Description : Retrieves the value of a cell from the specified sheet, row, and column.\n        Parameters  : sheetname (str), row (int), col (int)\n        Return Type : str/int/float/None - Value of the cell\n        '''\n        try:\n            # Ensure workbook is loaded before accessing sheets\n    \n    \n            # Access the sheet by name\n            sheet = self.workbook[sheetname]\n    \n            # Return the value of the specified cell\n            return sheet.cell(row=row, column=col).value\n    \n        except Exception as e:\n            # Handle any other unexpected errors while accessing the cell\n>           raise Exception(\"Error\"+str(e))\nE           Exception: Error'Worksheet Sheet1 does not exist.'\n\nutilities/excel_reader.py:50: Exception",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page",
+    "time" : {
+      "start" : 1767034630917,
+      "stop" : 1767034630917,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "broken",
+    "statusMessage" : "Exception: Error'Worksheet Sheet1 does not exist.'",
+    "statusTrace" : "self = <utilities.excel_reader.ExcelReader object at 0x7df8d90e6790>, sheetname = 'Sheet1'\nrow = 2, col = 2\n\n    def get_cell(self, sheetname, row, col):\n        '''\n        Method Name : get_cell\n        Author Name : Vivek Kasala\n        Description : Retrieves the value of a cell from the specified sheet, row, and column.\n        Parameters  : sheetname (str), row (int), col (int)\n        Return Type : str/int/float/None - Value of the cell\n        '''\n        try:\n            # Ensure workbook is loaded before accessing sheets\n    \n    \n            # Access the sheet by name\n>           sheet = self.workbook[sheetname]\n                    ^^^^^^^^^^^^^^^^^^^^^^^^\n\nutilities/excel_reader.py:43: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <openpyxl.workbook.workbook.Workbook object at 0x7df8d8ce3010>, key = 'Sheet1'\n\n    def __getitem__(self, key):\n        \"\"\"Returns a worksheet by its name.\n    \n        :param name: the name of the worksheet to look for\n        :type name: string\n    \n        \"\"\"\n        for sheet in self.worksheets + self.chartsheets:\n            if sheet.title == key:\n                return sheet\n>       raise KeyError(\"Worksheet {0} does not exist.\".format(key))\nE       KeyError: 'Worksheet Sheet1 does not exist.'\n\n/usr/local/lib/python3.11/dist-packages/openpyxl/workbook/workbook.py:287: KeyError\n\nDuring handling of the above exception, another exception occurred:\n\nself = <test_page.Test_Page testMethod=test_method3>\n\n    @pytest.mark.smoke\n    def test_method3(self):\n        regpharmacy = RegisterPharmacyPage(self.driver,self.logger)\n        regpharmacy.test_case_register_pharmacy()\n    \n        register = RegisterationPage(self.driver,self.logger)\n>       register.test_case_registration()\n\ntests/test_page.py:214: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \ntests/pages/registeration_page.py:156: in test_case_registration\n    self.send_data_in_mob_no()\ntests/pages/registeration_page.py:104: in send_data_in_mob_no\n    raise e\ntests/pages/registeration_page.py:98: in send_data_in_mob_no\n    value = self.excel_reader.get_cell(\"Sheet1\",2,2)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <utilities.excel_reader.ExcelReader object at 0x7df8d90e6790>, sheetname = 'Sheet1'\nrow = 2, col = 2\n\n    def get_cell(self, sheetname, row, col):\n        '''\n        Method Name : get_cell\n        Author Name : Vivek Kasala\n        Description : Retrieves the value of a cell from the specified sheet, row, and column.\n        Parameters  : sheetname (str), row (int), col (int)\n        Return Type : str/int/float/None - Value of the cell\n        '''\n        try:\n            # Ensure workbook is loaded before accessing sheets\n    \n    \n            # Access the sheet by name\n            sheet = self.workbook[sheetname]\n    \n            # Return the value of the specified cell\n            return sheet.cell(row=row, column=col).value\n    \n        except Exception as e:\n            # Handle any other unexpected errors while accessing the cell\n>           raise Exception(\"Error\"+str(e))\nE           Exception: Error'Worksheet Sheet1 does not exist.'\n\nutilities/excel_reader.py:50: Exception",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "9df789b5b8509315",
+      "name" : "log",
+      "source" : "9df789b5b8509315.txt",
+      "type" : "text/plain",
+      "size" : 669
+    }, {
+      "uid" : "4fa88140fb01ca53",
+      "name" : "stderr",
+      "source" : "4fa88140fb01ca53.txt",
+      "type" : "text/plain",
+      "size" : 10744
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 2,
+    "shouldDisplayMessage" : true,
+    "hasContent" : true
+  },
+  "afterStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page::0",
+    "time" : {
+      "start" : 1767034720672,
+      "stop" : 1767034720672,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "57445-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "35ef37fd3a5f7b5c.json",
+  "parameterValues" : [ ]
+}

@@ -1,0 +1,12 @@
+[31m[1mERROR   [0m root:eventHandler.py:20 Error in before_navigate_to: not all arguments converted during string formatting
+[31m[1mERROR   [0m root:eventHandler.py:34 Error in after_navigate_to: not all arguments converted during string formatting
+[32mINFO    [0m root:register_pharmacy_page.py:33 click on blogs
+[32mINFO    [0m root:register_pharmacy_page.py:49 scroll down to the footer
+[32mINFO    [0m root:register_pharmacy_page.py:52 click on register the pharmacy
+[32mINFO    [0m root:registeration_page.py:38 Name from excel:Kumar
+[32mINFO    [0m root:registeration_page.py:40 send value in name field
+[32mINFO    [0m root:registeration_page.py:58 send value in mobile number field
+[32mINFO    [0m root:registeration_page.py:74 click on submit button
+[32mINFO    [0m root:registeration_page.py:89 Please input your OTP!
+[32mINFO    [0m root:registeration_page.py:92 Please input your OTP!
+[32mINFO    [0m root:registeration_page.py:94 Please input your OTP! text verified.

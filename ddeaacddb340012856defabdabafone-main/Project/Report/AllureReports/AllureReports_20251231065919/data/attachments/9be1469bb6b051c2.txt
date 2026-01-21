@@ -1,0 +1,52 @@
+An Error occured: Message: javascript error: arguments[0].scrollIntoView is not a function
+  (Session info: chrome=138.0.7204.157)
+Stacktrace:
+#0 0x58f7591927da <unknown>
+#1 0x58f758c372e0 <unknown>
+#2 0x58f758c3df28 <unknown>
+#3 0x58f758c40a6a <unknown>
+#4 0x58f758cd575e <unknown>
+#5 0x58f758cae8b2 <unknown>
+#6 0x58f758cd471c <unknown>
+#7 0x58f758cae683 <unknown>
+#8 0x58f758c7ab5b <unknown>
+#9 0x58f758c7bf31 <unknown>
+#10 0x58f75915772b <unknown>
+#11 0x58f75915b534 <unknown>
+#12 0x58f75913e229 <unknown>
+#13 0x58f75915c0d8 <unknown>
+#14 0x58f75912261f <unknown>
+#15 0x58f75917fdd8 <unknown>
+#16 0x58f75917ffb6 <unknown>
+#17 0x58f759191af6 <unknown>
+#18 0x78cd5ced8aa4 <unknown>
+#19 0x78cd5cf65c3c <unknown>
+
+Message: element click intercepted: Element <p>...</p> is not clickable at point (1858, 93). Other element would receive the click: <span>...</span>
+  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+#0 0x58f7591927da <unknown>
+#1 0x58f758c372e0 <unknown>
+#2 0x58f758c8fc6c <unknown>
+#3 0x58f758c8dad2 <unknown>
+#4 0x58f758c8b172 <unknown>
+#5 0x58f758c8a890 <unknown>
+#6 0x58f758c7d0ea <unknown>
+#7 0x58f758cae8b2 <unknown>
+#8 0x58f758c7ca6a <unknown>
+#9 0x58f758caea7e <unknown>
+#10 0x58f758cd471c <unknown>
+#11 0x58f758cae683 <unknown>
+#12 0x58f758c7ab5b <unknown>
+#13 0x58f758c7bf31 <unknown>
+#14 0x58f75915772b <unknown>
+#15 0x58f75915b534 <unknown>
+#16 0x58f75913e229 <unknown>
+#17 0x58f75915c0d8 <unknown>
+#18 0x58f75912261f <unknown>
+#19 0x58f75917fdd8 <unknown>
+#20 0x58f75917ffb6 <unknown>
+#21 0x58f759191af6 <unknown>
+#22 0x78cd5ced8aa4 <unknown>
+#23 0x78cd5cf65c3c <unknown>
+

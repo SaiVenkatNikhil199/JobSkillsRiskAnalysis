@@ -1,0 +1,123 @@
+{
+  "uid" : "71835d5c33d172ec",
+  "name" : "test_method",
+  "fullName" : "tests.test_page.Test_Page#test_method",
+  "historyId" : "2cb44b8f396b561d8a4f797b1f05f7f1",
+  "time" : {
+    "start" : 1766991219740,
+    "stop" : 1766991256022,
+    "duration" : 36282
+  },
+  "status" : "broken",
+  "statusMessage" : "TypeError: ExcelReader.__init__() takes 2 positional arguments but 3 were given",
+  "statusTrace" : "self = <test_page.Test_Page testMethod=test_method>\n\n    @pytest.mark.smoke\n    def test_method(self):\n        home=HomePage(self.driver,logger)\n        home.test_case1()\n    \n>       lab=LabPage(self.driver,logger)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\ntests/test_page.py:43: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \npages/lab_page.py:22: in __init__\n    raise e\npages/lab_page.py:19: in __init__\n    self.heartobject=HeartHealthPage(self.driver,self.logger)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\npages/heart_health_page.py:27: in __init__\n    raise e\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <pages.heart_health_page.HeartHealthPage object at 0x7ee966238390>, driver = <selenium.webdriver.support.event_firing_webdriver.EventFiringWebDriver object at 0x7ee927d3ff50>, logger = <RootLogger root (INFO)>\n\n    def __init__(self,driver,logger):\n        '''\n        Method Name : __init__\n        Author Name : Vivek Kasala\n        Description : Initializes HeartHealthPage with WebDriver.\n        Return Type : None\n        Parameters : driver - Selenium WebDriver instance\n                     logger - Logger instance used for logging actions.\n        '''\n        try:\n            self.driver=driver\n            self.helper=WebDriverHelper(self.driver)\n            self.logger=logger\n            self.configure=ConfigReader()\n>           self.reader=ExcelReader(\"path\",\"excel_path\")\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE           TypeError: ExcelReader.__init__() takes 2 positional arguments but 3 were given\n\npages/heart_health_page.py:22: TypeError",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page",
+    "time" : {
+      "start" : 1766991219739,
+      "stop" : 1766991219739,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "broken",
+    "statusMessage" : "TypeError: ExcelReader.__init__() takes 2 positional arguments but 3 were given",
+    "statusTrace" : "self = <test_page.Test_Page testMethod=test_method>\n\n    @pytest.mark.smoke\n    def test_method(self):\n        home=HomePage(self.driver,logger)\n        home.test_case1()\n    \n>       lab=LabPage(self.driver,logger)\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\ntests/test_page.py:43: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \npages/lab_page.py:22: in __init__\n    raise e\npages/lab_page.py:19: in __init__\n    self.heartobject=HeartHealthPage(self.driver,self.logger)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\npages/heart_health_page.py:27: in __init__\n    raise e\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <pages.heart_health_page.HeartHealthPage object at 0x7ee966238390>, driver = <selenium.webdriver.support.event_firing_webdriver.EventFiringWebDriver object at 0x7ee927d3ff50>, logger = <RootLogger root (INFO)>\n\n    def __init__(self,driver,logger):\n        '''\n        Method Name : __init__\n        Author Name : Vivek Kasala\n        Description : Initializes HeartHealthPage with WebDriver.\n        Return Type : None\n        Parameters : driver - Selenium WebDriver instance\n                     logger - Logger instance used for logging actions.\n        '''\n        try:\n            self.driver=driver\n            self.helper=WebDriverHelper(self.driver)\n            self.logger=logger\n            self.configure=ConfigReader()\n>           self.reader=ExcelReader(\"path\",\"excel_path\")\n                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nE           TypeError: ExcelReader.__init__() takes 2 positional arguments but 3 were given\n\npages/heart_health_page.py:22: TypeError",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "d74de027001b176d",
+      "name" : "log",
+      "source" : "d74de027001b176d.txt",
+      "type" : "text/plain",
+      "size" : 855
+    }, {
+      "uid" : "8ca926bec1c8a535",
+      "name" : "stdout",
+      "source" : "8ca926bec1c8a535.txt",
+      "type" : "text/plain",
+      "size" : 1755
+    }, {
+      "uid" : "e29d9a67bc2b4dcb",
+      "name" : "stderr",
+      "source" : "e29d9a67bc2b4dcb.txt",
+      "type" : "text/plain",
+      "size" : 10742
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 3,
+    "shouldDisplayMessage" : true,
+    "hasContent" : true
+  },
+  "afterStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page::0",
+    "time" : {
+      "start" : 1766991256051,
+      "stop" : 1766991256051,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "43124-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "71835d5c33d172ec.json",
+  "parameterValues" : [ ]
+}

@@ -1,0 +1,30 @@
+Before navigating to: https://www.arogga.com/
+After navigating to: https://www.arogga.com/
+Message: invalid selector: Unable to locate an element with the xpath expression //div[cpntains(@class,'HeaderUserInfo')] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//div[cpntains(@class,'HeaderUserInfo')]' is not a valid XPath expression.
+  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+#0 0x5a9868a907da <unknown>
+#1 0x5a98685352e0 <unknown>
+#2 0x5a986853bf28 <unknown>
+#3 0x5a986853e7b8 <unknown>
+#4 0x5a986853e843 <unknown>
+#5 0x5a9868586835 <unknown>
+#6 0x5a9868586ff1 <unknown>
+#7 0x5a98685d5324 <unknown>
+#8 0x5a98685ac8dd <unknown>
+#9 0x5a98685d271c <unknown>
+#10 0x5a98685ac683 <unknown>
+#11 0x5a9868578b5b <unknown>
+#12 0x5a9868579f31 <unknown>
+#13 0x5a9868a5572b <unknown>
+#14 0x5a9868a59534 <unknown>
+#15 0x5a9868a3c229 <unknown>
+#16 0x5a9868a5a0d8 <unknown>
+#17 0x5a9868a2061f <unknown>
+#18 0x5a9868a7ddd8 <unknown>
+#19 0x5a9868a7dfb6 <unknown>
+#20 0x5a9868a8faf6 <unknown>
+#21 0x78bbf2349aa4 <unknown>
+#22 0x78bbf23d6c3c <unknown>
+

@@ -1,0 +1,174 @@
+{
+  "uid" : "5cb12cd9375d6675",
+  "name" : "test_method2",
+  "fullName" : "tests.test_page.Test_Page#test_method2",
+  "historyId" : "73667396b24c60438ffc4053ffbfa9e3",
+  "time" : {
+    "start" : 1767084549793,
+    "stop" : 1767084593359,
+    "duration" : 43566
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 10,
+  "retriesStatusChange" : true,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "ed83fca3677ab31f",
+      "name" : "log",
+      "source" : "ed83fca3677ab31f.txt",
+      "type" : "text/plain",
+      "size" : 550
+    }, {
+      "uid" : "67fe96f2116b1dea",
+      "name" : "stdout",
+      "source" : "67fe96f2116b1dea.txt",
+      "type" : "text/plain",
+      "size" : 593
+    }, {
+      "uid" : "67bbe3c1d20efa51",
+      "name" : "stderr",
+      "source" : "67bbe3c1d20efa51.txt",
+      "type" : "text/plain",
+      "size" : 10744
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 3,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "5893-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "3f8fbe9921e481a9",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767036223940,
+        "stop" : 1767036252058,
+        "duration" : 28118
+      }
+    }, {
+      "uid" : "5a4c0b7116e07bd",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767035272644,
+        "stop" : 1767035312340,
+        "duration" : 39696
+      }
+    }, {
+      "uid" : "648bf3edd196a79e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034884147,
+        "stop" : 1767034910125,
+        "duration" : 25978
+      }
+    }, {
+      "uid" : "1243da96652fbbb1",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034662440,
+        "stop" : 1767034694439,
+        "duration" : 31999
+      }
+    }, {
+      "uid" : "7439163a1ce2359a",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034459064,
+        "stop" : 1767034494427,
+        "duration" : 35363
+      }
+    }, {
+      "uid" : "e8ad4ab107cc66f0",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034132966,
+        "stop" : 1767034158866,
+        "duration" : 25900
+      }
+    }, {
+      "uid" : "b76c041cc00779a8",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767032997162,
+        "stop" : 1767033019354,
+        "duration" : 22192
+      }
+    }, {
+      "uid" : "f503758644f1a250",
+      "status" : "broken",
+      "statusDetails" : "KeyError: 'DATA'",
+      "time" : {
+        "start" : 1767032964446,
+        "stop" : 1767032964446,
+        "duration" : 0
+      }
+    }, {
+      "uid" : "8303e3012b71fde9",
+      "status" : "broken",
+      "statusDetails" : "KeyError: 'AROGGA URL'",
+      "time" : {
+        "start" : 1767032916843,
+        "stop" : 1767032916843,
+        "duration" : 0
+      }
+    }, {
+      "uid" : "6c9992cb7670561c",
+      "status" : "broken",
+      "statusDetails" : "KeyError: 'AROGGA URL'",
+      "time" : {
+        "start" : 1767032894260,
+        "stop" : 1767032894261,
+        "duration" : 1
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "5cb12cd9375d6675.json",
+  "parameterValues" : [ ]
+}

@@ -1,0 +1,169 @@
+An Error occured: Message: javascript error: arguments[0].scrollIntoView is not a function
+  (Session info: chrome=138.0.7204.157)
+Stacktrace:
+#0 0x5a84a89297da <unknown>
+#1 0x5a84a83ce2e0 <unknown>
+#2 0x5a84a83d4f28 <unknown>
+#3 0x5a84a83d7a6a <unknown>
+#4 0x5a84a846c75e <unknown>
+#5 0x5a84a84458b2 <unknown>
+#6 0x5a84a846b71c <unknown>
+#7 0x5a84a8445683 <unknown>
+#8 0x5a84a8411b5b <unknown>
+#9 0x5a84a8412f31 <unknown>
+#10 0x5a84a88ee72b <unknown>
+#11 0x5a84a88f2534 <unknown>
+#12 0x5a84a88d5229 <unknown>
+#13 0x5a84a88f30d8 <unknown>
+#14 0x5a84a88b961f <unknown>
+#15 0x5a84a8916dd8 <unknown>
+#16 0x5a84a8916fb6 <unknown>
+#17 0x5a84a8928af6 <unknown>
+#18 0x7e5c36e49aa4 <unknown>
+#19 0x7e5c36ed6c3c <unknown>
+
+Message: element click intercepted: Element <p>...</p> is not clickable at point (1858, 93). Other element would receive the click: <span>...</span>
+  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+#0 0x5a84a89297da <unknown>
+#1 0x5a84a83ce2e0 <unknown>
+#2 0x5a84a8426c6c <unknown>
+#3 0x5a84a8424ad2 <unknown>
+#4 0x5a84a8422172 <unknown>
+#5 0x5a84a8421890 <unknown>
+#6 0x5a84a84140ea <unknown>
+#7 0x5a84a84458b2 <unknown>
+#8 0x5a84a8413a6a <unknown>
+#9 0x5a84a8445a7e <unknown>
+#10 0x5a84a846b71c <unknown>
+#11 0x5a84a8445683 <unknown>
+#12 0x5a84a8411b5b <unknown>
+#13 0x5a84a8412f31 <unknown>
+#14 0x5a84a88ee72b <unknown>
+#15 0x5a84a88f2534 <unknown>
+#16 0x5a84a88d5229 <unknown>
+#17 0x5a84a88f30d8 <unknown>
+#18 0x5a84a88b961f <unknown>
+#19 0x5a84a8916dd8 <unknown>
+#20 0x5a84a8916fb6 <unknown>
+#21 0x5a84a8928af6 <unknown>
+#22 0x7e5c36e49aa4 <unknown>
+#23 0x7e5c36ed6c3c <unknown>
+
+Message: 
+
+An Error occured: Message: 
+Stacktrace:
+#0 0x5a84a89297da <unknown>
+#1 0x5a84a83ce2e0 <unknown>
+#2 0x5a84a841fe00 <unknown>
+#3 0x5a84a841fff1 <unknown>
+#4 0x5a84a846e324 <unknown>
+#5 0x5a84a84458dd <unknown>
+#6 0x5a84a846b71c <unknown>
+#7 0x5a84a8445683 <unknown>
+#8 0x5a84a8411b5b <unknown>
+#9 0x5a84a8412f31 <unknown>
+#10 0x5a84a88ee72b <unknown>
+#11 0x5a84a88f2534 <unknown>
+#12 0x5a84a88d5229 <unknown>
+#13 0x5a84a88f30d8 <unknown>
+#14 0x5a84a88b961f <unknown>
+#15 0x5a84a8916dd8 <unknown>
+#16 0x5a84a8916fb6 <unknown>
+#17 0x5a84a8928af6 <unknown>
+#18 0x7e5c36e49aa4 <unknown>
+#19 0x7e5c36ed6c3c <unknown>
+
+Message: 
+Stacktrace:
+#0 0x5a84a89297da <unknown>
+#1 0x5a84a83ce2e0 <unknown>
+#2 0x5a84a841fe00 <unknown>
+#3 0x5a84a841fff1 <unknown>
+#4 0x5a84a846e324 <unknown>
+#5 0x5a84a84458dd <unknown>
+#6 0x5a84a846b71c <unknown>
+#7 0x5a84a8445683 <unknown>
+#8 0x5a84a8411b5b <unknown>
+#9 0x5a84a8412f31 <unknown>
+#10 0x5a84a88ee72b <unknown>
+#11 0x5a84a88f2534 <unknown>
+#12 0x5a84a88d5229 <unknown>
+#13 0x5a84a88f30d8 <unknown>
+#14 0x5a84a88b961f <unknown>
+#15 0x5a84a8916dd8 <unknown>
+#16 0x5a84a8916fb6 <unknown>
+#17 0x5a84a8928af6 <unknown>
+#18 0x7e5c36e49aa4 <unknown>
+#19 0x7e5c36ed6c3c <unknown>
+
+Message: 
+Stacktrace:
+#0 0x5a84a89297da <unknown>
+#1 0x5a84a83ce2e0 <unknown>
+#2 0x5a84a841fe00 <unknown>
+#3 0x5a84a841fff1 <unknown>
+#4 0x5a84a846e324 <unknown>
+#5 0x5a84a84458dd <unknown>
+#6 0x5a84a846b71c <unknown>
+#7 0x5a84a8445683 <unknown>
+#8 0x5a84a8411b5b <unknown>
+#9 0x5a84a8412f31 <unknown>
+#10 0x5a84a88ee72b <unknown>
+#11 0x5a84a88f2534 <unknown>
+#12 0x5a84a88d5229 <unknown>
+#13 0x5a84a88f30d8 <unknown>
+#14 0x5a84a88b961f <unknown>
+#15 0x5a84a8916dd8 <unknown>
+#16 0x5a84a8916fb6 <unknown>
+#17 0x5a84a8928af6 <unknown>
+#18 0x7e5c36e49aa4 <unknown>
+#19 0x7e5c36ed6c3c <unknown>
+
+Message: 
+Stacktrace:
+#0 0x5a84a89297da <unknown>
+#1 0x5a84a83ce2e0 <unknown>
+#2 0x5a84a841fe00 <unknown>
+#3 0x5a84a841fff1 <unknown>
+#4 0x5a84a846e324 <unknown>
+#5 0x5a84a84458dd <unknown>
+#6 0x5a84a846b71c <unknown>
+#7 0x5a84a8445683 <unknown>
+#8 0x5a84a8411b5b <unknown>
+#9 0x5a84a8412f31 <unknown>
+#10 0x5a84a88ee72b <unknown>
+#11 0x5a84a88f2534 <unknown>
+#12 0x5a84a88d5229 <unknown>
+#13 0x5a84a88f30d8 <unknown>
+#14 0x5a84a88b961f <unknown>
+#15 0x5a84a8916dd8 <unknown>
+#16 0x5a84a8916fb6 <unknown>
+#17 0x5a84a8928af6 <unknown>
+#18 0x7e5c36e49aa4 <unknown>
+#19 0x7e5c36ed6c3c <unknown>
+
+Message: 
+Stacktrace:
+#0 0x5a84a89297da <unknown>
+#1 0x5a84a83ce2e0 <unknown>
+#2 0x5a84a841fe00 <unknown>
+#3 0x5a84a841fff1 <unknown>
+#4 0x5a84a846e324 <unknown>
+#5 0x5a84a84458dd <unknown>
+#6 0x5a84a846b71c <unknown>
+#7 0x5a84a8445683 <unknown>
+#8 0x5a84a8411b5b <unknown>
+#9 0x5a84a8412f31 <unknown>
+#10 0x5a84a88ee72b <unknown>
+#11 0x5a84a88f2534 <unknown>
+#12 0x5a84a88d5229 <unknown>
+#13 0x5a84a88f30d8 <unknown>
+#14 0x5a84a88b961f <unknown>
+#15 0x5a84a8916dd8 <unknown>
+#16 0x5a84a8916fb6 <unknown>
+#17 0x5a84a8928af6 <unknown>
+#18 0x7e5c36e49aa4 <unknown>
+#19 0x7e5c36ed6c3c <unknown>
+

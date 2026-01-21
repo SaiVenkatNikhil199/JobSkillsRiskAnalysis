@@ -1,0 +1,179 @@
+{
+  "uid" : "d4e128bc4f4f0ee0",
+  "name" : "test_method2",
+  "fullName" : "tests.test_page.Test_Page#test_method2",
+  "historyId" : "73667396b24c60438ffc4053ffbfa9e3",
+  "time" : {
+    "start" : 1767163547509,
+    "stop" : 1767163579251,
+    "duration" : 31742
+  },
+  "description" : "\n        Method name: test_method2\n        Author: Vivek Kasala\n        Description: Makes objects of SupplementPage,FirstProductFishOilPage.\n        Return Type: None\n        Parameters: None\n        ",
+  "descriptionHtml" : "<pre><code>    Method name: test_method2\n    Author: Vivek Kasala\n    Description: Makes objects of SupplementPage,FirstProductFishOilPage.\n    Return Type: None\n    Parameters: None\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 11,
+  "retriesStatusChange" : true,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "\n        Method name: test_method2\n        Author: Vivek Kasala\n        Description: Makes objects of SupplementPage,FirstProductFishOilPage.\n        Return Type: None\n        Parameters: None\n        ",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "c112262d9932a73d",
+      "name" : "log",
+      "source" : "c112262d9932a73d.txt",
+      "type" : "text/plain",
+      "size" : 536
+    }, {
+      "uid" : "4f80f3fb321313b5",
+      "name" : "stderr",
+      "source" : "4f80f3fb321313b5.txt",
+      "type" : "text/plain",
+      "size" : 10742
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 2,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "665-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "3de1b1e443b8b88e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767084549793,
+        "stop" : 1767084593359,
+        "duration" : 43566
+      }
+    }, {
+      "uid" : "4d7f9c6fbe91787b",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767036223940,
+        "stop" : 1767036252058,
+        "duration" : 28118
+      }
+    }, {
+      "uid" : "279cf15e57cc5afd",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767035272644,
+        "stop" : 1767035312340,
+        "duration" : 39696
+      }
+    }, {
+      "uid" : "32c4f97ca89246e1",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034884147,
+        "stop" : 1767034910125,
+        "duration" : 25978
+      }
+    }, {
+      "uid" : "aa8b1d7eaf059a85",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034662440,
+        "stop" : 1767034694439,
+        "duration" : 31999
+      }
+    }, {
+      "uid" : "cf5ab618f8f59958",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034459064,
+        "stop" : 1767034494427,
+        "duration" : 35363
+      }
+    }, {
+      "uid" : "f7841decd3760764",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034132966,
+        "stop" : 1767034158866,
+        "duration" : 25900
+      }
+    }, {
+      "uid" : "c923d66e87bfffde",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767032997162,
+        "stop" : 1767033019354,
+        "duration" : 22192
+      }
+    }, {
+      "uid" : "8800565a520e9125",
+      "status" : "broken",
+      "statusDetails" : "KeyError: 'DATA'",
+      "time" : {
+        "start" : 1767032964446,
+        "stop" : 1767032964446,
+        "duration" : 0
+      }
+    }, {
+      "uid" : "74cbfaea5cdb4a69",
+      "status" : "broken",
+      "statusDetails" : "KeyError: 'AROGGA URL'",
+      "time" : {
+        "start" : 1767032916843,
+        "stop" : 1767032916843,
+        "duration" : 0
+      }
+    }, {
+      "uid" : "54c8e29c0932067c",
+      "status" : "broken",
+      "statusDetails" : "KeyError: 'AROGGA URL'",
+      "time" : {
+        "start" : 1767032894260,
+        "stop" : 1767032894261,
+        "duration" : 1
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "d4e128bc4f4f0ee0.json",
+  "parameterValues" : [ ]
+}

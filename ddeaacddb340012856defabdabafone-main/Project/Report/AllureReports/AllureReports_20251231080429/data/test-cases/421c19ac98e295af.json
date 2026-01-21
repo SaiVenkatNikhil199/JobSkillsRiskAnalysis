@@ -1,0 +1,122 @@
+{
+  "uid" : "421c19ac98e295af",
+  "name" : "test_method1",
+  "fullName" : "tests.test_page.Test_Page#test_method1",
+  "historyId" : "caff13e5d8edb67f717d273e0368aa19",
+  "time" : {
+    "start" : 1767167954335,
+    "stop" : 1767167995740,
+    "duration" : 41405
+  },
+  "description" : "\n        Method name: test_method1\n        Author: Vivek Kasala\n        Description: Makes objects of CareersPage,AccountsPage,BlogsPage,HeartHealthPage,LabTestPage.\n        Return Type: None\n        Parameters: None\n        ",
+  "descriptionHtml" : "<pre><code>    Method name: test_method1\n    Author: Vivek Kasala\n    Description: Makes objects of CareersPage,AccountsPage,BlogsPage,HeartHealthPage,LabTestPage.\n    Return Type: None\n    Parameters: None\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page",
+    "time" : {
+      "start" : 1767167954334,
+      "stop" : 1767167954334,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "description" : "\n        Method name: test_method1\n        Author: Vivek Kasala\n        Description: Makes objects of CareersPage,AccountsPage,BlogsPage,HeartHealthPage,LabTestPage.\n        Return Type: None\n        Parameters: None\n        ",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "a6fe1bbcfe6ff8ac",
+      "name" : "log",
+      "source" : "a6fe1bbcfe6ff8ac.txt",
+      "type" : "text/plain",
+      "size" : 1041
+    }, {
+      "uid" : "e0cecf0970f681ba",
+      "name" : "stdout",
+      "source" : "e0cecf0970f681ba.txt",
+      "type" : "text/plain",
+      "size" : 1176
+    }, {
+      "uid" : "20630a006d62db03",
+      "name" : "stderr",
+      "source" : "20630a006d62db03.txt",
+      "type" : "text/plain",
+      "size" : 10742
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 3,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page::0",
+    "time" : {
+      "start" : 1767168059453,
+      "stop" : 1767168059454,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "696-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "421c19ac98e295af.json",
+  "parameterValues" : [ ]
+}

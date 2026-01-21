@@ -1,0 +1,123 @@
+{
+  "uid" : "12d2c4507c965fe0",
+  "name" : "test_method",
+  "fullName" : "tests.test_page.Test_Page#test_method",
+  "historyId" : "2cb44b8f396b561d8a4f797b1f05f7f1",
+  "time" : {
+    "start" : 1766980722486,
+    "stop" : 1766980818740,
+    "duration" : 96254
+  },
+  "status" : "broken",
+  "statusMessage" : "Exception: Error inMessage: \nStacktrace:\n#0 0x5a84a89297da <unknown>\n#1 0x5a84a83ce2e0 <unknown>\n#2 0x5a84a841fe00 <unknown>\n#3 0x5a84a841fff1 <unknown>\n#4 0x5a84a846e324 <unknown>\n#5 0x5a84a84458dd <unknown>\n#6 0x5a84a846b71c <unknown>\n#7 0x5a84a8445683 <unknown>\n#8 0x5a84a8411b5b <unknown>\n#9 0x5a84a8412f31 <unknown>\n#10 0x5a84a88ee72b <unknown>\n#11 0x5a84a88f2534 <unknown>\n#12 0x5a84a88d5229 <unknown>\n#13 0x5a84a88f30d8 <unknown>\n#14 0x5a84a88b961f <unknown>\n#15 0x5a84a8916dd8 <unknown>\n#16 0x5a84a8916fb6 <unknown>\n#17 0x5a84a8928af6 <unknown>\n#18 0x7e5c36e49aa4 <unknown>\n#19 0x7e5c36ed6c3c <unknown>",
+  "statusTrace" : "self = <utilities.webDriverHelper.WebDriverHelper object at 0x79f0d62bba10>\nlocator = ('xpath', \"//*[@id='main-content']/div/div/div/div/div[2]/div/div/div/div[1]/div/div/div[1]/a/div/img\")\n\n    def clickElement(self,locator):\n        '''\n        Method Name : clickElement\n        Author Name : Vivek Kasala\n        Description : Clicks on the element.\n        Return Type : None\n        Parameters : locator\n        '''\n        try:\n>           element=WebDriverWait(self.driver,10).until(EC.visibility_of_element_located(locator))\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nutilities/webDriverHelper.py:31: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <selenium.webdriver.support.wait.WebDriverWait (session=\"70b22a603a6974d44e715e85e9d7df90\")>\nmethod = <function visibility_of_element_located.<locals>._predicate at 0x79f0d6992840>\nmessage = ''\n\n    def until(self, method: Callable[[D], Union[Literal[False], T]], message: str = \"\") -> T:\n        \"\"\"Wait until the method returns a value that is not False.\n    \n        Calls the method provided with the driver as an argument until the\n        return value does not evaluate to ``False``.\n    \n        Parameters:\n        -----------\n        method: callable(WebDriver)\n            - A callable object that takes a WebDriver instance as an argument.\n    \n        message: str\n            - Optional message for :exc:`TimeoutException`\n    \n        Return:\n        -------\n        object: T\n            - The result of the last call to `method`\n    \n        Raises:\n        -------\n        TimeoutException\n            - If 'method' does not return a truthy value within the WebDriverWait\n            object's timeout\n    \n        Example:\n        --------\n        >>> from selenium.webdriver.common.by import By\n        >>> from selenium.webdriver.support.ui import WebDriverWait\n        >>> from selenium.webdriver.support import expected_conditions as EC\n    \n        # Wait until an element is visible on the page\n        >>> wait = WebDriverWait(driver, 10)\n        >>> element = wait.until(EC.visibility_of_element_located((By.ID, \"exampleId\")))\n        >>> print(element.text)\n        \"\"\"\n        screen = None\n        stacktrace = None\n    \n        end_time = time.monotonic() + self._timeout\n        while True:\n            try:\n                value = method(self._driver)\n                if value:\n                    return value\n            except self._ignored_exceptions as exc:\n                screen = getattr(exc, \"screen\", None)\n                stacktrace = getattr(exc, \"stacktrace\", None)\n            if time.monotonic() > end_time:\n                break\n            time.sleep(self._poll)\n>       raise TimeoutException(message, screen, stacktrace)\nE       selenium.common.exceptions.TimeoutException: Message: \nE       Stacktrace:\nE       #0 0x5a84a89297da <unknown>\nE       #1 0x5a84a83ce2e0 <unknown>\nE       #2 0x5a84a841fe00 <unknown>\nE       #3 0x5a84a841fff1 <unknown>\nE       #4 0x5a84a846e324 <unknown>\nE       #5 0x5a84a84458dd <unknown>\nE       #6 0x5a84a846b71c <unknown>\nE       #7 0x5a84a8445683 <unknown>\nE       #8 0x5a84a8411b5b <unknown>\nE       #9 0x5a84a8412f31 <unknown>\nE       #10 0x5a84a88ee72b <unknown>\nE       #11 0x5a84a88f2534 <unknown>\nE       #12 0x5a84a88d5229 <unknown>\nE       #13 0x5a84a88f30d8 <unknown>\nE       #14 0x5a84a88b961f <unknown>\nE       #15 0x5a84a8916dd8 <unknown>\nE       #16 0x5a84a8916fb6 <unknown>\nE       #17 0x5a84a8928af6 <unknown>\nE       #18 0x7e5c36e49aa4 <unknown>\nE       #19 0x7e5c36ed6c3c <unknown>\n\n/usr/local/lib/python3.11/dist-packages/selenium/webdriver/support/wait.py:138: TimeoutException\n\nDuring handling of the above exception, another exception occurred:\n\nself = <test_page.Test_Page testMethod=test_method>\n\n    @pytest.mark.smoke\n    def test_method(self):\n        home=HomePage(self.driver,logger)\n        home.test_case1()\n    \n        lab=LabPage(self.driver,logger)\n        lab.test_case2()\n    \n        supplements=SupplementPage(self.driver,logger)\n>       supplements.test_case3()\n\ntests/test_page.py:44: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \npages/supplement_page.py:99: in test_case3\n    self.click_first_product()\npages/supplement_page.py:68: in click_first_product\n    self.helper.clickElement(SupplementPageLocator.firstproduct)\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <utilities.webDriverHelper.WebDriverHelper object at 0x79f0d62bba10>\nlocator = ('xpath', \"//*[@id='main-content']/div/div/div/div/div[2]/div/div/div/div[1]/div/div/div[1]/a/div/img\")\n\n    def clickElement(self,locator):\n        '''\n        Method Name : clickElement\n        Author Name : Vivek Kasala\n        Description : Clicks on the element.\n        Return Type : None\n        Parameters : locator\n        '''\n        try:\n            element=WebDriverWait(self.driver,10).until(EC.visibility_of_element_located(locator))\n            element.click()\n        except WebDriverException as e:\n            print(e)\n>           raise Exception(\"Error in\"+str(e))\nE           Exception: Error inMessage: \nE           Stacktrace:\nE           #0 0x5a84a89297da <unknown>\nE           #1 0x5a84a83ce2e0 <unknown>\nE           #2 0x5a84a841fe00 <unknown>\nE           #3 0x5a84a841fff1 <unknown>\nE           #4 0x5a84a846e324 <unknown>\nE           #5 0x5a84a84458dd <unknown>\nE           #6 0x5a84a846b71c <unknown>\nE           #7 0x5a84a8445683 <unknown>\nE           #8 0x5a84a8411b5b <unknown>\nE           #9 0x5a84a8412f31 <unknown>\nE           #10 0x5a84a88ee72b <unknown>\nE           #11 0x5a84a88f2534 <unknown>\nE           #12 0x5a84a88d5229 <unknown>\nE           #13 0x5a84a88f30d8 <unknown>\nE           #14 0x5a84a88b961f <unknown>\nE           #15 0x5a84a8916dd8 <unknown>\nE           #16 0x5a84a8916fb6 <unknown>\nE           #17 0x5a84a8928af6 <unknown>\nE           #18 0x7e5c36e49aa4 <unknown>\nE           #19 0x7e5c36ed6c3c <unknown>\n\nutilities/webDriverHelper.py:35: Exception",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page",
+    "time" : {
+      "start" : 1766980722486,
+      "stop" : 1766980722486,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "broken",
+    "statusMessage" : "Exception: Error inMessage: \nStacktrace:\n#0 0x5a84a89297da <unknown>\n#1 0x5a84a83ce2e0 <unknown>\n#2 0x5a84a841fe00 <unknown>\n#3 0x5a84a841fff1 <unknown>\n#4 0x5a84a846e324 <unknown>\n#5 0x5a84a84458dd <unknown>\n#6 0x5a84a846b71c <unknown>\n#7 0x5a84a8445683 <unknown>\n#8 0x5a84a8411b5b <unknown>\n#9 0x5a84a8412f31 <unknown>\n#10 0x5a84a88ee72b <unknown>\n#11 0x5a84a88f2534 <unknown>\n#12 0x5a84a88d5229 <unknown>\n#13 0x5a84a88f30d8 <unknown>\n#14 0x5a84a88b961f <unknown>\n#15 0x5a84a8916dd8 <unknown>\n#16 0x5a84a8916fb6 <unknown>\n#17 0x5a84a8928af6 <unknown>\n#18 0x7e5c36e49aa4 <unknown>\n#19 0x7e5c36ed6c3c <unknown>",
+    "statusTrace" : "self = <utilities.webDriverHelper.WebDriverHelper object at 0x79f0d62bba10>\nlocator = ('xpath', \"//*[@id='main-content']/div/div/div/div/div[2]/div/div/div/div[1]/div/div/div[1]/a/div/img\")\n\n    def clickElement(self,locator):\n        '''\n        Method Name : clickElement\n        Author Name : Vivek Kasala\n        Description : Clicks on the element.\n        Return Type : None\n        Parameters : locator\n        '''\n        try:\n>           element=WebDriverWait(self.driver,10).until(EC.visibility_of_element_located(locator))\n                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n\nutilities/webDriverHelper.py:31: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <selenium.webdriver.support.wait.WebDriverWait (session=\"70b22a603a6974d44e715e85e9d7df90\")>\nmethod = <function visibility_of_element_located.<locals>._predicate at 0x79f0d6992840>\nmessage = ''\n\n    def until(self, method: Callable[[D], Union[Literal[False], T]], message: str = \"\") -> T:\n        \"\"\"Wait until the method returns a value that is not False.\n    \n        Calls the method provided with the driver as an argument until the\n        return value does not evaluate to ``False``.\n    \n        Parameters:\n        -----------\n        method: callable(WebDriver)\n            - A callable object that takes a WebDriver instance as an argument.\n    \n        message: str\n            - Optional message for :exc:`TimeoutException`\n    \n        Return:\n        -------\n        object: T\n            - The result of the last call to `method`\n    \n        Raises:\n        -------\n        TimeoutException\n            - If 'method' does not return a truthy value within the WebDriverWait\n            object's timeout\n    \n        Example:\n        --------\n        >>> from selenium.webdriver.common.by import By\n        >>> from selenium.webdriver.support.ui import WebDriverWait\n        >>> from selenium.webdriver.support import expected_conditions as EC\n    \n        # Wait until an element is visible on the page\n        >>> wait = WebDriverWait(driver, 10)\n        >>> element = wait.until(EC.visibility_of_element_located((By.ID, \"exampleId\")))\n        >>> print(element.text)\n        \"\"\"\n        screen = None\n        stacktrace = None\n    \n        end_time = time.monotonic() + self._timeout\n        while True:\n            try:\n                value = method(self._driver)\n                if value:\n                    return value\n            except self._ignored_exceptions as exc:\n                screen = getattr(exc, \"screen\", None)\n                stacktrace = getattr(exc, \"stacktrace\", None)\n            if time.monotonic() > end_time:\n                break\n            time.sleep(self._poll)\n>       raise TimeoutException(message, screen, stacktrace)\nE       selenium.common.exceptions.TimeoutException: Message: \nE       Stacktrace:\nE       #0 0x5a84a89297da <unknown>\nE       #1 0x5a84a83ce2e0 <unknown>\nE       #2 0x5a84a841fe00 <unknown>\nE       #3 0x5a84a841fff1 <unknown>\nE       #4 0x5a84a846e324 <unknown>\nE       #5 0x5a84a84458dd <unknown>\nE       #6 0x5a84a846b71c <unknown>\nE       #7 0x5a84a8445683 <unknown>\nE       #8 0x5a84a8411b5b <unknown>\nE       #9 0x5a84a8412f31 <unknown>\nE       #10 0x5a84a88ee72b <unknown>\nE       #11 0x5a84a88f2534 <unknown>\nE       #12 0x5a84a88d5229 <unknown>\nE       #13 0x5a84a88f30d8 <unknown>\nE       #14 0x5a84a88b961f <unknown>\nE       #15 0x5a84a8916dd8 <unknown>\nE       #16 0x5a84a8916fb6 <unknown>\nE       #17 0x5a84a8928af6 <unknown>\nE       #18 0x7e5c36e49aa4 <unknown>\nE       #19 0x7e5c36ed6c3c <unknown>\n\n/usr/local/lib/python3.11/dist-packages/selenium/webdriver/support/wait.py:138: TimeoutException\n\nDuring handling of the above exception, another exception occurred:\n\nself = <test_page.Test_Page testMethod=test_method>\n\n    @pytest.mark.smoke\n    def test_method(self):\n        home=HomePage(self.driver,logger)\n        home.test_case1()\n    \n        lab=LabPage(self.driver,logger)\n        lab.test_case2()\n    \n        supplements=SupplementPage(self.driver,logger)\n>       supplements.test_case3()\n\ntests/test_page.py:44: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \npages/supplement_page.py:99: in test_case3\n    self.click_first_product()\npages/supplement_page.py:68: in click_first_product\n    self.helper.clickElement(SupplementPageLocator.firstproduct)\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ \n\nself = <utilities.webDriverHelper.WebDriverHelper object at 0x79f0d62bba10>\nlocator = ('xpath', \"//*[@id='main-content']/div/div/div/div/div[2]/div/div/div/div[1]/div/div/div[1]/a/div/img\")\n\n    def clickElement(self,locator):\n        '''\n        Method Name : clickElement\n        Author Name : Vivek Kasala\n        Description : Clicks on the element.\n        Return Type : None\n        Parameters : locator\n        '''\n        try:\n            element=WebDriverWait(self.driver,10).until(EC.visibility_of_element_located(locator))\n            element.click()\n        except WebDriverException as e:\n            print(e)\n>           raise Exception(\"Error in\"+str(e))\nE           Exception: Error inMessage: \nE           Stacktrace:\nE           #0 0x5a84a89297da <unknown>\nE           #1 0x5a84a83ce2e0 <unknown>\nE           #2 0x5a84a841fe00 <unknown>\nE           #3 0x5a84a841fff1 <unknown>\nE           #4 0x5a84a846e324 <unknown>\nE           #5 0x5a84a84458dd <unknown>\nE           #6 0x5a84a846b71c <unknown>\nE           #7 0x5a84a8445683 <unknown>\nE           #8 0x5a84a8411b5b <unknown>\nE           #9 0x5a84a8412f31 <unknown>\nE           #10 0x5a84a88ee72b <unknown>\nE           #11 0x5a84a88f2534 <unknown>\nE           #12 0x5a84a88d5229 <unknown>\nE           #13 0x5a84a88f30d8 <unknown>\nE           #14 0x5a84a88b961f <unknown>\nE           #15 0x5a84a8916dd8 <unknown>\nE           #16 0x5a84a8916fb6 <unknown>\nE           #17 0x5a84a8928af6 <unknown>\nE           #18 0x7e5c36e49aa4 <unknown>\nE           #19 0x7e5c36ed6c3c <unknown>\n\nutilities/webDriverHelper.py:35: Exception",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "2af4ff16a26a7960",
+      "name" : "log",
+      "source" : "2af4ff16a26a7960.txt",
+      "type" : "text/plain",
+      "size" : 1303
+    }, {
+      "uid" : "56e345e90ba5290c",
+      "name" : "stdout",
+      "source" : "56e345e90ba5290c.txt",
+      "type" : "text/plain",
+      "size" : 4749
+    }, {
+      "uid" : "e6418507487b3b34",
+      "name" : "stderr",
+      "source" : "e6418507487b3b34.txt",
+      "type" : "text/plain",
+      "size" : 10742
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 3,
+    "shouldDisplayMessage" : true,
+    "hasContent" : true
+  },
+  "afterStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page::0",
+    "time" : {
+      "start" : 1766980818762,
+      "stop" : 1766980818763,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "2531-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "12d2c4507c965fe0.json",
+  "parameterValues" : [ ]
+}

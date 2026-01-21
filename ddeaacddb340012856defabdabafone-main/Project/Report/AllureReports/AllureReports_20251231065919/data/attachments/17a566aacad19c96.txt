@@ -1,0 +1,5 @@
+[31m[1mERROR   [0m root:eventHandler.py:20 Error in before_navigate_to: not all arguments converted during string formatting
+[31m[1mERROR   [0m root:eventHandler.py:34 Error in after_navigate_to: not all arguments converted during string formatting
+[32mINFO    [0m root:career_page.py:173 click on careers
+[32mINFO    [0m root:accounts_page.py:36 click on accounts and orders
+[31m[1mERROR   [0m root:accounts_page.py:56 Could not send data in mobile number

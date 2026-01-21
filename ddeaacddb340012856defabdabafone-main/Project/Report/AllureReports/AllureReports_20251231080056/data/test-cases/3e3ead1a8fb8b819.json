@@ -1,0 +1,209 @@
+{
+  "uid" : "3e3ead1a8fb8b819",
+  "name" : "test_method2",
+  "fullName" : "tests.test_page.Test_Page#test_method2",
+  "historyId" : "73667396b24c60438ffc4053ffbfa9e3",
+  "time" : {
+    "start" : 1767167995744,
+    "stop" : 1767168027646,
+    "duration" : 31902
+  },
+  "description" : "\n        Method name: test_method2\n        Author: Vivek Kasala\n        Description: Makes objects of SupplementPage,FirstProductFishOilPage.\n        Return Type: None\n        Parameters: None\n        ",
+  "descriptionHtml" : "<pre><code>    Method name: test_method2\n    Author: Vivek Kasala\n    Description: Makes objects of SupplementPage,FirstProductFishOilPage.\n    Return Type: None\n    Parameters: None\n</code></pre>\n",
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 14,
+  "retriesStatusChange" : true,
+  "beforeStages" : [ ],
+  "testStage" : {
+    "description" : "\n        Method name: test_method2\n        Author: Vivek Kasala\n        Description: Makes objects of SupplementPage,FirstProductFishOilPage.\n        Return Type: None\n        Parameters: None\n        ",
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "3f3a95406787d650",
+      "name" : "log",
+      "source" : "3f3a95406787d650.txt",
+      "type" : "text/plain",
+      "size" : 536
+    }, {
+      "uid" : "5a88f8fa5d55c59f",
+      "name" : "stdout",
+      "source" : "5a88f8fa5d55c59f.txt",
+      "type" : "text/plain",
+      "size" : 611
+    }, {
+      "uid" : "4d4857174ab6e9ff",
+      "name" : "stderr",
+      "source" : "4d4857174ab6e9ff.txt",
+      "type" : "text/plain",
+      "size" : 10742
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 3,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "696-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "8b6f5eb7c60da064",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767164295026,
+        "stop" : 1767164327709,
+        "duration" : 32683
+      }
+    }, {
+      "uid" : "f4032e0e785b2b3",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767163806912,
+        "stop" : 1767163845718,
+        "duration" : 38806
+      }
+    }, {
+      "uid" : "4ab8c9c373ad4846",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767163547509,
+        "stop" : 1767163579251,
+        "duration" : 31742
+      }
+    }, {
+      "uid" : "be23e3d55a48cf08",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767084549793,
+        "stop" : 1767084593359,
+        "duration" : 43566
+      }
+    }, {
+      "uid" : "b904649ecada9de7",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767036223940,
+        "stop" : 1767036252058,
+        "duration" : 28118
+      }
+    }, {
+      "uid" : "45286946cdf3f617",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767035272644,
+        "stop" : 1767035312340,
+        "duration" : 39696
+      }
+    }, {
+      "uid" : "20eb160b8600227",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034884147,
+        "stop" : 1767034910125,
+        "duration" : 25978
+      }
+    }, {
+      "uid" : "f6e0f77b02bdc757",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034662440,
+        "stop" : 1767034694439,
+        "duration" : 31999
+      }
+    }, {
+      "uid" : "565f30e9e681472",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034459064,
+        "stop" : 1767034494427,
+        "duration" : 35363
+      }
+    }, {
+      "uid" : "9a1a54fe18c1fe38",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767034132966,
+        "stop" : 1767034158866,
+        "duration" : 25900
+      }
+    }, {
+      "uid" : "b5eabcd35ad1cd87",
+      "status" : "passed",
+      "time" : {
+        "start" : 1767032997162,
+        "stop" : 1767033019354,
+        "duration" : 22192
+      }
+    }, {
+      "uid" : "ff15d13c145c993c",
+      "status" : "broken",
+      "statusDetails" : "KeyError: 'DATA'",
+      "time" : {
+        "start" : 1767032964446,
+        "stop" : 1767032964446,
+        "duration" : 0
+      }
+    }, {
+      "uid" : "785fd5c96531c564",
+      "status" : "broken",
+      "statusDetails" : "KeyError: 'AROGGA URL'",
+      "time" : {
+        "start" : 1767032916843,
+        "stop" : 1767032916843,
+        "duration" : 0
+      }
+    }, {
+      "uid" : "1009f43425e74bdd",
+      "status" : "broken",
+      "statusDetails" : "KeyError: 'AROGGA URL'",
+      "time" : {
+        "start" : 1767032894260,
+        "stop" : 1767032894261,
+        "duration" : 1
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "3e3ead1a8fb8b819.json",
+  "parameterValues" : [ ]
+}

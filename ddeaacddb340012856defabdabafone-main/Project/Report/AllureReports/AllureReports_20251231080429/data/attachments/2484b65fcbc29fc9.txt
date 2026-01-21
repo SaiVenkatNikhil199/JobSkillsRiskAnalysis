@@ -1,0 +1,8 @@
+[1m[31mERROR   [0m root:home_page.py:44 Error in clicking on Careers
+[32mINFO    [0m root:career_page.py:27 Clicked on Hello User, Accounts & Orders
+[32mINFO    [0m root:career_page.py:46 Clicked and sent data on  Phone Number field
+[32mINFO    [0m root:career_page.py:64 Clicked Referral code input box
+[32mINFO    [0m root:career_page.py:82 Send data to Referral code input box
+[32mINFO    [0m root:career_page.py:101 Clicked on send button.
+[32mINFO    [0m root:career_page.py:122 Clicked on Terms & Conditions.
+[32mINFO    [0m root:termsandconditions_page.py:27 Clicked on Blogs.

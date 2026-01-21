@@ -1,0 +1,117 @@
+{
+  "uid" : "33cf6e70046e07c7",
+  "name" : "test_case1",
+  "fullName" : "tests.test_page.Test_Page#test_case1",
+  "historyId" : "026e9cbcb9a4352b6d89fbbb4b931520",
+  "time" : {
+    "start" : 1766231856998,
+    "stop" : 1766231884297,
+    "duration" : 27299
+  },
+  "status" : "broken",
+  "statusMessage" : "TypeError: WebDriverHelper.clickElement() takes 2 positional arguments but 3 were given",
+  "statusTrace" : "self = <test_page.Test_Page testMethod=test_case1>\n\n    @pytest.mark.smoke\n    def test_case1(self):\n        home=HomePage(self.driver,logger)\n>       home.test_case1()\n\ntests/test_page.py:36: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\npages/home_page.py:51: in test_case1\n    self.enter_referral()\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <pages.home_page.HomePage object at 0x7dd09fb42d50>\n\n    def enter_referral(self):\n>       self.helper.clickElement(HomePageLocator.referral,\"7654\")\nE       TypeError: WebDriverHelper.clickElement() takes 2 positional arguments but 3 were given\n\npages/home_page.py:30: TypeError",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 0,
+  "retriesStatusChange" : false,
+  "beforeStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page",
+    "time" : {
+      "start" : 1766231856998,
+      "stop" : 1766231856998,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "broken",
+    "statusMessage" : "TypeError: WebDriverHelper.clickElement() takes 2 positional arguments but 3 were given",
+    "statusTrace" : "self = <test_page.Test_Page testMethod=test_case1>\n\n    @pytest.mark.smoke\n    def test_case1(self):\n        home=HomePage(self.driver,logger)\n>       home.test_case1()\n\ntests/test_page.py:36: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\npages/home_page.py:51: in test_case1\n    self.enter_referral()\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <pages.home_page.HomePage object at 0x7dd09fb42d50>\n\n    def enter_referral(self):\n>       self.helper.clickElement(HomePageLocator.referral,\"7654\")\nE       TypeError: WebDriverHelper.clickElement() takes 2 positional arguments but 3 were given\n\npages/home_page.py:30: TypeError",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "8dadf7513fa962be",
+      "name" : "log",
+      "source" : "8dadf7513fa962be.txt",
+      "type" : "text/plain",
+      "size" : 242
+    }, {
+      "uid" : "2ba07a2c5af63a01",
+      "name" : "stdout",
+      "source" : "2ba07a2c5af63a01.txt",
+      "type" : "text/plain",
+      "size" : 91
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 2,
+    "shouldDisplayMessage" : true,
+    "hasContent" : true
+  },
+  "afterStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page::0",
+    "time" : {
+      "start" : 1766231884313,
+      "stop" : 1766231884314,
+      "duration" : 1
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "46127-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : true,
+  "retry" : true,
+  "extra" : {
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "33cf6e70046e07c7.json",
+  "parameterValues" : [ ]
+}

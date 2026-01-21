@@ -1,0 +1,396 @@
+{
+  "uid" : "ad60bcf5f2252f1d",
+  "name" : "test_method",
+  "fullName" : "tests.test_page.Test_Page#test_method",
+  "historyId" : "2cb44b8f396b561d8a4f797b1f05f7f1",
+  "time" : {
+    "start" : 1766991849742,
+    "stop" : 1766991943408,
+    "duration" : 93666
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 32,
+  "retriesStatusChange" : true,
+  "beforeStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page",
+    "time" : {
+      "start" : 1766991849741,
+      "stop" : 1766991849741,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "testStage" : {
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ {
+      "uid" : "60d8105f222f1da0",
+      "name" : "log",
+      "source" : "60d8105f222f1da0.txt",
+      "type" : "text/plain",
+      "size" : 1780
+    }, {
+      "uid" : "ebeac43cce7e70b7",
+      "name" : "stdout",
+      "source" : "ebeac43cce7e70b7.txt",
+      "type" : "text/plain",
+      "size" : 4751
+    }, {
+      "uid" : "4d595c784bdc5ee0",
+      "name" : "stderr",
+      "source" : "4d595c784bdc5ee0.txt",
+      "type" : "text/plain",
+      "size" : 10742
+    } ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 3,
+    "shouldDisplayMessage" : false,
+    "hasContent" : true
+  },
+  "afterStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page::0",
+    "time" : {
+      "start" : 1766991943409,
+      "stop" : 1766991943409,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "ddeaacddb340012856defabdabafone-0"
+  }, {
+    "name" : "thread",
+    "value" : "45881-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "f7765f3ebb2eee98",
+      "status" : "broken",
+      "statusDetails" : "TypeError: ExcelReader.__init__() takes 2 positional arguments but 3 were given",
+      "time" : {
+        "start" : 1766991723430,
+        "stop" : 1766991774129,
+        "duration" : 50699
+      }
+    }, {
+      "uid" : "eb8e4bb002ad673e",
+      "status" : "broken",
+      "statusDetails" : "TypeError: ExcelReader.__init__() takes 2 positional arguments but 3 were given",
+      "time" : {
+        "start" : 1766991219740,
+        "stop" : 1766991256022,
+        "duration" : 36282
+      }
+    }, {
+      "uid" : "61bcca1eca2b5f8c",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766983779770,
+        "stop" : 1766983878203,
+        "duration" : 98433
+      }
+    }, {
+      "uid" : "ec424de608cb8aa6",
+      "status" : "broken",
+      "statusDetails" : "zipfile.BadZipFile: File is not a zip file",
+      "time" : {
+        "start" : 1766983444146,
+        "stop" : 1766983452203,
+        "duration" : 8057
+      }
+    }, {
+      "uid" : "956ff77b20ca2d0e",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766981115933,
+        "stop" : 1766981148926,
+        "duration" : 32993
+      }
+    }, {
+      "uid" : "1a6f305a9a5bcb1",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error inMessage: \nStacktrace:\n#0 0x5a84a89297da <unknown>\n#1 0x5a84a83ce2e0 <unknown>\n#2 0x5a84a841fe00 <unknown>\n#3 0x5a84a841fff1 <unknown>\n#4 0x5a84a846e324 <unknown>\n#5 0x5a84a84458dd <unknown>\n#6 0x5a84a846b71c <unknown>\n#7 0x5a84a8445683 <unknown>\n#8 0x5a84a8411b5b <unknown>\n#9 0x5a84a8412f31 <unknown>\n#10 0x5a84a88ee72b <unknown>\n#11 0x5a84a88f2534 <unknown>\n#12 0x5a84a88d5229 <unknown>\n#13 0x5a84a88f30d8 <unknown>\n#14 0x5a84a88b961f <unknown>\n#15 0x5a84a8916dd8 <unknown>\n#16 0x5a84a8916fb6 <unknown>\n#17 0x5a84a8928af6 <unknown>\n#18 0x7e5c36e49aa4 <unknown>\n#19 0x7e5c36ed6c3c <unknown>",
+      "time" : {
+        "start" : 1766980722486,
+        "stop" : 1766980818740,
+        "duration" : 96254
+      }
+    }, {
+      "uid" : "be49ff31665acb91",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766980657207,
+        "stop" : 1766980690046,
+        "duration" : 32839
+      }
+    }, {
+      "uid" : "ee873e8aaf9d733a",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error inMessage: \nStacktrace:\n#0 0x5ce1887cb7da <unknown>\n#1 0x5ce1882702e0 <unknown>\n#2 0x5ce1882c1e00 <unknown>\n#3 0x5ce1882c1ff1 <unknown>\n#4 0x5ce188310324 <unknown>\n#5 0x5ce1882e78dd <unknown>\n#6 0x5ce18830d71c <unknown>\n#7 0x5ce1882e7683 <unknown>\n#8 0x5ce1882b3b5b <unknown>\n#9 0x5ce1882b4f31 <unknown>\n#10 0x5ce18879072b <unknown>\n#11 0x5ce188794534 <unknown>\n#12 0x5ce188777229 <unknown>\n#13 0x5ce1887950d8 <unknown>\n#14 0x5ce18875b61f <unknown>\n#15 0x5ce1887b8dd8 <unknown>\n#16 0x5ce1887b8fb6 <unknown>\n#17 0x5ce1887caaf6 <unknown>\n#18 0x7a68fdf56aa4 <unknown>\n#19 0x7a68fdfe3c3c <unknown>",
+      "time" : {
+        "start" : 1766980559066,
+        "stop" : 1766980590742,
+        "duration" : 31676
+      }
+    }, {
+      "uid" : "63a8baeb01402c0f",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error inMessage: \nStacktrace:\n#0 0x56a6fe8017da <unknown>\n#1 0x56a6fe2a62e0 <unknown>\n#2 0x56a6fe2f7e00 <unknown>\n#3 0x56a6fe2f7ff1 <unknown>\n#4 0x56a6fe346324 <unknown>\n#5 0x56a6fe31d8dd <unknown>\n#6 0x56a6fe34371c <unknown>\n#7 0x56a6fe31d683 <unknown>\n#8 0x56a6fe2e9b5b <unknown>\n#9 0x56a6fe2eaf31 <unknown>\n#10 0x56a6fe7c672b <unknown>\n#11 0x56a6fe7ca534 <unknown>\n#12 0x56a6fe7ad229 <unknown>\n#13 0x56a6fe7cb0d8 <unknown>\n#14 0x56a6fe79161f <unknown>\n#15 0x56a6fe7eedd8 <unknown>\n#16 0x56a6fe7eefb6 <unknown>\n#17 0x56a6fe800af6 <unknown>\n#18 0x7efdf962eaa4 <unknown>\n#19 0x7efdf96bbc3c <unknown>",
+      "time" : {
+        "start" : 1766980273099,
+        "stop" : 1766980329124,
+        "duration" : 56025
+      }
+    }, {
+      "uid" : "2337861917678412",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766945208677,
+        "stop" : 1766945244237,
+        "duration" : 35560
+      }
+    }, {
+      "uid" : "5e113ece3f157153",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766944920780,
+        "stop" : 1766944980235,
+        "duration" : 59455
+      }
+    }, {
+      "uid" : "5d62a723b77994b7",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'SupplementPage' object has no attribute 'go_to_homepage'",
+      "time" : {
+        "start" : 1766944660671,
+        "stop" : 1766944712846,
+        "duration" : 52175
+      }
+    }, {
+      "uid" : "178f8c50e9936ca9",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'SupplementPage' object has no attribute 'go_to_homepage'",
+      "time" : {
+        "start" : 1766944218431,
+        "stop" : 1766944249039,
+        "duration" : 30608
+      }
+    }, {
+      "uid" : "87a4b6a07f97c7af",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766943407414,
+        "stop" : 1766943497954,
+        "duration" : 90540
+      }
+    }, {
+      "uid" : "e1f872d7b203a934",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766943102809,
+        "stop" : 1766943190449,
+        "duration" : 87640
+      }
+    }, {
+      "uid" : "e84cec79e736d203",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766942767732,
+        "stop" : 1766942849432,
+        "duration" : 81700
+      }
+    }, {
+      "uid" : "5bf9d5ae1fec0201",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766940310561,
+        "stop" : 1766940355336,
+        "duration" : 44775
+      }
+    }, {
+      "uid" : "5ec5854559a73a0d",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766940253288,
+        "stop" : 1766940294038,
+        "duration" : 40750
+      }
+    }, {
+      "uid" : "8d39358b62a49a44",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766940122209,
+        "stop" : 1766940158241,
+        "duration" : 36032
+      }
+    }, {
+      "uid" : "1ec20bcaee920a3a",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766940055264,
+        "stop" : 1766940094037,
+        "duration" : 38773
+      }
+    }, {
+      "uid" : "4694b304d1ec221f",
+      "status" : "passed",
+      "time" : {
+        "start" : 1766939184570,
+        "stop" : 1766939239523,
+        "duration" : 54953
+      }
+    }, {
+      "uid" : "759a74056c5a4cf5",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'HomePage' object has no attribute 'careerobj'",
+      "time" : {
+        "start" : 1766939019980,
+        "stop" : 1766939053054,
+        "duration" : 33074
+      }
+    }, {
+      "uid" : "a69225a694175dda",
+      "status" : "broken",
+      "statusDetails" : "TypeError: CareerPage.__init__() takes 3 positional arguments but 4 were given",
+      "time" : {
+        "start" : 1766938953108,
+        "stop" : 1766938965443,
+        "duration" : 12335
+      }
+    }, {
+      "uid" : "748254d3cd86cbee",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error inMessage: \nStacktrace:\n#0 0x5a01a542e7da <unknown>\n#1 0x5a01a4ed32e0 <unknown>\n#2 0x5a01a4f24e00 <unknown>\n#3 0x5a01a4f24ff1 <unknown>\n#4 0x5a01a4f73324 <unknown>\n#5 0x5a01a4f4a8dd <unknown>\n#6 0x5a01a4f7071c <unknown>\n#7 0x5a01a4f4a683 <unknown>\n#8 0x5a01a4f16b5b <unknown>\n#9 0x5a01a4f17f31 <unknown>\n#10 0x5a01a53f372b <unknown>\n#11 0x5a01a53f7534 <unknown>\n#12 0x5a01a53da229 <unknown>\n#13 0x5a01a53f80d8 <unknown>\n#14 0x5a01a53be61f <unknown>\n#15 0x5a01a541bdd8 <unknown>\n#16 0x5a01a541bfb6 <unknown>\n#17 0x5a01a542daf6 <unknown>\n#18 0x7949552eeaa4 <unknown>\n#19 0x79495537bc3c <unknown>",
+      "time" : {
+        "start" : 1766896228484,
+        "stop" : 1766896251377,
+        "duration" : 22893
+      }
+    }, {
+      "uid" : "bc9b0ef978a98c3c",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error inMessage: stale element reference: stale element not found in the current frame\n  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception\nStacktrace:\n#0 0x57ca37edb7da <unknown>\n#1 0x57ca379802e0 <unknown>\n#2 0x57ca37986f28 <unknown>\n#3 0x57ca379897b8 <unknown>\n#4 0x57ca37989843 <unknown>\n#5 0x57ca379d3afe <unknown>\n#6 0x57ca379c605d <unknown>\n#7 0x57ca379f78b2 <unknown>\n#8 0x57ca379c5a6a <unknown>\n#9 0x57ca379f7a7e <unknown>\n#10 0x57ca37a1d71c <unknown>\n#11 0x57ca379f7683 <unknown>\n#12 0x57ca379c3b5b <unknown>\n#13 0x57ca379c4f31 <unknown>\n#14 0x57ca37ea072b <unknown>\n#15 0x57ca37ea4534 <unknown>\n#16 0x57ca37e87229 <unknown>\n#17 0x57ca37ea50d8 <unknown>\n#18 0x57ca37e6b61f <unknown>\n#19 0x57ca37ec8dd8 <unknown>\n#20 0x57ca37ec8fb6 <unknown>\n#21 0x57ca37edaaf6 <unknown>\n#22 0x7dad4bfedaa4 <unknown>\n#23 0x7dad4c07ac3c <unknown>",
+      "time" : {
+        "start" : 1766865583163,
+        "stop" : 1766865632811,
+        "duration" : 49648
+      }
+    }, {
+      "uid" : "4145e27aece84ee7",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error inMessage: stale element reference: stale element not found in the current frame\n  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception\nStacktrace:\n#0 0x5ad8f215e7da <unknown>\n#1 0x5ad8f1c032e0 <unknown>\n#2 0x5ad8f1c09f28 <unknown>\n#3 0x5ad8f1c0c7b8 <unknown>\n#4 0x5ad8f1c0c843 <unknown>\n#5 0x5ad8f1c56afe <unknown>\n#6 0x5ad8f1c4905d <unknown>\n#7 0x5ad8f1c7a8b2 <unknown>\n#8 0x5ad8f1c48a6a <unknown>\n#9 0x5ad8f1c7aa7e <unknown>\n#10 0x5ad8f1ca071c <unknown>\n#11 0x5ad8f1c7a683 <unknown>\n#12 0x5ad8f1c46b5b <unknown>\n#13 0x5ad8f1c47f31 <unknown>\n#14 0x5ad8f212372b <unknown>\n#15 0x5ad8f2127534 <unknown>\n#16 0x5ad8f210a229 <unknown>\n#17 0x5ad8f21280d8 <unknown>\n#18 0x5ad8f20ee61f <unknown>\n#19 0x5ad8f214bdd8 <unknown>\n#20 0x5ad8f214bfb6 <unknown>\n#21 0x5ad8f215daf6 <unknown>\n#22 0x7da02b697aa4 <unknown>\n#23 0x7da02b724c3c <unknown>",
+      "time" : {
+        "start" : 1766864460201,
+        "stop" : 1766864512615,
+        "duration" : 52414
+      }
+    }, {
+      "uid" : "24ab983ed5044c7",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'SupplementPage' object has no attribute 'test_case3'",
+      "time" : {
+        "start" : 1766864356767,
+        "stop" : 1766864400114,
+        "duration" : 43347
+      }
+    }, {
+      "uid" : "491fafd1bdaf9a32",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'HomePage' object has no attribute 'test_case1'",
+      "time" : {
+        "start" : 1766864214502,
+        "stop" : 1766864228487,
+        "duration" : 13985
+      }
+    }, {
+      "uid" : "5f639edbbb21138f",
+      "status" : "broken",
+      "statusDetails" : "selenium.common.exceptions.ElementClickInterceptedException: Message: element click intercepted: Element <p>...</p> is not clickable at point (1627, 1). Other element would receive the click: <div class=\"header_top\">...</div>\n  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\n#0 0x5c9bd5c447da <unknown>\n#1 0x5c9bd56e92e0 <unknown>\n#2 0x5c9bd5741c6c <unknown>\n#3 0x5c9bd573fad2 <unknown>\n#4 0x5c9bd573d172 <unknown>\n#5 0x5c9bd573c890 <unknown>\n#6 0x5c9bd572f0ea <unknown>\n#7 0x5c9bd57608b2 <unknown>\n#8 0x5c9bd572ea6a <unknown>\n#9 0x5c9bd5760a7e <unknown>\n#10 0x5c9bd578671c <unknown>\n#11 0x5c9bd5760683 <unknown>\n#12 0x5c9bd572cb5b <unknown>\n#13 0x5c9bd572df31 <unknown>\n#14 0x5c9bd5c0972b <unknown>\n#15 0x5c9bd5c0d534 <unknown>\n#16 0x5c9bd5bf0229 <unknown>\n#17 0x5c9bd5c0e0d8 <unknown>\n#18 0x5c9bd5bd461f <unknown>\n#19 0x5c9bd5c31dd8 <unknown>\n#20 0x5c9bd5c31fb6 <unknown>\n#21 0x5c9bd5c43af6 <unknown>\n#22 0x799db5056aa4 <unknown>\n#23 0x799db50e3c3c <unknown>",
+      "time" : {
+        "start" : 1766248588992,
+        "stop" : 1766248664237,
+        "duration" : 75245
+      }
+    }, {
+      "uid" : "df9c7ee4355e9d4a",
+      "status" : "broken",
+      "statusDetails" : "AttributeError: 'Test_Page' object has no attribute 'logger'",
+      "time" : {
+        "start" : 1766248517069,
+        "stop" : 1766248546420,
+        "duration" : 29351
+      }
+    }, {
+      "uid" : "e7ebdfa5dfd35331",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error inMessage: stale element reference: stale element not found in the current frame\n  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception\nStacktrace:\n#0 0x58c8d888f7da <unknown>\n#1 0x58c8d83342e0 <unknown>\n#2 0x58c8d833af28 <unknown>\n#3 0x58c8d833d7b8 <unknown>\n#4 0x58c8d833d843 <unknown>\n#5 0x58c8d8387afe <unknown>\n#6 0x58c8d837a05d <unknown>\n#7 0x58c8d83ab8b2 <unknown>\n#8 0x58c8d8379a6a <unknown>\n#9 0x58c8d83aba7e <unknown>\n#10 0x58c8d83d171c <unknown>\n#11 0x58c8d83ab683 <unknown>\n#12 0x58c8d8377b5b <unknown>\n#13 0x58c8d8378f31 <unknown>\n#14 0x58c8d885472b <unknown>\n#15 0x58c8d8858534 <unknown>\n#16 0x58c8d883b229 <unknown>\n#17 0x58c8d88590d8 <unknown>\n#18 0x58c8d881f61f <unknown>\n#19 0x58c8d887cdd8 <unknown>\n#20 0x58c8d887cfb6 <unknown>\n#21 0x58c8d888eaf6 <unknown>\n#22 0x7e93f70cbaa4 <unknown>\n#23 0x7e93f7158c3c <unknown>",
+      "time" : {
+        "start" : 1766245196049,
+        "stop" : 1766245242298,
+        "duration" : 46249
+      }
+    }, {
+      "uid" : "16db892e8171ba4e",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error inMessage: stale element reference: stale element not found in the current frame\n  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception\nStacktrace:\n#0 0x5cf5f4f057da <unknown>\n#1 0x5cf5f49aa2e0 <unknown>\n#2 0x5cf5f49b0f28 <unknown>\n#3 0x5cf5f49b37b8 <unknown>\n#4 0x5cf5f49b3843 <unknown>\n#5 0x5cf5f49fdafe <unknown>\n#6 0x5cf5f49f005d <unknown>\n#7 0x5cf5f4a218b2 <unknown>\n#8 0x5cf5f49efa6a <unknown>\n#9 0x5cf5f4a21a7e <unknown>\n#10 0x5cf5f4a4771c <unknown>\n#11 0x5cf5f4a21683 <unknown>\n#12 0x5cf5f49edb5b <unknown>\n#13 0x5cf5f49eef31 <unknown>\n#14 0x5cf5f4eca72b <unknown>\n#15 0x5cf5f4ece534 <unknown>\n#16 0x5cf5f4eb1229 <unknown>\n#17 0x5cf5f4ecf0d8 <unknown>\n#18 0x5cf5f4e9561f <unknown>\n#19 0x5cf5f4ef2dd8 <unknown>\n#20 0x5cf5f4ef2fb6 <unknown>\n#21 0x5cf5f4f04af6 <unknown>\n#22 0x783a30478aa4 <unknown>\n#23 0x783a30505c3c <unknown>",
+      "time" : {
+        "start" : 1766243825805,
+        "stop" : 1766243870293,
+        "duration" : 44488
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "ad60bcf5f2252f1d.json",
+  "parameterValues" : [ ]
+}

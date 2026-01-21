@@ -1,0 +1,30 @@
+Before navigating to: https://www.arogga.com/
+After navigating to: https://www.arogga.com/
+Message: stale element reference: stale element not found in the current frame
+  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#staleelementreferenceexception
+Stacktrace:
+#0 0x5634460a27da <unknown>
+#1 0x563445b472e0 <unknown>
+#2 0x563445b4df28 <unknown>
+#3 0x563445b507b8 <unknown>
+#4 0x563445b50843 <unknown>
+#5 0x563445b9aafe <unknown>
+#6 0x563445b8d05d <unknown>
+#7 0x563445bbe8b2 <unknown>
+#8 0x563445b8ca6a <unknown>
+#9 0x563445bbea7e <unknown>
+#10 0x563445be471c <unknown>
+#11 0x563445bbe683 <unknown>
+#12 0x563445b8ab5b <unknown>
+#13 0x563445b8bf31 <unknown>
+#14 0x56344606772b <unknown>
+#15 0x56344606b534 <unknown>
+#16 0x56344604e229 <unknown>
+#17 0x56344606c0d8 <unknown>
+#18 0x56344603261f <unknown>
+#19 0x56344608fdd8 <unknown>
+#20 0x56344608ffb6 <unknown>
+#21 0x5634460a1af6 <unknown>
+#22 0x7b7032a0daa4 <unknown>
+#23 0x7b7032a9ac3c <unknown>
+
