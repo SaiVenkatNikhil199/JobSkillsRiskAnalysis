@@ -1,0 +1,25 @@
+Before navigating to: https://www.arogga.com/
+After navigating to: https://www.arogga.com/
+Message: 
+Stacktrace:
+#0 0x5a01a542e7da <unknown>
+#1 0x5a01a4ed32e0 <unknown>
+#2 0x5a01a4f24e00 <unknown>
+#3 0x5a01a4f24ff1 <unknown>
+#4 0x5a01a4f73324 <unknown>
+#5 0x5a01a4f4a8dd <unknown>
+#6 0x5a01a4f7071c <unknown>
+#7 0x5a01a4f4a683 <unknown>
+#8 0x5a01a4f16b5b <unknown>
+#9 0x5a01a4f17f31 <unknown>
+#10 0x5a01a53f372b <unknown>
+#11 0x5a01a53f7534 <unknown>
+#12 0x5a01a53da229 <unknown>
+#13 0x5a01a53f80d8 <unknown>
+#14 0x5a01a53be61f <unknown>
+#15 0x5a01a541bdd8 <unknown>
+#16 0x5a01a541bfb6 <unknown>
+#17 0x5a01a542daf6 <unknown>
+#18 0x7949552eeaa4 <unknown>
+#19 0x79495537bc3c <unknown>
+

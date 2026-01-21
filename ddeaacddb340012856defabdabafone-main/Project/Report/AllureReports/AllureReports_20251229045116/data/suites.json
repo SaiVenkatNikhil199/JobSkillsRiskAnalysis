@@ -1,0 +1,153 @@
+{
+  "uid" : "98d3104e051c652961429bf95fa0b5d6",
+  "name" : "suites",
+  "children" : [ {
+    "name" : "tests",
+    "children" : [ {
+      "name" : "test_page",
+      "children" : [ {
+        "name" : "Test_Page",
+        "children" : [ {
+          "name" : "test_method_name",
+          "uid" : "58ce39ad2be2690f",
+          "parentUid" : "8401279abec502aa5fd6872bff7d1491",
+          "status" : "passed",
+          "time" : {
+            "start" : 1765853360283,
+            "stop" : 1765853426239,
+            "duration" : 65956
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "newPassed" : false,
+          "newBroken" : false,
+          "retriesCount" : 6,
+          "retriesStatusChange" : true,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_case1",
+          "uid" : "15af570a1c090533",
+          "parentUid" : "8401279abec502aa5fd6872bff7d1491",
+          "status" : "broken",
+          "time" : {
+            "start" : 1766242888784,
+            "stop" : 1766242930117,
+            "duration" : 41333
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "newPassed" : false,
+          "newBroken" : false,
+          "retriesCount" : 16,
+          "retriesStatusChange" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_a",
+          "uid" : "eff42b7cabdb5cd2",
+          "parentUid" : "8401279abec502aa5fd6872bff7d1491",
+          "status" : "passed",
+          "time" : {
+            "start" : 1766246503193,
+            "stop" : 1766246528994,
+            "duration" : 25801
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "newPassed" : false,
+          "newBroken" : false,
+          "retriesCount" : 0,
+          "retriesStatusChange" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_b",
+          "uid" : "b1c6134625465b56",
+          "parentUid" : "8401279abec502aa5fd6872bff7d1491",
+          "status" : "broken",
+          "time" : {
+            "start" : 1766246528999,
+            "stop" : 1766246545823,
+            "duration" : 16824
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "newPassed" : false,
+          "newBroken" : false,
+          "retriesCount" : 0,
+          "retriesStatusChange" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_c",
+          "uid" : "e535c1fe5772ba5a",
+          "parentUid" : "8401279abec502aa5fd6872bff7d1491",
+          "status" : "broken",
+          "time" : {
+            "start" : 1766246545849,
+            "stop" : 1766246566635,
+            "duration" : 20786
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "newPassed" : false,
+          "newBroken" : false,
+          "retriesCount" : 0,
+          "retriesStatusChange" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_d",
+          "uid" : "3c2b4516a5e34313",
+          "parentUid" : "8401279abec502aa5fd6872bff7d1491",
+          "status" : "broken",
+          "time" : {
+            "start" : 1766246566639,
+            "stop" : 1766246593993,
+            "duration" : 27354
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "newPassed" : false,
+          "newBroken" : false,
+          "retriesCount" : 0,
+          "retriesStatusChange" : false,
+          "parameters" : [ ]
+        }, {
+          "name" : "test_method",
+          "uid" : "f7ca0b8babf3d235",
+          "parentUid" : "8401279abec502aa5fd6872bff7d1491",
+          "status" : "broken",
+          "time" : {
+            "start" : 1766983444146,
+            "stop" : 1766983452203,
+            "duration" : 8057
+          },
+          "flaky" : false,
+          "newFailed" : false,
+          "newPassed" : false,
+          "newBroken" : false,
+          "retriesCount" : 28,
+          "retriesStatusChange" : true,
+          "parameters" : [ ]
+        } ],
+        "uid" : "8401279abec502aa5fd6872bff7d1491"
+      } ],
+      "uid" : "0af6ecc0452609fad398a4b281dab33a"
+    } ],
+    "uid" : "e387fa4bb326b54ea8c19c2822aba374"
+  }, {
+    "name" : "test_method",
+    "uid" : "e0c19811f2b72dc7",
+    "parentUid" : "98d3104e051c652961429bf95fa0b5d6",
+    "status" : "passed",
+    "time" : {
+      "start" : 1766980966207,
+      "stop" : 1766981059446,
+      "duration" : 93239
+    },
+    "flaky" : false,
+    "newFailed" : false,
+    "newPassed" : false,
+    "newBroken" : false,
+    "retriesCount" : 0,
+    "retriesStatusChange" : false,
+    "parameters" : [ ]
+  } ]
+}

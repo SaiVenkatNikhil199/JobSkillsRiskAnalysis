@@ -1,0 +1,5 @@
+[31m[1mERROR   [0m root:eventHandler.py:20 Error in before_navigate_to: not all arguments converted during string formatting
+[31m[1mERROR   [0m root:eventHandler.py:34 Error in after_navigate_to: not all arguments converted during string formatting
+[32mINFO    [0m root:register_pharmacy_page.py:126 click on blogs
+[32mINFO    [0m root:register_pharmacy_page.py:142 scroll down to the footer
+[32mINFO    [0m root:register_pharmacy_page.py:145 click on register the pharmacy

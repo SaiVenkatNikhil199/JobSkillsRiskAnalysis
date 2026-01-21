@@ -1,7 +1,0 @@
-selenium
-webdriver-manager
-pandas
-openpyxl
-allure-behave
-behave
-

@@ -1,0 +1,71 @@
+Before navigating to: https://www.arogga.com/
+After navigating to: https://www.arogga.com/
+Message: 
+Stacktrace:
+#0 0x581bd2b6a7da <unknown>
+#1 0x581bd260f2e0 <unknown>
+#2 0x581bd2660e00 <unknown>
+#3 0x581bd2660ff1 <unknown>
+#4 0x581bd26af324 <unknown>
+#5 0x581bd26868dd <unknown>
+#6 0x581bd26ac71c <unknown>
+#7 0x581bd2686683 <unknown>
+#8 0x581bd2652b5b <unknown>
+#9 0x581bd2653f31 <unknown>
+#10 0x581bd2b2f72b <unknown>
+#11 0x581bd2b33534 <unknown>
+#12 0x581bd2b16229 <unknown>
+#13 0x581bd2b340d8 <unknown>
+#14 0x581bd2afa61f <unknown>
+#15 0x581bd2b57dd8 <unknown>
+#16 0x581bd2b57fb6 <unknown>
+#17 0x581bd2b69af6 <unknown>
+#18 0x7cbf4aa86aa4 <unknown>
+#19 0x7cbf4ab13c3c <unknown>
+
+Message: 
+Stacktrace:
+#0 0x581bd2b6a7da <unknown>
+#1 0x581bd260f2e0 <unknown>
+#2 0x581bd2660e00 <unknown>
+#3 0x581bd2660ff1 <unknown>
+#4 0x581bd26af324 <unknown>
+#5 0x581bd26868dd <unknown>
+#6 0x581bd26ac71c <unknown>
+#7 0x581bd2686683 <unknown>
+#8 0x581bd2652b5b <unknown>
+#9 0x581bd2653f31 <unknown>
+#10 0x581bd2b2f72b <unknown>
+#11 0x581bd2b33534 <unknown>
+#12 0x581bd2b16229 <unknown>
+#13 0x581bd2b340d8 <unknown>
+#14 0x581bd2afa61f <unknown>
+#15 0x581bd2b57dd8 <unknown>
+#16 0x581bd2b57fb6 <unknown>
+#17 0x581bd2b69af6 <unknown>
+#18 0x7cbf4aa86aa4 <unknown>
+#19 0x7cbf4ab13c3c <unknown>
+
+Message: 
+Stacktrace:
+#0 0x581bd2b6a7da <unknown>
+#1 0x581bd260f2e0 <unknown>
+#2 0x581bd2660e00 <unknown>
+#3 0x581bd2660ff1 <unknown>
+#4 0x581bd26af324 <unknown>
+#5 0x581bd26868dd <unknown>
+#6 0x581bd26ac71c <unknown>
+#7 0x581bd2686683 <unknown>
+#8 0x581bd2652b5b <unknown>
+#9 0x581bd2653f31 <unknown>
+#10 0x581bd2b2f72b <unknown>
+#11 0x581bd2b33534 <unknown>
+#12 0x581bd2b16229 <unknown>
+#13 0x581bd2b340d8 <unknown>
+#14 0x581bd2afa61f <unknown>
+#15 0x581bd2b57dd8 <unknown>
+#16 0x581bd2b57fb6 <unknown>
+#17 0x581bd2b69af6 <unknown>
+#18 0x7cbf4aa86aa4 <unknown>
+#19 0x7cbf4ab13c3c <unknown>
+

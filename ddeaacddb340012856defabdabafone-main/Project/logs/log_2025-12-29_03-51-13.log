@@ -1,0 +1,16 @@
+2025-12-29 03:51:14,518 - ERROR - Error in before_navigate_to: not all arguments converted during string formatting
+2025-12-29 03:51:16,336 - ERROR - Error in after_navigate_to: not all arguments converted during string formatting
+2025-12-29 03:51:28,659 - ERROR - Error in clicking on Careers
+2025-12-29 03:51:31,345 - INFO - Clicked on Hello User, Accounts & Orders
+2025-12-29 03:51:33,716 - INFO - Clicked and sent data on  Phone Number field
+2025-12-29 03:51:35,842 - INFO - Clicked Referral code input box
+2025-12-29 03:51:37,943 - INFO - Send data to Referral code input box
+2025-12-29 03:51:40,071 - INFO - Clicked on send button.
+2025-12-29 03:51:42,415 - INFO - Clicked on Terms & Conditions.
+2025-12-29 03:51:46,110 - INFO - Clicked on Blogs.
+2025-12-29 03:51:46,697 - INFO - Hovered on Lab Test.
+2025-12-29 03:51:49,029 - INFO - Clicked on Heart Health.
+2025-12-29 03:51:52,110 - INFO - Clicked on Min.
+2025-12-29 03:51:52,725 - INFO - clicked on Supplement.
+2025-12-29 03:51:57,411 - INFO - clicked on Digestive Probiotic.
+2025-12-29 03:51:58,818 - INFO - clicked on Fish Oil.

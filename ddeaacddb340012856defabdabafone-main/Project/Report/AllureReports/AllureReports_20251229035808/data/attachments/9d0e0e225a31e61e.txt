@@ -1,0 +1,7 @@
+[32mINFO    [0m root:blog_page.py:42 Clicked on Blogs.
+[32mINFO    [0m root:register_page.py:35 scroll down to the footer
+[1m[31mERROR   [0m root:register_page.py:41 Error in clicking on Register the Pharmacy
+[1m[31mERROR   [0m root:pharmacy_page.py:38 Error in clicking on Enter your full name input field
+[1m[31mERROR   [0m root:pharmacy_page.py:54 Error in clearing on Enter your Mobile number input field
+[1m[31mERROR   [0m root:pharmacy_page.py:69 Error in Enter your Mobile number input field
+[1m[31mERROR   [0m root:pharmacy_page.py:86 Error in clicking on Submit element

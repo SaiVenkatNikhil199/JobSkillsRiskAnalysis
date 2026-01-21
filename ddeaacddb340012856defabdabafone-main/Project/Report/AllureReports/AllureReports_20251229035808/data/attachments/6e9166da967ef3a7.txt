@@ -1,0 +1,3 @@
+[32mINFO    [0m root:lab_page.py:34 Hovered on Lab Test.
+[32mINFO    [0m root:lab_page.py:49 Clicked on Heart Health.
+[1m[31mERROR   [0m root:heart_health_page.py:35 Error in clicking on Min

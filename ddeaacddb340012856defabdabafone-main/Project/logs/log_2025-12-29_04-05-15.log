@@ -1,0 +1,5 @@
+2025-12-29 04:05:16,729 - ERROR - Error in before_navigate_to: not all arguments converted during string formatting
+2025-12-29 04:05:21,808 - ERROR - Error in after_navigate_to: not all arguments converted during string formatting
+2025-12-29 04:05:34,119 - INFO - clicked on Supplement.
+2025-12-29 04:05:35,901 - INFO - clicked on Digestive Probiotic.
+2025-12-29 04:05:37,706 - INFO - clicked on Fish Oil.

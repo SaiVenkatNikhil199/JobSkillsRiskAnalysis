@@ -1,0 +1,71 @@
+[ {
+  "uid" : "628b68bd59c8c99d",
+  "name" : "test_a",
+  "time" : {
+    "start" : 1766246503193,
+    "stop" : 1766246528994,
+    "duration" : 25801
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "7910d891fd8709c",
+  "name" : "test_b",
+  "time" : {
+    "start" : 1766246528999,
+    "stop" : 1766246545823,
+    "duration" : 16824
+  },
+  "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "fb2090af3cfa6890",
+  "name" : "test_method",
+  "time" : {
+    "start" : 1766943102809,
+    "stop" : 1766943190449,
+    "duration" : 87640
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "948fe0b8e1a21d4",
+  "name" : "test_c",
+  "time" : {
+    "start" : 1766246545849,
+    "stop" : 1766246566635,
+    "duration" : 20786
+  },
+  "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "2f7d31f746a9f932",
+  "name" : "test_d",
+  "time" : {
+    "start" : 1766246566639,
+    "stop" : 1766246593993,
+    "duration" : 27354
+  },
+  "status" : "broken",
+  "severity" : "normal"
+}, {
+  "uid" : "6e832d3efafa81d3",
+  "name" : "test_method_name",
+  "time" : {
+    "start" : 1765853360283,
+    "stop" : 1765853426239,
+    "duration" : 65956
+  },
+  "status" : "passed",
+  "severity" : "normal"
+}, {
+  "uid" : "550ea68ecb26b2f6",
+  "name" : "test_case1",
+  "time" : {
+    "start" : 1766242888784,
+    "stop" : 1766242930117,
+    "duration" : 41333
+  },
+  "status" : "broken",
+  "severity" : "normal"
+} ]

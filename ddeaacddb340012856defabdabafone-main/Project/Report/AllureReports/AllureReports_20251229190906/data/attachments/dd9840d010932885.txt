@@ -1,0 +1,55 @@
+Before navigating to: https://www.arogga.com/
+After navigating to: https://www.arogga.com/
+An Error occured: Message: javascript error: arguments[0].scrollIntoView is not a function
+  (Session info: chrome=138.0.7204.157)
+Stacktrace:
+#0 0x56e952d4a7da <unknown>
+#1 0x56e9527ef2e0 <unknown>
+#2 0x56e9527f5f28 <unknown>
+#3 0x56e9527f8a6a <unknown>
+#4 0x56e95288d75e <unknown>
+#5 0x56e9528668b2 <unknown>
+#6 0x56e95288c71c <unknown>
+#7 0x56e952866683 <unknown>
+#8 0x56e952832b5b <unknown>
+#9 0x56e952833f31 <unknown>
+#10 0x56e952d0f72b <unknown>
+#11 0x56e952d13534 <unknown>
+#12 0x56e952cf6229 <unknown>
+#13 0x56e952d140d8 <unknown>
+#14 0x56e952cda61f <unknown>
+#15 0x56e952d37dd8 <unknown>
+#16 0x56e952d37fb6 <unknown>
+#17 0x56e952d49af6 <unknown>
+#18 0x7b323994daa4 <unknown>
+#19 0x7b32399dac3c <unknown>
+
+Message: element click intercepted: Element <p>...</p> is not clickable at point (1858, 93). Other element would receive the click: <span>...</span>
+  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+#0 0x56e952d4a7da <unknown>
+#1 0x56e9527ef2e0 <unknown>
+#2 0x56e952847c6c <unknown>
+#3 0x56e952845ad2 <unknown>
+#4 0x56e952843172 <unknown>
+#5 0x56e952842890 <unknown>
+#6 0x56e9528350ea <unknown>
+#7 0x56e9528668b2 <unknown>
+#8 0x56e952834a6a <unknown>
+#9 0x56e952866a7e <unknown>
+#10 0x56e95288c71c <unknown>
+#11 0x56e952866683 <unknown>
+#12 0x56e952832b5b <unknown>
+#13 0x56e952833f31 <unknown>
+#14 0x56e952d0f72b <unknown>
+#15 0x56e952d13534 <unknown>
+#16 0x56e952cf6229 <unknown>
+#17 0x56e952d140d8 <unknown>
+#18 0x56e952cda61f <unknown>
+#19 0x56e952d37dd8 <unknown>
+#20 0x56e952d37fb6 <unknown>
+#21 0x56e952d49af6 <unknown>
+#22 0x7b323994daa4 <unknown>
+#23 0x7b32399dac3c <unknown>
+
+Report successfully generated to /home/coder/project/workspace/Project/Report/AllureReports/AllureReports_20251228162717

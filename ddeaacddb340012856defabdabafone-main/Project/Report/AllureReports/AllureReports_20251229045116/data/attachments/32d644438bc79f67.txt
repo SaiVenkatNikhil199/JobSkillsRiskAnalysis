@@ -1,0 +1,54 @@
+Before navigating to: https://www.arogga.com/
+After navigating to: https://www.arogga.com/
+An Error occured: Message: javascript error: arguments[0].scrollIntoView is not a function
+  (Session info: chrome=138.0.7204.157)
+Stacktrace:
+#0 0x5c8ee93b47da <unknown>
+#1 0x5c8ee8e592e0 <unknown>
+#2 0x5c8ee8e5ff28 <unknown>
+#3 0x5c8ee8e62a6a <unknown>
+#4 0x5c8ee8ef775e <unknown>
+#5 0x5c8ee8ed08b2 <unknown>
+#6 0x5c8ee8ef671c <unknown>
+#7 0x5c8ee8ed0683 <unknown>
+#8 0x5c8ee8e9cb5b <unknown>
+#9 0x5c8ee8e9df31 <unknown>
+#10 0x5c8ee937972b <unknown>
+#11 0x5c8ee937d534 <unknown>
+#12 0x5c8ee9360229 <unknown>
+#13 0x5c8ee937e0d8 <unknown>
+#14 0x5c8ee934461f <unknown>
+#15 0x5c8ee93a1dd8 <unknown>
+#16 0x5c8ee93a1fb6 <unknown>
+#17 0x5c8ee93b3af6 <unknown>
+#18 0x7a7729375aa4 <unknown>
+#19 0x7a7729402c3c <unknown>
+
+Message: element click intercepted: Element <p>...</p> is not clickable at point (1858, 93). Other element would receive the click: <span>...</span>
+  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception
+Stacktrace:
+#0 0x5c8ee93b47da <unknown>
+#1 0x5c8ee8e592e0 <unknown>
+#2 0x5c8ee8eb1c6c <unknown>
+#3 0x5c8ee8eafad2 <unknown>
+#4 0x5c8ee8ead172 <unknown>
+#5 0x5c8ee8eac890 <unknown>
+#6 0x5c8ee8e9f0ea <unknown>
+#7 0x5c8ee8ed08b2 <unknown>
+#8 0x5c8ee8e9ea6a <unknown>
+#9 0x5c8ee8ed0a7e <unknown>
+#10 0x5c8ee8ef671c <unknown>
+#11 0x5c8ee8ed0683 <unknown>
+#12 0x5c8ee8e9cb5b <unknown>
+#13 0x5c8ee8e9df31 <unknown>
+#14 0x5c8ee937972b <unknown>
+#15 0x5c8ee937d534 <unknown>
+#16 0x5c8ee9360229 <unknown>
+#17 0x5c8ee937e0d8 <unknown>
+#18 0x5c8ee934461f <unknown>
+#19 0x5c8ee93a1dd8 <unknown>
+#20 0x5c8ee93a1fb6 <unknown>
+#21 0x5c8ee93b3af6 <unknown>
+#22 0x7a7729375aa4 <unknown>
+#23 0x7a7729402c3c <unknown>
+

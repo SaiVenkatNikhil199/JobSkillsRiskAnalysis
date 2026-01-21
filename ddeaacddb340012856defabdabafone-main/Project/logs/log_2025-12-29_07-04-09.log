@@ -1,0 +1,22 @@
+2025-12-29 07:04:10,507 - ERROR - Error in before_navigate_to: not all arguments converted during string formatting
+2025-12-29 07:04:14,231 - ERROR - Error in after_navigate_to: not all arguments converted during string formatting
+2025-12-29 07:04:27,010 - ERROR - Error in clicking on Careers
+2025-12-29 07:04:29,727 - INFO - Clicked on Hello User, Accounts & Orders
+2025-12-29 07:04:32,104 - INFO - Clicked and sent data on  Phone Number field
+2025-12-29 07:04:34,232 - INFO - Clicked Referral code input box
+2025-12-29 07:04:36,345 - INFO - Send data to Referral code input box
+2025-12-29 07:04:38,458 - INFO - Clicked on send button.
+2025-12-29 07:04:41,109 - INFO - Clicked on Terms & Conditions.
+2025-12-29 07:04:44,541 - INFO - Clicked on Blogs.
+2025-12-29 07:04:44,867 - INFO - Hovered on Lab Test.
+2025-12-29 07:04:45,711 - INFO - Clicked on Heart Health.
+2025-12-29 07:04:48,145 - INFO - Clicked on Min.
+2025-12-29 07:04:48,611 - INFO - clicked on Supplement.
+2025-12-29 07:04:53,810 - INFO - clicked on Digestive Probiotic.
+2025-12-29 07:04:56,111 - INFO - clicked on Fish Oil.
+2025-12-29 07:05:08,295 - INFO - Clicked on Blogs.
+2025-12-29 07:05:13,362 - ERROR - Error in clicking on Register the Pharmacy
+2025-12-29 07:05:16,552 - ERROR - Error in clicking on Enter your full name input field
+2025-12-29 07:05:26,757 - ERROR - Error in clearing on Enter your Mobile number input field
+2025-12-29 07:05:26,908 - ERROR - Error in Enter your Mobile number input field
+2025-12-29 07:05:37,072 - ERROR - Error in clicking on Submit element

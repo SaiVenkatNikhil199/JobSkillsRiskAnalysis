@@ -1,0 +1,10 @@
+2025-12-29 06:53:40,506 - ERROR - Error in before_navigate_to: not all arguments converted during string formatting
+2025-12-29 06:53:43,804 - ERROR - Error in after_navigate_to: not all arguments converted during string formatting
+2025-12-29 06:53:58,052 - ERROR - Error in clicking on Careers
+2025-12-29 06:54:00,728 - INFO - Clicked on Hello User, Accounts & Orders
+2025-12-29 06:54:03,229 - INFO - Clicked and sent data on  Phone Number field
+2025-12-29 06:54:05,336 - INFO - Clicked Referral code input box
+2025-12-29 06:54:07,442 - INFO - Send data to Referral code input box
+2025-12-29 06:54:09,704 - INFO - Clicked on send button.
+2025-12-29 06:54:11,916 - INFO - Clicked on Terms & Conditions.
+2025-12-29 06:54:15,825 - INFO - Clicked on Blogs.

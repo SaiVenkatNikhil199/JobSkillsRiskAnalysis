@@ -1,0 +1,31 @@
+2025-12-31 08:02:40,648 - ERROR - Error in before_navigate_to: not all arguments converted during string formatting
+2025-12-31 08:03:01,523 - ERROR - Error in after_navigate_to: not all arguments converted during string formatting
+2025-12-31 08:03:06,777 - INFO - click on careers
+2025-12-31 08:03:08,229 - INFO - click on accounts and orders
+2025-12-31 08:03:11,534 - INFO - send mobile number in mobile field
+2025-12-31 08:03:11,862 - INFO - send referral code in referral code field
+2025-12-31 08:03:12,056 - INFO - click on submit button
+2025-12-31 08:03:12,328 - INFO - click on terms and conditions
+2025-12-31 08:03:17,338 - ERROR - Could not click on blogs
+2025-12-31 08:03:20,781 - INFO - Hover on Lab Test
+2025-12-31 08:03:23,828 - INFO - click on Heart Health
+2025-12-31 08:03:26,932 - INFO - send minimum value as 250
+2025-12-31 08:03:28,958 - INFO - Hearth Health text verified
+2025-12-31 08:03:30,029 - ERROR - Error in before_navigate_to: not all arguments converted during string formatting
+2025-12-31 08:03:40,824 - ERROR - Error in after_navigate_to: not all arguments converted during string formatting
+2025-12-31 08:03:51,252 - INFO - click on supplement
+2025-12-31 08:03:53,035 - INFO - click on digestive probiotic
+2025-12-31 08:03:54,936 - INFO - click on fish oil
+2025-12-31 08:04:00,042 - INFO - click on first product
+2025-12-31 08:04:01,657 - ERROR - Error in before_navigate_to: not all arguments converted during string formatting
+2025-12-31 08:04:05,050 - ERROR - Error in after_navigate_to: not all arguments converted during string formatting
+2025-12-31 08:04:18,330 - INFO - click on blogs
+2025-12-31 08:04:21,653 - INFO - scroll down to the footer
+2025-12-31 08:04:23,724 - INFO - click on register the pharmacy
+2025-12-31 08:04:24,368 - INFO - Name from excel:Kumar
+2025-12-31 08:04:24,535 - INFO - send value in name field
+2025-12-31 08:04:24,829 - INFO - send value in mobile number field
+2025-12-31 08:04:24,963 - INFO - click on submit button
+2025-12-31 08:04:25,035 - INFO - Please input your OTP!
+2025-12-31 08:04:25,052 - INFO - Please input your OTP!
+2025-12-31 08:04:25,052 - INFO - Please input your OTP! text verified.

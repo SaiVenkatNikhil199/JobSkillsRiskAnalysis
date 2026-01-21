@@ -1,0 +1,30 @@
+Before navigating to: https://www.arogga.com/
+After navigating to: https://www.arogga.com/
+Message: invalid selector: Unable to locate an element with the xpath expression //span[contains(text()='referral code')] because of the following error:
+SyntaxError: Failed to execute 'evaluate' on 'Document': The string '//span[contains(text()='referral code')]' is not a valid XPath expression.
+  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidselectorexception
+Stacktrace:
+#0 0x5c431cb9f7da <unknown>
+#1 0x5c431c6442e0 <unknown>
+#2 0x5c431c64af28 <unknown>
+#3 0x5c431c64d7b8 <unknown>
+#4 0x5c431c64d843 <unknown>
+#5 0x5c431c695835 <unknown>
+#6 0x5c431c695ff1 <unknown>
+#7 0x5c431c6e4324 <unknown>
+#8 0x5c431c6bb8dd <unknown>
+#9 0x5c431c6e171c <unknown>
+#10 0x5c431c6bb683 <unknown>
+#11 0x5c431c687b5b <unknown>
+#12 0x5c431c688f31 <unknown>
+#13 0x5c431cb6472b <unknown>
+#14 0x5c431cb68534 <unknown>
+#15 0x5c431cb4b229 <unknown>
+#16 0x5c431cb690d8 <unknown>
+#17 0x5c431cb2f61f <unknown>
+#18 0x5c431cb8cdd8 <unknown>
+#19 0x5c431cb8cfb6 <unknown>
+#20 0x5c431cb9eaf6 <unknown>
+#21 0x7c72fcb97aa4 <unknown>
+#22 0x7c72fcc24c3c <unknown>
+
