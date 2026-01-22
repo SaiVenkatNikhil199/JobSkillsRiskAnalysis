@@ -120,18 +120,24 @@
 from selenium.webdriver import ChromeOptions, Remote
 from selenium.webdriver.common.by import By
 from time import sleep
+import pytest 
 
-def TestPage():
-
+@pytest.fixture
+def setUp():
     driver = Remote(command_executor="http://localhost:4444",options=ChromeOptions())
     driver.maximize_window()
 
     driver.get("https://www.google.com")
+    yield driver
+
+    driver.quit()
+
+def test_sample(setUp):
+    driver = setUp
+
     field = driver.find_element(By.NAME,"q")
+
     field.click()
     field.send_keys("sdfghjkl")
     sleep(4)
 
-    driver.quit()
-
-TestPage()
