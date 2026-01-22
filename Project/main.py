@@ -118,11 +118,20 @@
 # if __name__ == '__main__':
 #     main()
 from selenium.webdriver import ChromeOptions, Remote
+from selenium.webdriver.common.by import By
+from time import sleep
 
 def TestPage():
 
     driver = Remote(command_executor="http://localhost:4444",options=ChromeOptions())
+    driver.maximize_window()
 
     driver.get("https://www.google.com")
+    field = driver.find_element(By.NAME,"q")
+    field.click()
+    field.send_keys("sdfghjkl")
+    sleep(4)
 
-    d
+    driver.quit()
+
+TestPage()
