@@ -1,7 +1,0 @@
-[31m[1mERROR   [0m root:eventHandler.py:20 Error in before_navigate_to: not all arguments converted during string formatting
-[31m[1mERROR   [0m root:eventHandler.py:34 Error in after_navigate_to: not all arguments converted during string formatting
-[31m[1mERROR   [0m root:career_page.py:35 Could not click on careers
-[31m[1mERROR   [0m root:accounts_page.py:38 Could not click accounts and orders
-[31m[1mERROR   [0m root:accounts_page.py:57 Could not send data in mobile number
-[31m[1mERROR   [0m root:accounts_page.py:75 Could not send data in referral code
-[31m[1mERROR   [0m root:accounts_page.py:91 Could not click on submit button

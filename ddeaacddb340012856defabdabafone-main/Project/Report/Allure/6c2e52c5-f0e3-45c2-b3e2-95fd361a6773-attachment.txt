@@ -1,3 +1,0 @@
-[32mINFO    [0m root:supplement_page.py:32 clicked on Supplement.
-[32mINFO    [0m root:supplement_page.py:47 clicked on Digestive Probiotic.
-[32mINFO    [0m root:supplement_page.py:62 clicked on Fish Oil.

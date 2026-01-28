@@ -1,9 +1,0 @@
-2025-12-31 06:51:20,914 - ERROR - Error in before_navigate_to: not all arguments converted during string formatting
-2025-12-31 06:51:29,399 - ERROR - Error in after_navigate_to: not all arguments converted during string formatting
-2025-12-31 06:51:42,350 - ERROR - Could not click on careers
-2025-12-31 06:51:52,473 - ERROR - Could not click accounts and orders
-2025-12-31 06:52:05,602 - ERROR - Could not send data in mobile number
-2025-12-31 06:52:15,758 - ERROR - Could not send data in referral code
-2025-12-31 06:52:25,902 - ERROR - Could not click on submit button
-2025-12-31 06:52:26,834 - ERROR - Error in before_navigate_to: not all arguments converted during string formatting
-2025-12-31 06:52:30,320 - ERROR - Error in after_navigate_to: not all arguments converted during string formatting

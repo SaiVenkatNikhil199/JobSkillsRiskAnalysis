@@ -1,1 +1,0 @@
-[1m[31mERROR   [0m root:home_page.py:44 Error in clicking on Careers

@@ -1,1 +1,0 @@
-Report successfully generated to /home/coder/project/workspace/Project/Report/AllureReports/AllureReports_20251231065919

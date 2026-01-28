@@ -1,3 +1,0 @@
-Before navigating to: https://www.arogga.com/
-After navigating to: https://www.arogga.com/
-Report successfully generated to /home/coder/project/workspace/Project/Report/AllureReports/AllureReports_20251220163544

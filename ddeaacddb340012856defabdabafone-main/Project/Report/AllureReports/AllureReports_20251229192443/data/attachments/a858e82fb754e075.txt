@@ -1,1 +1,0 @@
-[32mINFO    [0m root:home_page.py:15 clicked on careers

@@ -1,4 +1,0 @@
-[32mINFO    [0m root:home_page.py:17 clicked on careers
-[32mINFO    [0m root:home_page.py:21 clicked on hello user
-[32mINFO    [0m root:home_page.py:25 entered phone number
-[32mINFO    [0m root:home_page.py:28 clicked on referral code
