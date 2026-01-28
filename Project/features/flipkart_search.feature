@@ -7,5 +7,5 @@ Feature: Flipkart search feature
     
     Scenario: Validating with invalid product name
         Given I lanch the browser 
-        When I pass the input as "sdfghjksdfghjkl34567890" and search 
+        When I enter the text as "sdfghjksdfghjkl34567890" and perform search functionality 
         Then I get error page

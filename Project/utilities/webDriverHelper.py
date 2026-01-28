@@ -20,7 +20,7 @@ class WebDriverHelper:
 
     def clickElement(self, locator):
         try:
-            element = WebDriverWait(self.driver, 10).until(
+            element = WebDriverWait(self.driver, 20).until(
                 EC.visibility_of_element_located(locator))
             element.click()
 
