@@ -89,7 +89,7 @@ class WebDriverHelper:
         except Exception as e:
             print(f'An Error ocured: {e}')
 
-    def switch_to_new_window(self,index):
+    def switch_to_new_window(self,index=-1):
         try:
             all_win = self.driver.window_handles
             new_win = all_win[index]
