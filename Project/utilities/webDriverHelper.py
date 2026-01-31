@@ -11,12 +11,14 @@ class WebDriverHelper:
     def __init__(self, driver):
         self.driver = driver
 
+
     def openPage(self, url):
         try:
             self.driver.get(url)
         except WebDriverException as e:
             traceback.print_exc()
             raise Exception("Error in " + str(e))
+
 
     def clickElement(self, locator):
         try:
@@ -87,10 +89,10 @@ class WebDriverHelper:
         except Exception as e:
             print(f'An Error ocured: {e}')
 
-    def switch_to_new_window(self):
+    def switch_to_new_window(self,index):
         try:
             all_win = self.driver.window_handles
-            new_win = all_win[-1]
+            new_win = all_win[index]
             self.driver.switch_to.window(new_win)
 
         except Exception as e:
