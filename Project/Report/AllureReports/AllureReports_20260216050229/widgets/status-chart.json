@@ -1,0 +1,11 @@
+[ {
+  "uid" : "fe9e25a575101bc",
+  "name" : "test_method_name",
+  "time" : {
+    "start" : 1771218136560,
+    "stop" : 1771218145668,
+    "duration" : 9108
+  },
+  "status" : "passed",
+  "severity" : "normal"
+} ]

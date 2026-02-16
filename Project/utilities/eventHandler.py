@@ -43,7 +43,7 @@ class EventHandler(AbstractEventListener):
         elif element_value is None:
             event_text = f"Clicked {element_text}"
         else:
-            event_text = f"Clicked {element_text}{element_value}"
+            event_text = f"Clicked {element_text} {element_value}"
 
         self._log_event(event_text)
 

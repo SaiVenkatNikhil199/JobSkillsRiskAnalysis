@@ -1,0 +1,51 @@
+{
+  "uid" : "ab17fc5a4eb3bca4b216b548c7f9fcbc",
+  "name" : "timeline",
+  "children" : [ {
+    "name" : "abcdaacdabbaf336422109cbdccbdedebthree-0",
+    "children" : [ {
+      "name" : "2937-MainThread",
+      "children" : [ {
+        "name" : "test_method_name",
+        "uid" : "fe9e25a575101bc",
+        "parentUid" : "3244744a182d2e27a3bc9b43bb48d68a",
+        "status" : "passed",
+        "time" : {
+          "start" : 1771218136560,
+          "stop" : 1771218145668,
+          "duration" : 9108
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 1,
+        "retriesStatusChange" : true,
+        "parameters" : [ ]
+      } ],
+      "uid" : "3244744a182d2e27a3bc9b43bb48d68a"
+    }, {
+      "name" : "2621-MainThread",
+      "children" : [ {
+        "name" : "test_method_name",
+        "uid" : "6363a49b9c72ccf5",
+        "parentUid" : "a46097b3ceb89719c4ed72fb18840d76",
+        "status" : "broken",
+        "time" : {
+          "start" : 1771218065002,
+          "stop" : 1771218074105,
+          "duration" : 9103
+        },
+        "flaky" : false,
+        "newFailed" : false,
+        "newPassed" : false,
+        "newBroken" : false,
+        "retriesCount" : 0,
+        "retriesStatusChange" : false,
+        "parameters" : [ ]
+      } ],
+      "uid" : "a46097b3ceb89719c4ed72fb18840d76"
+    } ],
+    "uid" : "0f6b5363d1f06e11c6cc457f16ab62d2"
+  } ]
+}

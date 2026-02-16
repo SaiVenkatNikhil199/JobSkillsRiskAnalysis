@@ -1,28 +1,22 @@
 import os
 import datetime
-import subprocess
+import time
+
 
 class AllureReporter:
-    def __init__(self, report_directory, behave_features_directory):
-        self.report_directory = report_directory
-        self.behave_features_directory = behave_features_directory
+    BASE_DIRECTORY = "/home/coder/project/workspace/Project/Report"
+    RESULTS_DIRECTORY = os.path.join(BASE_DIRECTORY, "Allure")
+    REPORT_DIRECTORY = os.path.join(BASE_DIRECTORY, "AllureReports")
 
-    def run_behave_tests(self):
-        command = f"python -m behave -f allure_behave.formatter:AllureFormatter -o {self.report_directory} {self.behave_features_directory}"
-        subprocess.run(command, shell=True, check=True)
+    def __init__(self):
+        time.sleep(2)
+        os.makedirs(self.RESULTS_DIRECTORY, exist_ok=True)
+        os.makedirs(self.REPORT_DIRECTORY, exist_ok=True)
 
     def generate_report(self):
+        time.sleep(2)
         timestamp = datetime.datetime.now().strftime("%Y%m%d%H%M%S")
-        timestamped_folder = f"{self.report_directory}_{timestamp}"
-        allure_command = f"allure generate {self.report_directory} -o {timestamped_folder}"
+        timestamped_folder = os.path.join(
+            self.REPORT_DIRECTORY, f"AllureReports_{timestamp}")
+        allure_command = f"allure generate {self.RESULTS_DIRECTORY} -o {timestamped_folder}"
         os.system(allure_command)
-
-def run_tests_and_generate_report(report_directory, behave_features_directory):
-    allure_reporter = AllureReporter(report_directory, behave_features_directory)
-    allure_reporter.run_behave_tests()
-    allure_reporter.generate_report()
-
-if __name__ == "__main__":
-    report_directory = "/home/coder/project/workspace/Project/Report/AllureReports"
-    behave_features_directory = "/home/coder/project/workspace/Project/features"
-    run_tests_and_generate_report(report_directory, behave_features_directory)
