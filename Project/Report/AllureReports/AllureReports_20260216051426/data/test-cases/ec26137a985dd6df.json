@@ -1,0 +1,154 @@
+{
+  "uid" : "ec26137a985dd6df",
+  "name" : "test_method_name",
+  "fullName" : "tests.test_page.Test_Page#test_method_name",
+  "historyId" : "92e36ecde2df6c767ac3d94de5694a63",
+  "time" : {
+    "start" : 1771218854734,
+    "stop" : 1771218861984,
+    "duration" : 7250
+  },
+  "status" : "passed",
+  "flaky" : false,
+  "newFailed" : false,
+  "newBroken" : false,
+  "newPassed" : false,
+  "retriesCount" : 7,
+  "retriesStatusChange" : true,
+  "beforeStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page",
+    "time" : {
+      "start" : 1771218854734,
+      "stop" : 1771218854734,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "afterStages" : [ {
+    "name" : "_unittest_setUpClass_fixture_Test_Page::0",
+    "time" : {
+      "start" : 1771218861984,
+      "stop" : 1771218861984,
+      "duration" : 0
+    },
+    "status" : "passed",
+    "steps" : [ ],
+    "attachments" : [ ],
+    "parameters" : [ ],
+    "stepsCount" : 0,
+    "attachmentsCount" : 0,
+    "shouldDisplayMessage" : false,
+    "hasContent" : false
+  } ],
+  "labels" : [ {
+    "name" : "tag",
+    "value" : "smoke"
+  }, {
+    "name" : "parentSuite",
+    "value" : "tests"
+  }, {
+    "name" : "suite",
+    "value" : "test_page"
+  }, {
+    "name" : "subSuite",
+    "value" : "Test_Page"
+  }, {
+    "name" : "host",
+    "value" : "abcdaacdabbaf336422109cbdccbdedebthree-0"
+  }, {
+    "name" : "thread",
+    "value" : "6066-MainThread"
+  }, {
+    "name" : "framework",
+    "value" : "pytest"
+  }, {
+    "name" : "language",
+    "value" : "cpython3"
+  }, {
+    "name" : "package",
+    "value" : "tests.test_page"
+  }, {
+    "name" : "resultFormat",
+    "value" : "allure2"
+  } ],
+  "parameters" : [ ],
+  "links" : [ ],
+  "hidden" : false,
+  "retry" : false,
+  "extra" : {
+    "severity" : "normal",
+    "retries" : [ {
+      "uid" : "be6310a4d2896945",
+      "status" : "passed",
+      "time" : {
+        "start" : 1771218836022,
+        "stop" : 1771218842361,
+        "duration" : 6339
+      }
+    }, {
+      "uid" : "4fa0fc9eebbffdc5",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error in Message: \nStacktrace:\n#0 0x560ec74f87da <unknown>\n#1 0x560ec6f9d2e0 <unknown>\n#2 0x560ec6feee00 <unknown>\n#3 0x560ec6feeff1 <unknown>\n#4 0x560ec703d324 <unknown>\n#5 0x560ec70148dd <unknown>\n#6 0x560ec703a71c <unknown>\n#7 0x560ec7014683 <unknown>\n#8 0x560ec6fe0b5b <unknown>\n#9 0x560ec6fe1f31 <unknown>\n#10 0x560ec74bd72b <unknown>\n#11 0x560ec74c1534 <unknown>\n#12 0x560ec74a4229 <unknown>\n#13 0x560ec74c20d8 <unknown>\n#14 0x560ec748861f <unknown>\n#15 0x560ec74e5dd8 <unknown>\n#16 0x560ec74e5fb6 <unknown>\n#17 0x560ec74f7af6 <unknown>\n#18 0x78e6cc8e3aa4 <unknown>\n#19 0x78e6cc970c3c <unknown>",
+      "time" : {
+        "start" : 1771218777400,
+        "stop" : 1771218803669,
+        "duration" : 26269
+      }
+    }, {
+      "uid" : "59072ace43feb117",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error in Message: \nStacktrace:\n#0 0x58f1ef52f7da <unknown>\n#1 0x58f1eefd42e0 <unknown>\n#2 0x58f1ef025e00 <unknown>\n#3 0x58f1ef025ff1 <unknown>\n#4 0x58f1ef074324 <unknown>\n#5 0x58f1ef04b8dd <unknown>\n#6 0x58f1ef07171c <unknown>\n#7 0x58f1ef04b683 <unknown>\n#8 0x58f1ef017b5b <unknown>\n#9 0x58f1ef018f31 <unknown>\n#10 0x58f1ef4f472b <unknown>\n#11 0x58f1ef4f8534 <unknown>\n#12 0x58f1ef4db229 <unknown>\n#13 0x58f1ef4f90d8 <unknown>\n#14 0x58f1ef4bf61f <unknown>\n#15 0x58f1ef51cdd8 <unknown>\n#16 0x58f1ef51cfb6 <unknown>\n#17 0x58f1ef52eaf6 <unknown>\n#18 0x7d43db3dfaa4 <unknown>\n#19 0x7d43db46cc3c <unknown>",
+      "time" : {
+        "start" : 1771218717187,
+        "stop" : 1771218748161,
+        "duration" : 30974
+      }
+    }, {
+      "uid" : "b6cbb871091317ad",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error in Message: \nStacktrace:\n#0 0x5590e40927da <unknown>\n#1 0x5590e3b372e0 <unknown>\n#2 0x5590e3b88e00 <unknown>\n#3 0x5590e3b88ff1 <unknown>\n#4 0x5590e3bd7324 <unknown>\n#5 0x5590e3bae8dd <unknown>\n#6 0x5590e3bd471c <unknown>\n#7 0x5590e3bae683 <unknown>\n#8 0x5590e3b7ab5b <unknown>\n#9 0x5590e3b7bf31 <unknown>\n#10 0x5590e405772b <unknown>\n#11 0x5590e405b534 <unknown>\n#12 0x5590e403e229 <unknown>\n#13 0x5590e405c0d8 <unknown>\n#14 0x5590e402261f <unknown>\n#15 0x5590e407fdd8 <unknown>\n#16 0x5590e407ffb6 <unknown>\n#17 0x5590e4091af6 <unknown>\n#18 0x78b47f58baa4 <unknown>\n#19 0x78b47f618c3c <unknown>",
+      "time" : {
+        "start" : 1771218674606,
+        "stop" : 1771218696988,
+        "duration" : 22382
+      }
+    }, {
+      "uid" : "c21a2e57eb1b6fbe",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error in Message: element click intercepted: Element <a href=\"https://beaverbrooks.returns.international/\">...</a> is not clickable at point (336, 688). Other element would receive the click: <div id=\"CybotCookiebotDialogBodyUnderlay\"></div>\n  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\n#0 0x5b4bfa76f7da <unknown>\n#1 0x5b4bfa2142e0 <unknown>\n#2 0x5b4bfa26cc6c <unknown>\n#3 0x5b4bfa26aad2 <unknown>\n#4 0x5b4bfa268172 <unknown>\n#5 0x5b4bfa267890 <unknown>\n#6 0x5b4bfa25a0ea <unknown>\n#7 0x5b4bfa28b8b2 <unknown>\n#8 0x5b4bfa259a6a <unknown>\n#9 0x5b4bfa28ba7e <unknown>\n#10 0x5b4bfa2b171c <unknown>\n#11 0x5b4bfa28b683 <unknown>\n#12 0x5b4bfa257b5b <unknown>\n#13 0x5b4bfa258f31 <unknown>\n#14 0x5b4bfa73472b <unknown>\n#15 0x5b4bfa738534 <unknown>\n#16 0x5b4bfa71b229 <unknown>\n#17 0x5b4bfa7390d8 <unknown>\n#18 0x5b4bfa6ff61f <unknown>\n#19 0x5b4bfa75cdd8 <unknown>\n#20 0x5b4bfa75cfb6 <unknown>\n#21 0x5b4bfa76eaf6 <unknown>\n#22 0x7bb6d3078aa4 <unknown>\n#23 0x7bb6d3105c3c <unknown>",
+      "time" : {
+        "start" : 1771218615806,
+        "stop" : 1771218624659,
+        "duration" : 8853
+      }
+    }, {
+      "uid" : "6d3f281934cfaad6",
+      "status" : "passed",
+      "time" : {
+        "start" : 1771218136560,
+        "stop" : 1771218145668,
+        "duration" : 9108
+      }
+    }, {
+      "uid" : "e217996716e41b23",
+      "status" : "broken",
+      "statusDetails" : "Exception: Error in Message: element click intercepted: Element <a href=\"/contact-us\" title=\"...\">Contact Us</a> is not clickable at point (304, 553). Other element would receive the click: <div id=\"CybotCookiebotDialogBodyUnderlay\"></div>\n  (Session info: chrome=138.0.7204.157); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#elementclickinterceptedexception\nStacktrace:\n#0 0x55f4980587da <unknown>\n#1 0x55f497afd2e0 <unknown>\n#2 0x55f497b55c6c <unknown>\n#3 0x55f497b53ad2 <unknown>\n#4 0x55f497b51172 <unknown>\n#5 0x55f497b50890 <unknown>\n#6 0x55f497b430ea <unknown>\n#7 0x55f497b748b2 <unknown>\n#8 0x55f497b42a6a <unknown>\n#9 0x55f497b74a7e <unknown>\n#10 0x55f497b9a71c <unknown>\n#11 0x55f497b74683 <unknown>\n#12 0x55f497b40b5b <unknown>\n#13 0x55f497b41f31 <unknown>\n#14 0x55f49801d72b <unknown>\n#15 0x55f498021534 <unknown>\n#16 0x55f498004229 <unknown>\n#17 0x55f4980220d8 <unknown>\n#18 0x55f497fe861f <unknown>\n#19 0x55f498045dd8 <unknown>\n#20 0x55f498045fb6 <unknown>\n#21 0x55f498057af6 <unknown>\n#22 0x7e205fd67aa4 <unknown>\n#23 0x7e205fdf4c3c <unknown>",
+      "time" : {
+        "start" : 1771218065002,
+        "stop" : 1771218074105,
+        "duration" : 9103
+      }
+    } ],
+    "categories" : [ ],
+    "tags" : [ "smoke" ]
+  },
+  "source" : "ec26137a985dd6df.json",
+  "parameterValues" : [ ]
+}

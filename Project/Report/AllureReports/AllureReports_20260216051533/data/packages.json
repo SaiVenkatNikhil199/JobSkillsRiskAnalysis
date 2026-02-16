@@ -1,0 +1,26 @@
+{
+  "uid" : "83edc06c07f9ae9e47eb6dd1b683e4e2",
+  "name" : "packages",
+  "children" : [ {
+    "name" : "tests.test_page",
+    "children" : [ {
+      "name" : "test_method_name",
+      "uid" : "ac6b70ce5ba4e84f",
+      "parentUid" : "d4a6be5224e0486e03690a7125cbd23c",
+      "status" : "passed",
+      "time" : {
+        "start" : 1771218917148,
+        "stop" : 1771218929174,
+        "duration" : 12026
+      },
+      "flaky" : false,
+      "newFailed" : false,
+      "newPassed" : false,
+      "newBroken" : false,
+      "retriesCount" : 9,
+      "retriesStatusChange" : true,
+      "parameters" : [ ]
+    } ],
+    "uid" : "tests.test_page"
+  } ]
+}
