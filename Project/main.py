@@ -1,91 +1,100 @@
-employees = []
+books = []
 
-class EmployeeSalaryInvalidError(Exception):
+
+class BookPriceInvalidError(Exception):
     pass
 
 
-def add_employee(emp_id, emp_name, emp_salary):
+def add_book(book_id, title, author, price):
 
-    for emp in employees:
-        if emp["id"] == emp_id:
-            print("Employee already exists")
+    for book in books:
+        if book["book_id"] == book_id:
+            print("Book already exists")
             return
 
-    if emp_salary <= 0:
-        raise EmployeeSalaryInvalidError("Invalid Salary")
+    if price <= 0:
+        raise BookPriceInvalidError("Invalid Price")
 
-    employees.append({
-        "id": emp_id,
-        "name": emp_name,
-        "salary": emp_salary
+    books.append({
+        "book_id": book_id,
+        "title": title,
+        "author": author,
+        "price": price
     })
 
-    print(f"Employee : {emp_name} added successfully")
+    print(f"Book : {title} added successfully")
 
 
-def update_employee(emp_id, new_salary):
+def update_book_price(book_id, new_price):
 
-    for emp in employees:
-        if emp["id"] == emp_id:
-            old = emp["salary"]
-            emp["salary"] = new_salary
-            print(f"Salary updated from {old} to {new_salary}")
+    for book in books:
+        if book["book_id"] == book_id:
+            old = book["price"]
+            book["price"] = new_price
+            print(f"Price updated from {old} to {new_price}")
             return
 
-    print(f"Employee with ID {emp_id} does not exist")
+    print(f"Book with ID {book_id} does not exist")
 
 
-def delete_employee(emp_id):
+def delete_book(book_id):
 
-    for emp in employees:
-        if emp["id"] == emp_id:
-            employees.remove(emp)
-            print(f"Employee with ID {emp_id} deleted successfully")
+    for book in books:
+        if book["book_id"] == book_id:
+            books.remove(book)
+            print(f"Book with ID {book_id} deleted successfully")
             return
 
-    print(f"Employee with ID {emp_id} does not exist")
+    print(f"Book with ID {book_id} does not exist")
 
 
-def view_all_employees():
+def view_all_books():
 
-    if not employees:
-        print("No employees available")
+    if not books:
+        print("No books available")
         return
 
-    for emp in employees:
-        print(f"{{EmpID : {emp['id']}, EmpName : {emp['name']}, EmpSalary : {emp['salary']}}}")
+    for book in books:
+        print(
+            f"{{BookID : {book['book_id']}, Title : {book['title']}, Author : {book['author']}, Price : {book['price']}}}"
+        )
 
 
-def view_high_salary(min_salary):
+def view_books_by_price(min_price):
 
-    result = [emp["name"] for emp in employees if emp["salary"] >= min_salary]
+    result = [book["title"] for book in books if book["price"] >= min_price]
 
     if result:
-        print(f"Employees earning >= {min_salary} : {result}")
+        print(f"Books costing >= {min_price} : {result}")
     else:
-        print("No employees found")
+        print("No books found")
 
 
-def parse_employee_input(user_input):
+def parse_book_input(user_input):
 
     parts = user_input.split()
 
     option = int(parts[0])
-    emp_id = int(parts[1])
-    emp_salary = int(parts[-1])
+    book_id = int(parts[1])
+    price = float(parts[-1])
 
-    emp_name = " ".join(parts[2:-1])
+    title_author = parts[2:-1]
 
-    return option, emp_id, emp_name, emp_salary
+    mid = len(title_author) // 2
+    title = " ".join(title_author[:mid])
+    author = " ".join(title_author[mid:])
+
+    return option, book_id, title, author, price
 
 
 def display_menu():
-    print("\nEmployee Management System")
-    print("1 Add Employee")
-    print("2 Update Employee Salary")
-    print("3 Delete Employee")
-    print("4 View All Employees")
-    print("5 View Employees by Salary")
+
+    print("\nBook Inventory System")
+    print("1 Add Book")
+    print("2 Update Book Price")
+    print("3 Delete Book")
+    print("4 View All Books")
+    print("5 View Books by Price")
     print("6 Exit")
 
 
@@ -99,33 +108,33 @@ def main():
 
         if option == 1:
 
-            user_input = input("Enter input (1 emp_id emp_name emp_salary): ")
+            user_input = input("Enter input (1 book_id title author price): ")
 
             try:
-                _, emp_id, emp_name, emp_salary = parse_employee_input(user_input)
-                add_employee(emp_id, emp_name, emp_salary)
-            except EmployeeSalaryInvalidError as e:
+                _, book_id, title, author, price = parse_book_input(user_input)
+                add_book(book_id, title, author, price)
+            except BookPriceInvalidError as e:
                 print(e)
 
         elif option == 2:
 
-            emp_id = int(input("Enter employee ID: "))
-            new_salary = int(input("Enter new salary: "))
-            update_employee(emp_id, new_salary)
+            book_id = int(input("Enter book ID: "))
+            new_price = float(input("Enter new price: "))
+            update_book_price(book_id, new_price)
 
         elif option == 3:
 
-            emp_id = int(input("Enter employee ID: "))
-            delete_employee(emp_id)
+            book_id = int(input("Enter book ID: "))
+            delete_book(book_id)
 
         elif option == 4:
 
-            view_all_employees()
+            view_all_books()
 
         elif option == 5:
 
-            min_salary = int(input("Enter minimum salary: "))
-            view_high_salary(min_salary)
+            min_price = float(input("Enter minimum price: "))
+            view_books_by_price(min_price)
 
         elif option == 6:
 
