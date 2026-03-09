@@ -1,100 +1,100 @@
-books = []
+enrollments = []
 
 
-class BookPriceInvalidError(Exception):
+class StudentGradeInvalidError(Exception):
     pass
 
 
-def add_book(book_id, title, author, price):
+def add_enrollment(student_id, student_name, course_name, grade):
 
-    for book in books:
-        if book["book_id"] == book_id:
-            print("Book already exists")
+    for record in enrollments:
+        if record["student_id"] == student_id:
+            print("Student already exists")
             return
 
-    if price <= 0:
-        raise BookPriceInvalidError("Invalid Price")
+    if grade < 0 or grade > 100:
+        raise StudentGradeInvalidError("Invalid Grade")
 
-    books.append({
-        "book_id": book_id,
-        "title": title,
-        "author": author,
-        "price": price
+    enrollments.append({
+        "student_id": student_id,
+        "student_name": student_name,
+        "course_name": course_name,
+        "grade": grade
     })
 
-    print(f"Book : {title} added successfully")
+    print(f"Student : {student_name} enrolled successfully")
 
 
-def update_book_price(book_id, new_price):
+def update_student_grade(student_id, new_grade):
 
-    for book in books:
-        if book["book_id"] == book_id:
-            old = book["price"]
-            book["price"] = new_price
-            print(f"Price updated from {old} to {new_price}")
+    for record in enrollments:
+        if record["student_id"] == student_id:
+            old = record["grade"]
+            record["grade"] = new_grade
+            print(f"Grade updated from {old} to {new_grade}")
             return
 
-    print(f"Book with ID {book_id} does not exist")
+    print(f"Student with ID {student_id} does not exist")
 
 
-# def delete_book(book_id):
+def delete_enrollment(student_id):
 
-#     for book in books:
-#         if book["book_id"] == book_id:
-#             books.remove(book)
-#             print(f"Book with ID {book_id} deleted successfully")
-#             return
+    for record in enrollments:
+        if record["student_id"] == student_id:
+            enrollments.remove(record)
+            print(f"Student with ID {student_id} deleted successfully")
+            return
 
-#     print(f"Book with ID {book_id} does not exist")
-
-
-# def view_all_books():
-
-#     if not books:
-#         print("No books available")
-#         return
-
-#     for book in books:
-#         print(
-#             f"{{BookID : {book['book_id']}, Title : {book['title']}, Author : {book['author']}, Price : {book['price']}}}"
-#         )
+    print(f"Student with ID {student_id} does not exist")
 
 
-# def view_books_by_price(min_price):
+def view_all_enrollments():
 
-#     result = [book["title"] for book in books if book["price"] >= min_price]
+    if not enrollments:
+        print("No enrollments available")
+        return
 
-#     if result:
-#         print(f"Books costing >= {min_price} : {result}")
-#     else:
-#         print("No books found")
+    for record in enrollments:
+        print(
+            f"{{StudentID : {record['student_id']}, StudentName : {record['student_name']}, Course : {record['course_name']}, Grade : {record['grade']}}}"
+        )
 
 
-def parse_book_input(user_input):
+def view_students_by_grade(min_grade):
+
+    result = [record["student_name"] for record in enrollments if record["grade"] >= min_grade]
+
+    if result:
+        print(f"Students scoring >= {min_grade} : {result}")
+    else:
+        print("No students found")
+
+
+def parse_enrollment_input(user_input):
 
     parts = user_input.split()
 
     option = int(parts[0])
-    book_id = int(parts[1])
-    price = float(parts[-1])
+    student_id = int(parts[1])
+    grade = int(parts[-1])
 
-    title_author = parts[2:-1]
+    name_course = parts[2:-1]
 
-    mid = len(title_author) // 2
-    title = " ".join(title_author[:mid])
-    author = " ".join(title_author[mid:])
+    mid = len(name_course) // 2
+    student_name = " ".join(name_course[:mid])
+    course_name = " ".join(name_course[mid:])
 
-    return option, book_id, title, author, price
+    return option, student_id, student_name, course_name, grade
 
 
 def display_menu():
 
-    print("\nBook Inventory System")
-    print("1 Add Book")
-    print("2 Update Book Price")
-    print("3 Delete Book")
-    print("4 View All Books")
-    print("5 View Books by Price")
+    print("\nStudent Course Enrollment System")
+    print("1 Add Student Enrollment")
+    print("2 Update Student Grade")
+    print("3 Delete Enrollment")
+    print("4 View All Enrollments")
+    print("5 View Students by Grade")
     print("6 Exit")
 
 
@@ -108,33 +108,33 @@ def main():
 
         if option == 1:
 
-            user_input = input("Enter input (1 book_id title author price): ")
+            user_input = input("Enter input (1 student_id student_name course_name grade): ")
 
             try:
-                _, book_id, title, author, price = parse_book_input(user_input)
-                add_book(book_id, title, author, price)
-            except BookPriceInvalidError as e:
+                _, student_id, student_name, course_name, grade = parse_enrollment_input(user_input)
+                add_enrollment(student_id, student_name, course_name, grade)
+            except StudentGradeInvalidError as e:
                 print(e)
 
         elif option == 2:
 
-            book_id = int(input("Enter book ID: "))
-            new_price = float(input("Enter new price: "))
-            update_book_price(book_id, new_price)
+            student_id = int(input("Enter student ID: "))
+            new_grade = int(input("Enter new grade: "))
+            update_student_grade(student_id, new_grade)
 
         elif option == 3:
 
-            book_id = int(input("Enter book ID: "))
-            delete_book(book_id)
+            student_id = int(input("Enter student ID: "))
+            delete_enrollment(student_id)
 
         elif option == 4:
 
-            view_all_books()
+            view_all_enrollments()
 
         elif option == 5:
 
-            min_price = float(input("Enter minimum price: "))
-            view_books_by_price(min_price)
+            min_grade = int(input("Enter minimum grade: "))
+            view_students_by_grade(min_grade)
 
         elif option == 6:
 
