@@ -3,102 +3,109 @@ import main
 import runpy
 
 
-# 1. Add book successfully
-def test_add_book():
-    main.books.clear()
+# 1. Add enrollment successfully
+def test_add_enrollment():
+    main.enrollments.clear()
 
-    main.add_book(101, "Python Basics", "John Doe", 499)
+    main.add_enrollment(101, "John Sam", "Python Programming", 85)
 
-    assert main.books == [
-        {"book_id": 101, "title": "Python Basics", "author": "John Doe", "price": 499}
+    assert main.enrollments == [
+        {
+            "student_id": 101,
+            "student_name": "John Sam",
+            "course_name": "Python Programming",
+            "grade": 85
+        }
     ]
 
 
-# 2. Prevent duplicate book
-def test_duplicate_book(capsys):
-    main.books.clear()
+# 2. Prevent duplicate student
+def test_duplicate_student(capsys):
+    main.enrollments.clear()
 
-    main.add_book(101, "Python Basics", "John Doe", 499)
-    main.add_book(101, "Python Basics", "John Doe", 499)
-
-    output = capsys.readouterr().out.strip()
-    assert "Book already exists" in output
-
-
-# 3. Invalid price exception
-def test_invalid_price():
-    main.books.clear()
-
-    with pytest.raises(main.BookPriceInvalidError):
-        main.add_book(101, "Python Basics", "John Doe", -100)
-
-
-# 4. Update book price
-def test_update_book_price():
-    main.books.clear()
-
-    main.add_book(101, "Python Basics", "John Doe", 499)
-    main.update_book_price(101, 599)
-
-    assert main.books[0]["price"] == 599
-
-
-# 5. Delete book
-def test_delete_book():
-    main.books.clear()
-
-    main.add_book(101, "Python Basics", "John Doe", 499)
-    main.delete_book(101)
-
-    assert main.books == []
-
-
-# 6. View all books
-def test_view_all_books(capsys):
-    main.books.clear()
-
-    main.add_book(101, "Python Basics", "John Doe", 499)
-    main.view_all_books()
+    main.add_enrollment(101, "John Sam", "Python Programming", 85)
+    main.add_enrollment(101, "John Sam", "Python Programming", 85)
 
     output = capsys.readouterr().out.strip()
 
-    assert "{BookID : 101, Title : Python Basics, Author : John Doe, Price : 499}" in output
+    assert "Student already exists" in output
 
 
-# 7. View books by price
-def test_view_books_by_price(capsys):
-    main.books.clear()
+# 3. Invalid grade exception
+def test_invalid_grade():
+    main.enrollments.clear()
 
-    main.add_book(101, "Python Basics", "John Doe", 499)
-    main.add_book(102, "Advanced Python", "Jane Smith", 999)
+    with pytest.raises(main.StudentGradeInvalidError):
+        main.add_enrollment(101, "John Sam", "Python Programming", 150)
 
-    main.view_books_by_price(500)
+
+# 4. Update student grade
+def test_update_student_grade():
+    main.enrollments.clear()
+
+    main.add_enrollment(101, "John Sam", "Python Programming", 85)
+    main.update_student_grade(101, 90)
+
+    assert main.enrollments[0]["grade"] == 90
+
+
+# 5. Delete enrollment
+def test_delete_enrollment():
+    main.enrollments.clear()
+
+    main.add_enrollment(101, "John Sam", "Python Programming", 85)
+    main.delete_enrollment(101)
+
+    assert main.enrollments == []
+
+
+# 6. View all enrollments
+def test_view_all_enrollments(capsys):
+    main.enrollments.clear()
+
+    main.add_enrollment(101, "John Sam", "Python Programming", 85)
+
+    main.view_all_enrollments()
 
     output = capsys.readouterr().out.strip()
 
-    assert "['Advanced Python']" in output
+    assert "{StudentID : 101, StudentName : John Sam, Course : Python Programming, Grade : 85}" in output
 
 
-# 8. Parse book input
-def test_parse_book_input():
+# 7. View students by grade
+def test_view_students_by_grade(capsys):
+    main.enrollments.clear()
 
-    option, book_id, title, author, price = main.parse_book_input(
-        "1 101 Python Basics John Doe 499"
+    main.add_enrollment(101, "John Sam", "Python Programming", 85)
+    main.add_enrollment(102, "Alice Brown", "Data Science", 95)
+
+    main.view_students_by_grade(90)
+
+    output = capsys.readouterr().out.strip()
+
+    assert "['Alice Brown']" in output
+
+
+# 8. Parse enrollment input
+def test_parse_enrollment_input():
+
+    option, student_id, student_name, course_name, grade = main.parse_enrollment_input(
+        "1 101 John Sam Python Programming 85"
     )
 
     assert option == 1
-    assert book_id == 101
-    assert title == "Python Basics"
-    assert author == "John Doe"
-    assert price == 499
+    assert student_id == 101
+    assert student_name == "John Sam"
+    assert course_name == "Python Programming"
+    assert grade == 85
 
 
 # 9. Program execution test
-def test_program_add_book(monkeypatch, capsys):
+def test_program_add_student(monkeypatch, capsys):
 
     inputs = iter([
         "1",
-        "1 101 Python Basics John Doe 499",
+        "1 101 John Sam Python Programming 85",
         "6"
     ])
 
@@ -108,16 +115,16 @@ def test_program_add_book(monkeypatch, capsys):
 
     output = capsys.readouterr().out
 
-    assert "Book : Python Basics added successfully" in output
+    assert "Student : John Sam enrolled successfully" in output
 
 
-# 10. Empty book list
-def test_empty_book_list(capsys):
+# 10. Empty enrollment list
+def test_empty_enrollment_list(capsys):
 
-    main.books.clear()
+    main.enrollments.clear()
 
-    main.view_all_books()
+    main.view_all_enrollments()
 
     output = capsys.readouterr().out.strip()
 
-    assert output == "No books available"
+    assert output == "No enrollments available"

@@ -6,7 +6,6 @@ class StudentGradeInvalidError(Exception):
 
 
 def add_enrollment(student_id, student_name, course_name, grade):
-
     for record in enrollments:
         if record["student_id"] == student_id:
             print("Student already exists")
