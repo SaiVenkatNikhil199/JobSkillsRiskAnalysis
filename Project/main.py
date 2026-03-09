@@ -37,37 +37,37 @@ def update_book_price(book_id, new_price):
     print(f"Book with ID {book_id} does not exist")
 
 
-def delete_book(book_id):
+# def delete_book(book_id):
 
-    for book in books:
-        if book["book_id"] == book_id:
-            books.remove(book)
-            print(f"Book with ID {book_id} deleted successfully")
-            return
+#     for book in books:
+#         if book["book_id"] == book_id:
+#             books.remove(book)
+#             print(f"Book with ID {book_id} deleted successfully")
+#             return
 
-    print(f"Book with ID {book_id} does not exist")
-
-
-def view_all_books():
-
-    if not books:
-        print("No books available")
-        return
-
-    for book in books:
-        print(
-            f"{{BookID : {book['book_id']}, Title : {book['title']}, Author : {book['author']}, Price : {book['price']}}}"
-        )
+#     print(f"Book with ID {book_id} does not exist")
 
 
-def view_books_by_price(min_price):
+# def view_all_books():
 
-    result = [book["title"] for book in books if book["price"] >= min_price]
+#     if not books:
+#         print("No books available")
+#         return
 
-    if result:
-        print(f"Books costing >= {min_price} : {result}")
-    else:
-        print("No books found")
+#     for book in books:
+#         print(
+#             f"{{BookID : {book['book_id']}, Title : {book['title']}, Author : {book['author']}, Price : {book['price']}}}"
+#         )
+
+
+# def view_books_by_price(min_price):
+
+#     result = [book["title"] for book in books if book["price"] >= min_price]
+
+#     if result:
+#         print(f"Books costing >= {min_price} : {result}")
+#     else:
+#         print("No books found")
 
 
 def parse_book_input(user_input):

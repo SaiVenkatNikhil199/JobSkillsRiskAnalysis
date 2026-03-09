@@ -3,97 +3,102 @@ import main
 import runpy
 
 
-# 1. Add employee successfully
-def test_add_employee():
-    main.employees.clear()
+# 1. Add book successfully
+def test_add_book():
+    main.books.clear()
 
-    main.add_employee(101, "John Sam", 1200)
+    main.add_book(101, "Python Basics", "John Doe", 499)
 
-    assert main.employees == [{"id": 101, "name": "John Sam", "salary": 1200}]
-
-
-# 2. Prevent duplicate employee
-def test_duplicate_employee(capsys):
-    main.employees.clear()
-
-    main.add_employee(101, "John Sam", 1200)
-    main.add_employee(101, "John Sam", 1200)
-
-    output = capsys.readouterr().out.strip()
-    assert "Employee already exists" in output
+    assert main.books == [
+        {"book_id": 101, "title": "Python Basics", "author": "John Doe", "price": 499}
+    ]
 
 
-# 3. Invalid salary exception
-def test_invalid_salary():
-    main.employees.clear()
+# 2. Prevent duplicate book
+def test_duplicate_book(capsys):
+    main.books.clear()
 
-    with pytest.raises(main.EmployeeSalaryInvalidError):
-        main.add_employee(101, "John Sam", -500)
-
-
-# 4. Update employee salary
-def test_update_employee():
-    main.employees.clear()
-
-    main.add_employee(101, "John Sam", 1200)
-    main.update_employee(101, 2000)
-
-    assert main.employees[0]["salary"] == 2000
-
-
-# 5. Delete employee
-def test_delete_employee():
-    main.employees.clear()
-
-    main.add_employee(101, "John Sam", 1200)
-    main.delete_employee(101)
-
-    assert main.employees == []
-
-
-# 6. View all employees
-def test_view_all_employees(capsys):
-    main.employees.clear()
-
-    main.add_employee(101, "John Sam", 1200)
-    main.view_all_employees()
+    main.add_book(101, "Python Basics", "John Doe", 499)
+    main.add_book(101, "Python Basics", "John Doe", 499)
 
     output = capsys.readouterr().out.strip()
+    assert "Book already exists" in output
 
-    assert "{EmpID : 101, EmpName : John Sam, EmpSalary : 1200}" in output
+
+# 3. Invalid price exception
+def test_invalid_price():
+    main.books.clear()
+
+    with pytest.raises(main.BookPriceInvalidError):
+        main.add_book(101, "Python Basics", "John Doe", -100)
 
 
-# 7. View employees by salary
-def test_view_high_salary(capsys):
-    main.employees.clear()
+# 4. Update book price
+def test_update_book_price():
+    main.books.clear()
 
-    main.add_employee(101, "John Sam", 1200)
-    main.add_employee(102, "Alice Brown", 3000)
+    main.add_book(101, "Python Basics", "John Doe", 499)
+    main.update_book_price(101, 599)
 
-    main.view_high_salary(2000)
+    assert main.books[0]["price"] == 599
+
+
+# 5. Delete book
+def test_delete_book():
+    main.books.clear()
+
+    main.add_book(101, "Python Basics", "John Doe", 499)
+    main.delete_book(101)
+
+    assert main.books == []
+
+
+# 6. View all books
+def test_view_all_books(capsys):
+    main.books.clear()
+
+    main.add_book(101, "Python Basics", "John Doe", 499)
+    main.view_all_books()
 
     output = capsys.readouterr().out.strip()
 
-    assert "['Alice Brown']" in output
+    assert "{BookID : 101, Title : Python Basics, Author : John Doe, Price : 499}" in output
 
 
-# 8. Test parse employee input
-def test_parse_employee_input():
+# 7. View books by price
+def test_view_books_by_price(capsys):
+    main.books.clear()
 
-    option, emp_id, name, salary = main.parse_employee_input("1 101 John Sam 1200")
+    main.add_book(101, "Python Basics", "John Doe", 499)
+    main.add_book(102, "Advanced Python", "Jane Smith", 999)
+
+    main.view_books_by_price(500)
+
+    output = capsys.readouterr().out.strip()
+
+    assert "['Advanced Python']" in output
+
+
+# 8. Parse book input
+def test_parse_book_input():
+
+    option, book_id, title, author, price = main.parse_book_input(
+        "1 101 Python Basics John Doe 499"
+    )
 
     assert option == 1
-    assert emp_id == 101
-    assert name == "John Sam"
-    assert salary == 1200
+    assert book_id == 101
+    assert title == "Python Basics"
+    assert author == "John Doe"
+    assert price == 499
 
 
-# 9. Test program execution (add employee)
-def test_program_add_employee(monkeypatch, capsys):
+# 9. Program execution test
+def test_program_add_book(monkeypatch, capsys):
 
     inputs = iter([
         "1",
-        "1 101 John Sam 1200",
+        "1 101 Python Basics John Doe 499",
         "6"
     ])
 
@@ -103,16 +108,16 @@ def test_program_add_employee(monkeypatch, capsys):
 
     output = capsys.readouterr().out
 
-    assert "Employee : John Sam added successfully" in output
+    assert "Book : Python Basics added successfully" in output
 
 
-# 10. Test empty employee list
-def test_empty_employee_list(capsys):
+# 10. Empty book list
+def test_empty_book_list(capsys):
 
-    main.employees.clear()
+    main.books.clear()
 
-    main.view_all_employees()
+    main.view_all_books()
 
     output = capsys.readouterr().out.strip()
 
-    assert output == "No employees available"
+    assert output == "No books available"
