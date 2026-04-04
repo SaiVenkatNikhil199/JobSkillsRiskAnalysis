@@ -2,6 +2,10 @@ from fastapi import FastAPI
 
 app = FastAPI()
 
-@app.get("/")
-def greet():
-    print("Hello world")
+@app.get("/predict")
+def predict():
+    return {
+        "results" : "value",
+        "message" : "success"
+    }
+
